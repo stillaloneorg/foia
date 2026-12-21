@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-6a926368"
+jurisdiction: "ru"
+holder_id: "ru"
+law: "access-law"
+language: "ru"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Запрос сведений и цифровой копии опросного листа: фонд Р-1718, опись 1, единица хранения 239"
+text_ref: ""
+letter: "ref-6a926368.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

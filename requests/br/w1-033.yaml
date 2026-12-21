@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w1-033"
+jurisdiction: "br"
+holder_id: "br-policia-militar-de-minas-gerais"
+law: "br-lai"
+language: "pt"
+channel: "portal"
+filed_by: "fred"
+date_filed: "2026-12-18"
+legal_deadline: "2027-01-07"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-18"
+summary: "24º BPM de Varginha · circular à imprensa de 1996"
+text_ref: "texts/pt-br-lai-short.md"
+letter: "w1-033.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-18", "kind": "filed", "state": "filed"}

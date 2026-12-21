@@ -1,0 +1,22 @@
+schema_version: 1
+id: "m2a-l6"
+jurisdiction: "de"
+holder_id: "de-bundesarchiv"
+law: "voluntary"
+language: "de"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-20"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-20"
+summary: "Bitte um Auskunft zu zwei Akten zu unidentifizierten Flugobjekten (1986 und sogenannte fliegende Untertassen)"
+text_ref: "texts/de-house-style.md"
+letter: "m2a-l6.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-20", "kind": "filed", "state": "filed"}

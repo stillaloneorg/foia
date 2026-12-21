@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-50c9e8d5"
+jurisdiction: "ca"
+holder_id: "ca-library-and-archives-canada-ottawa"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Reproduction enquiry for Herzberg reels T-1742, T-1743 and T-1744"
+text_ref: "texts/en-direct-style.md"
+letter: "ref-50c9e8d5.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

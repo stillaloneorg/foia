@@ -1,0 +1,22 @@
+schema_version: 1
+id: "an-001"
+jurisdiction: "us"
+holder_id: "us-nara-special-access"
+law: "us-foia"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "College Park UFO inventories, missing enclosures and prior releases"
+text_ref: "texts/en-direct-style.md"
+letter: "an-001.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

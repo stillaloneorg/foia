@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-d77655db"
+jurisdiction: "bo"
+holder_id: "bo-agencia-boliviana-de-energia-nuclear"
+law: "access-law"
+language: "es"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-21"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-21"
+summary: "Solicitud de registros de inspección ambiental por el episodio de Poopó, Oruro (1968)"
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-21", "kind": "filed", "state": "filed"}

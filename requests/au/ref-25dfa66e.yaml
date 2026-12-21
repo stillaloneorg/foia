@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-25dfa66e"
+jurisdiction: "au"
+holder_id: "au-unknown-holder"
+law: "au-foi"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-21"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-21"
+summary: "Request for public records on reported UAP or UFO sightings."
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-21", "kind": "filed", "state": "filed"}

@@ -1,0 +1,22 @@
+schema_version: 1
+id: "es-002"
+jurisdiction: "ar"
+holder_id: "ar-armada-argentina"
+law: "ar-27275"
+language: "es"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Solicitud de acceso a la información pública — Registros antárticos y comisión naval de estudio del fenómeno OVNI"
+text_ref: "texts/es-access-request.md"
+letter: "es-002.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

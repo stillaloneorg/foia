@@ -1,0 +1,22 @@
+schema_version: 1
+id: "jp-2026-001"
+jurisdiction: "jp"
+holder_id: "jp-house-of-councillors"
+law: "voluntary"
+language: "ja"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "質問主意書の転載・翻訳に関するお願い(第168回国会 質問第84号「未確認飛行物体に関する質問主意書」)"
+text_ref: ""
+letter: "jp-2026-001.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

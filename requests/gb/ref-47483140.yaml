@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-47483140"
+jurisdiction: "gb"
+holder_id: "gb-royal-institution-of-great-britain"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for the Laboratory Notebooks entry “An aerial phenomenon about St Paul's”, 6 October 1827 (R1 MS F2 B)"
+text_ref: "texts/en-house-style.md"
+letter: "ref-47483140.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w3-0173"
+jurisdiction: "br"
+holder_id: "br-ministerio-da-defesa"
+law: "br-lai"
+language: "pt"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: "2027-01-11"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Ofício 5587-Aspar/MD de 29/07/2004 que respondeu ao expediente encaminhado pelo Ofício 2106/2004 · 2004-06 a 2004-07"
+text_ref: "texts/pt-br-lai-short.md"
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

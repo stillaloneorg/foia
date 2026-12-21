@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w3-0019"
+jurisdiction: "br"
+holder_id: "br-comando-da-aeronautica"
+law: "br-lai"
+language: "pt"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: "2027-01-11"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Lançamento da fotografia 0-77/28 no registro da série fotográfica da Operação Prato · 1977 a 1978"
+text_ref: "texts/pt-br-lai-short.md"
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

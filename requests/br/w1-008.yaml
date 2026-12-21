@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w1-008"
+jurisdiction: "br"
+holder_id: "br-ministerio-da-defesa"
+law: "br-lai"
+language: "pt"
+channel: "portal"
+filed_by: "fred"
+date_filed: "2026-12-18"
+legal_deadline: "2027-01-11"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-18"
+summary: "A short request in Portuguese on a Brazilian access-to-information portal for a digital copy of one identified record, with partial access if restricted."
+text_ref: "texts/pt-br-lai-short.md"
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-18", "kind": "filed", "state": "filed"}

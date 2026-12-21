@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-7b3ebc32"
+jurisdiction: "dk"
+holder_id: "dk-forsvarskommandoen"
+law: "access-law"
+language: "da"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Anmodning om de 11 bilag til svaret »Borger har begæret aktindsigt 16-11-2007«"
+text_ref: ""
+letter: "ref-7b3ebc32.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

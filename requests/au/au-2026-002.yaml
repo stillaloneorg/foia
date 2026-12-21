@@ -1,0 +1,22 @@
+schema_version: 1
+id: "au-2026-002"
+jurisdiction: "au"
+holder_id: "au-airservices-australia"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Permission to republish two Airservices FOI releases on UAP reports (FOI 10/25/26 and 35/25/26)"
+text_ref: "texts/en-house-style.md"
+letter: "au-2026-002.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

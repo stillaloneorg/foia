@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-4af7d00c"
+jurisdiction: "dk"
+holder_id: "dk-rigsarkivet"
+law: "access-law"
+language: "da"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Anmodning om prisoverslag og oplysninger om Spørgeskema om ufo 1952, A-58"
+text_ref: ""
+letter: "ref-4af7d00c.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

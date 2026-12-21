@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-32bac34d"
+jurisdiction: "nz"
+holder_id: "nz-civil-aviation-authority-of-new-zealand"
+law: "nz-oia"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for permanent links to two CAA replies and the Aviation Related Concern Procedure, and for reuse guidance"
+text_ref: "texts/en-house-style.md"
+letter: "ref-32bac34d.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

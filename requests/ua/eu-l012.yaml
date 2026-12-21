@@ -1,0 +1,22 @@
+schema_version: 1
+id: "eu-l012"
+jurisdiction: "ua"
+holder_id: "ua-central-state-historical-archive-of-ukraine-kyiv"
+law: "voluntary"
+language: "uk"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-21"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-21"
+summary: "Запит щодо справи про розслідування повідомлення про аероплан над маєтком Бжозовського в Балтському повіті, Фонд 346, опис 2"
+text_ref: ""
+letter: "eu-l012.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-21", "kind": "filed", "state": "filed"}

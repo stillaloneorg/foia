@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-d07a3115"
+jurisdiction: "pt"
+holder_id: "pt-arquivo-historico-da-forca-aerea"
+law: "voluntary"
+language: "pt"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Pedido de referências a trabalhos e relatórios sobre observações aéreas por identificar"
+text_ref: "texts/pt-br-lai-house-style.md"
+letter: "ref-d07a3115.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

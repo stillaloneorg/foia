@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w3-0013"
+jurisdiction: "br"
+holder_id: "br-comando-da-aeronautica"
+law: "br-lai"
+language: "pt"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-21"
+legal_deadline: "2027-01-11"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-21"
+summary: "Gravação de vídeo radar iniciada pelo COpM 1 às 0018Z, com as coberturas do Rio e São Paulo · 22/09/1986"
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-21", "kind": "filed", "state": "filed"}

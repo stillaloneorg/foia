@@ -1,0 +1,22 @@
+schema_version: 1
+id: "as09"
+jurisdiction: "ru"
+holder_id: "ru-rgantd"
+law: "access-law"
+language: "ru"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Запрос об описи фонда И. К. Бажинова, ф. 420, и материалах об НЛО"
+text_ref: ""
+letter: "as09.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

@@ -1,0 +1,22 @@
+schema_version: 1
+id: "fr-2026-001"
+jurisdiction: "fr"
+holder_id: "fr-cnes-geipan"
+law: "voluntary"
+language: "fr"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-18"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-18"
+summary: "Projet bénévole : liste des fichiers des cas GEIPAN et autorisation de transcrire et de traduire"
+text_ref: "texts/fr-house-style.md"
+letter: "fr-2026-001.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-18", "kind": "filed", "state": "filed"}

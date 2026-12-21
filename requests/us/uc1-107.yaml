@@ -1,0 +1,23 @@
+schema_version: 1
+id: "uc1-107"
+jurisdiction: "us-fl"
+holder_id: "us-miami-police-department"
+law: "us-state-records"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-21"
+summary: "Request for UFO and UAP calls for service, dispatch logs and incident reports"
+text_ref: "texts/en-house-style.md"
+letter: "uc1-107.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}
+  - {"date": "2026-12-21", "kind": "acknowledged", "state": "filed"}

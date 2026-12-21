@@ -1,0 +1,22 @@
+schema_version: 1
+id: "an-005"
+jurisdiction: "gb"
+holder_id: "gb-northern-ireland-office"
+law: "gb-foia"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Benaughlin Mountain correspondence behind DEP 01/1473"
+text_ref: "texts/en-direct-style.md"
+letter: "an-005.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

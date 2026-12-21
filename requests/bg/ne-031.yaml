@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ne-031"
+jurisdiction: "bg"
+holder_id: "bg"
+law: "access-law"
+language: "bg"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-20"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-20"
+summary: "Заявление за достъп до обществена информация — Държавна сигурност · декември 1978 г."
+text_ref: ""
+letter: "ne-031.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-20", "kind": "filed", "state": "filed"}

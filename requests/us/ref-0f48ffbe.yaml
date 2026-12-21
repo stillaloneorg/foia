@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-0f48ffbe"
+jurisdiction: "us"
+holder_id: "us-national-geospatial-intelligence-agency"
+law: "us-foia"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for final determination letters and public enclosures for cases 2023-FOIA-00080 and 2023-FOIA-00019"
+text_ref: "texts/en-house-style.md"
+letter: "ref-0f48ffbe.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

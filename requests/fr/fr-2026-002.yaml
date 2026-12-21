@@ -1,0 +1,22 @@
+schema_version: 1
+id: "fr-2026-002"
+jurisdiction: "fr"
+holder_id: "fr-cnes-geipan"
+law: "voluntary"
+language: "fr"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Complément à notre demande du 18 décembre : fichiers clos non publiés, statut de diffusion"
+text_ref: "texts/fr-house-style.md"
+letter: "fr-2026-002.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

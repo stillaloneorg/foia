@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-c145ce41"
+jurisdiction: "us"
+holder_id: "us-harry-s-truman-library"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for Truman flying saucer file, Psychological Strategy Board minutes, and Keyhoe letter"
+text_ref: "texts/en-house-style.md"
+letter: "ref-c145ce41.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

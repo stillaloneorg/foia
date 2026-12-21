@@ -1,0 +1,22 @@
+schema_version: 1
+id: "am-169"
+jurisdiction: "vn"
+holder_id: "vn-tong-cong-ty-quan-ly-bay-viet-nam-cong-ty-quan-ly-bay-mien-nam"
+law: "access-law"
+language: "und"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Xin bản công khai của báo cáo nhanh về hiện tượng ánh sáng ở hướng Tham Lương"
+text_ref: ""
+letter: "am-169.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

@@ -1,0 +1,22 @@
+schema_version: 1
+id: "es-003"
+jurisdiction: "ar"
+holder_id: "ar-conicet-instituto-de-astronomia-y-fisica-del-espacio"
+law: "voluntary"
+language: "es"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Solicitud de acceso a la información pública — Comunicado del Instituto de Astronomía y Física del Espacio de septiembre de 1985"
+text_ref: "texts/es-access-request.md"
+letter: "es-003.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

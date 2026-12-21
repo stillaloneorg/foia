@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-742905fe"
+jurisdiction: "us"
+holder_id: "us-franklin-d-roosevelt-library"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for Eleanor Roosevelt correspondence with J. Robert Oppenheimer, NAID 503146257"
+text_ref: "texts/en-house-style.md"
+letter: "ref-742905fe.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

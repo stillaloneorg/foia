@@ -1,0 +1,22 @@
+schema_version: 1
+id: "es2-008"
+jurisdiction: "bo"
+holder_id: "bo-universidad-autonoma-juan-misael-saracho"
+law: "access-law"
+language: "es"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Fotografía del observatorio de Tarija del 10 de septiembre de 2021"
+text_ref: "texts/es-access-request.md"
+letter: "es2-008.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

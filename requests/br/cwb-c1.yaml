@@ -1,0 +1,23 @@
+schema_version: 1
+id: "cwb-c1"
+jurisdiction: "br"
+holder_id: "br-comando-da-aeronautica"
+law: "br-lai"
+language: "pt"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-20"
+legal_deadline: "2027-01-11"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-20"
+summary: "Pedido de informações sobre as unidades da Aeronáutica no aeródromo do Bacacheri (Curitiba) em 1977"
+text_ref: "texts/pt-br-lai-house-style.md"
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-20", "kind": "filed", "state": "filed"}
+  - {"date": "2026-12-20", "kind": "acknowledged", "state": "filed"}

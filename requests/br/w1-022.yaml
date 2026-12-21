@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w1-022"
+jurisdiction: "br"
+holder_id: "br-ministerio-de-portos-e-aeroportos"
+law: "br-lai"
+language: "pt"
+channel: "portal"
+filed_by: "fred"
+date_filed: "2026-12-18"
+legal_deadline: "2027-01-11"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-18"
+summary: "Guarulhos · encaminhamento à ANAC de 11/09/2026"
+text_ref: "texts/pt-br-lai-short.md"
+letter: "w1-022.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-18", "kind": "filed", "state": "filed"}

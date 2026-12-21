@@ -1,0 +1,22 @@
+schema_version: 1
+id: "pack4-civil-aviation-authority-uk"
+jurisdiction: "gb"
+holder_id: "gb-civil-aviation-authority-uk"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Permission to transcribe published UFO and UAP responses — Civil Aviation Authority (UK)"
+text_ref: "texts/en-reuse-permission.md"
+letter: "pack4-civil-aviation-authority-uk.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

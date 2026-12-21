@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-f5e8450b"
+jurisdiction: "gb"
+holder_id: "gb-exmoor-society-archive"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for advice on EXSOC/VBC/034/041/ and its reference to Flying Saucers Have Landed"
+text_ref: "texts/en-house-style.md"
+letter: "ref-f5e8450b.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

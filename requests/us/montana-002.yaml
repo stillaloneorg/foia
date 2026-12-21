@@ -1,0 +1,22 @@
+schema_version: 1
+id: "montana-002"
+jurisdiction: "us-mt"
+holder_id: "us-montana-state-university-archives-and-special-collections"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for records of the December 1, 1978 MSU Exponent UFO discussion and Daniel Noel lecture"
+text_ref: "texts/en-house-style.md"
+letter: "montana-002.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

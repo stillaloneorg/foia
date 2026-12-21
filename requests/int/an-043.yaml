@@ -1,0 +1,22 @@
+schema_version: 1
+id: "an-043"
+jurisdiction: "int"
+holder_id: "int-imo"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-20"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-20"
+summary: "Maritime registry records on the Grenada consultation"
+text_ref: "texts/en-direct-style.md"
+letter: "an-043.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-20", "kind": "filed", "state": "filed"}

@@ -1,0 +1,22 @@
+schema_version: 1
+id: "nevada-001"
+jurisdiction: "us-nv"
+holder_id: "us-university-of-nevada-las-vegas-special-collections-and-archives"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for UFO files in Regional History Files MS-00547, Citizen Alert Records MS-00415 and Dennis McBride Personal Papers MS-01099"
+text_ref: "texts/en-house-style.md"
+letter: "nevada-001.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

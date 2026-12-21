@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-7815b1cc"
+jurisdiction: "nz"
+holder_id: "nz-alexander-turnbull-library-national-library-of-new-zealand"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for guidance on official enclosures in MS-Papers-10097-032, 88-012-02/06 and Eph-B-AVIATION-1920/1979"
+text_ref: "texts/en-house-style.md"
+letter: "ref-7815b1cc.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

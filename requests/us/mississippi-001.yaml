@@ -1,0 +1,22 @@
+schema_version: 1
+id: "mississippi-001"
+jurisdiction: "us-ms"
+holder_id: "us-university-of-southern-mississippi-center-for-oral-history-and-cult"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for Pascagoula oral history passages on Charles Hickson, volume 108, and E.P. Sigalas, volume 392-19"
+text_ref: "texts/en-house-style.md"
+letter: "mississippi-001.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

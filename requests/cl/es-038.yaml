@@ -1,0 +1,22 @@
+schema_version: 1
+id: "es-038"
+jurisdiction: "cl"
+holder_id: "cl-servicio-nacional-del-patrimonio-cultural"
+law: "cl-20285"
+language: "es"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Referencia archivística — comisión chilena de fenómenos espaciales"
+text_ref: "texts/es-access-request.md"
+letter: "es-038.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ew-048"
+jurisdiction: "it"
+holder_id: "it-camera-dei-deputati-archivio-storico"
+law: "voluntary"
+language: "it"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-20"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-20"
+summary: "Allegati alla domanda sugli OVNI"
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-20", "kind": "filed", "state": "filed"}

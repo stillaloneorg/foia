@@ -1,0 +1,22 @@
+schema_version: 1
+id: "in-011"
+jurisdiction: "ke"
+holder_id: "ke-kenya-space-agency"
+law: "access-law"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-20"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-20"
+summary: "Mukuku recovery inventory and material analysis"
+text_ref: "texts/en-direct-style.md"
+letter: "in-011.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-20", "kind": "filed", "state": "filed"}

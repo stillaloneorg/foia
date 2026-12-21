@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-f91d1d55"
+jurisdiction: "de"
+holder_id: "de-bundesarchiv-abteilung-militararchiv"
+law: "voluntary"
+language: "de"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Anfrage zu Bundeswehr-Findmitteln zu ungeklärten Radarspuren und angeblichen Flugscheiben"
+text_ref: "texts/de-house-style.md"
+letter: "ref-f91d1d55.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

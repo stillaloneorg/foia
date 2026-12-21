@@ -1,0 +1,22 @@
+schema_version: 1
+id: "an-061"
+jurisdiction: "int"
+holder_id: "int-unesco"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-20"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-20"
+summary: "UNESCO reply on Grenada’s UFO research proposal"
+text_ref: "texts/en-direct-style.md"
+letter: "an-061.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-20", "kind": "filed", "state": "filed"}

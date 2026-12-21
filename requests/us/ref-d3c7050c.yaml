@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-d3c7050c"
+jurisdiction: "us"
+holder_id: "us-caltech-archives-and-special-collections"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for information about H. P. Robertson's Scientific Advisory Panel correspondence"
+text_ref: "texts/en-house-style.md"
+letter: "ref-d3c7050c.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

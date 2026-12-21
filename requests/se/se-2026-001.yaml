@@ -1,0 +1,22 @@
+schema_version: 1
+id: "se-2026-001"
+jurisdiction: "se"
+holder_id: "se-swedish-defence-research-agency-foi-krigsarkivet"
+law: "access-law"
+language: "sv"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Begäran om leveransmanifest och kopior av FOI:s digitala UFO-akt 1946–2009"
+text_ref: ""
+letter: "se-2026-001.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

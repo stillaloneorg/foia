@@ -1,0 +1,22 @@
+schema_version: 1
+id: "es-007"
+jurisdiction: "ar"
+holder_id: "ar-ministerio-de-defensa-de-la-nacion"
+law: "ar-27275"
+language: "es"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Solicitud de acceso a la información pública — Consultas sobre OVNI del índice de información frecuente"
+text_ref: "texts/es-access-request.md"
+letter: "es-007.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

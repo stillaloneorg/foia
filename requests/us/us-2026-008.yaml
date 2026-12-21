@@ -1,0 +1,22 @@
+schema_version: 1
+id: "us-2026-008"
+jurisdiction: "us"
+holder_id: "us-dod-office-of-inspector-general"
+law: "us-foia"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: "2027-01-20"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "FOIA request: DODIG-2023-109 evaluation index and unclassified follow-up files"
+text_ref: "texts/en-house-style.md"
+letter: "us-2026-008.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

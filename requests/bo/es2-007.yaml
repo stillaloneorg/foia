@@ -1,0 +1,22 @@
+schema_version: 1
+id: "es2-007"
+jurisdiction: "bo"
+holder_id: "bo-archivo-y-biblioteca-nacionales-de-bolivia"
+law: "voluntary"
+language: "es"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-20"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-20"
+summary: "Inventarios de correspondencia sobre Mecoya en 1978"
+text_ref: "texts/es-access-request.md"
+letter: "es2-007.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-20", "kind": "filed", "state": "filed"}

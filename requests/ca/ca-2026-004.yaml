@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ca-2026-004"
+jurisdiction: "ca"
+holder_id: "ca-national-defence-canadian-armed-forces"
+law: "ca-atia"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Informal request: Request for released copies of ATI packages A-2023-01307, A-2023-01093 and A-2013-00559"
+text_ref: "texts/en-house-style.md"
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

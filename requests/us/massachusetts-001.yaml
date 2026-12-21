@@ -1,0 +1,22 @@
+schema_version: 1
+id: "massachusetts-001"
+jurisdiction: "us-ma"
+holder_id: "us-massachusetts-state-police"
+law: "us-state-records"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "UFO and UAP dispatch entries for the last complete calendar year"
+text_ref: "texts/en-direct-style.md"
+letter: "massachusetts-001.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

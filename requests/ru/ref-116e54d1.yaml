@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-116e54d1"
+jurisdiction: "ru"
+holder_id: "ru-unknown-holder"
+law: "access-law"
+language: "ru"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-21"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-21"
+summary: "Request for public records on reported UAP or UFO sightings."
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-21", "kind": "filed", "state": "filed"}

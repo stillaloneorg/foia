@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-10003f9d"
+jurisdiction: "us"
+holder_id: "us-william-j-clinton-library"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for UFO releases 2006-0474-F, 2017-0090-F and 2006-0476-F and related files"
+text_ref: "texts/en-house-style.md"
+letter: "ref-10003f9d.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

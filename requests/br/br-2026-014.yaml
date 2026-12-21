@@ -1,0 +1,22 @@
+schema_version: 1
+id: "br-2026-014"
+jurisdiction: "br"
+holder_id: "br-arquivo-nacional"
+law: "voluntary"
+language: "pt"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-18"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-18"
+summary: "Projeto voluntário: lista dos dossiês do fundo OVNI (BR DFANBSB ARX) e autorização para transcrever, traduzir e publicar"
+text_ref: "texts/pt-br-lai-house-style.md"
+letter: "br-2026-014.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-18", "kind": "filed", "state": "filed"}

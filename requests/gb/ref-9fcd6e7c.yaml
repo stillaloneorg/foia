@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-9fcd6e7c"
+jurisdiction: "gb"
+holder_id: "gb-edinburgh-university-library-heritage-collections"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for remote review of Acc00/007 correspondence and papers, approximately 1970–1979"
+text_ref: "texts/en-house-style.md"
+letter: "ref-9fcd6e7c.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

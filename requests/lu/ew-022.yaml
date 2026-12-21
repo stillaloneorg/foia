@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ew-022"
+jurisdiction: "lu"
+holder_id: "lu-direction-de-la-defense"
+law: "access-law"
+language: "fr"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Question 7683 — incidents aériens du Benelux"
+text_ref: ""
+letter: "ew-022.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

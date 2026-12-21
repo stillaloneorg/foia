@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w3-0239"
+jurisdiction: "br"
+holder_id: "br-fundacao-nacional-dos-povos-indigenas"
+law: "br-lai"
+language: "pt"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: "2027-01-11"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Informação técnica da Funai que relata o telefonema do 61º BIS de 31/07/2014 · 20/08/2014"
+text_ref: "texts/pt-br-lai-short.md"
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

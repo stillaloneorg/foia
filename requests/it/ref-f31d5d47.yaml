@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-f31d5d47"
+jurisdiction: "it"
+holder_id: "it-archivio-centrale-dello-stato"
+law: "voluntary"
+language: "it"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Richiesta di informazioni sulla disponibilità dell’inventario 13/142 – Atti diversi della Pubblica sicurezza"
+text_ref: ""
+letter: "ref-f31d5d47.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

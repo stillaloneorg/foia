@@ -1,0 +1,22 @@
+schema_version: 1
+id: "an-002"
+jurisdiction: "ie"
+holder_id: "ie-defence-forces-and-military-archives"
+law: "ie-foi"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Released Defence Forces UFO dossier and release schedule"
+text_ref: "texts/en-direct-style.md"
+letter: "an-002.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

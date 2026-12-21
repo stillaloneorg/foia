@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w3-1013"
+jurisdiction: "br-rj"
+holder_id: "br-policia-civil-do-estado-do-rio-de-janeiro"
+law: "br-lai"
+language: "pt"
+channel: "portal"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: "2027-01-08"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Auto que registrou a apreensão do caderno e dos objetos encontrados no local · 08/1966"
+text_ref: "texts/pt-br-lai-short.md"
+letter: "w3-1013.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

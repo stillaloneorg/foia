@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w2-191"
+jurisdiction: "br-ro"
+holder_id: "br-policia-militar-de-rondonia"
+law: "br-lai"
+language: "pt"
+channel: "portal"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: "2027-01-11"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Vilhena · diligência relatada no questionário da ocorrência"
+text_ref: "texts/pt-br-lai-short.md"
+letter: "w2-191.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w3-1069"
+jurisdiction: "br"
+holder_id: "br-agencia-nacional-de-mineracao"
+law: "br-lai"
+language: "pt"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-21"
+legal_deadline: "2027-01-11"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-21"
+summary: "Folha de notas de exame microscópico da amostra 1 sobre fissuras superficiais e grãos cristalinos · 1957"
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-21", "kind": "filed", "state": "filed"}

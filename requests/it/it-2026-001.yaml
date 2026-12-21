@@ -1,0 +1,22 @@
+schema_version: 1
+id: "it-2026-001"
+jurisdiction: "it"
+holder_id: "it-inaf-istituto-di-radioastronomia-bologna"
+law: "voluntary"
+language: "it"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Richiesta di autorizzazione: pubblicare la trascrizione del rapporto interno IRA 283/99 \"EMBLA 2000 Project Plan\""
+text_ref: ""
+letter: "it-2026-001.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

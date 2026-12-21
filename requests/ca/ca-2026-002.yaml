@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ca-2026-002"
+jurisdiction: "ca"
+holder_id: "ca-innovation-science-and-economic-development-canada-canadian-space-a"
+law: "ca-atia"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: "2027-01-18"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for released copies of ATI packages A-2022-01058, A-2022-00524, A-2019-000014 and A-2020-00056"
+text_ref: "texts/en-house-style.md"
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

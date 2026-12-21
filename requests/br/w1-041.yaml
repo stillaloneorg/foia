@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w1-041"
+jurisdiction: "br"
+holder_id: "br-camara-municipal-de-campinas"
+law: "br-lai"
+language: "pt"
+channel: "portal"
+filed_by: "fred"
+date_filed: "2026-12-18"
+legal_deadline: "2027-01-11"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-18"
+summary: "Campinas · PDL 149/13, processo 215.009"
+text_ref: "texts/pt-br-lai-short.md"
+letter: "w1-041.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-18", "kind": "filed", "state": "filed"}

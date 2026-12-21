@@ -1,0 +1,22 @@
+schema_version: 1
+id: "af06"
+jurisdiction: "za"
+holder_id: "za-department-of-defence-south-africa"
+law: "access-law"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for a check of air defence records on the Silverton sighting, September 1965"
+text_ref: "texts/en-house-style.md"
+letter: "af06.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

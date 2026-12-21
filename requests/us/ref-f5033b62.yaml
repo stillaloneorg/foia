@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-f5033b62"
+jurisdiction: "us"
+holder_id: "us-george-bush-library"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for Outer Space case 365178 (NAID 518251553) and related access correspondence"
+text_ref: "texts/en-house-style.md"
+letter: "ref-f5033b62.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

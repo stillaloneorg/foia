@@ -1,0 +1,22 @@
+schema_version: 1
+id: "hk-2026-002"
+jurisdiction: "hk"
+holder_id: "hk-wan-chai-district-council-secretariat"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Volunteer project: permission to publish a transcription of Wan Chai District Council minutes (4th meeting, 2012 to 2015 term)"
+text_ref: "texts/en-house-style.md"
+letter: "hk-2026-002.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

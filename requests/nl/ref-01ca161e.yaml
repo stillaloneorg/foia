@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-01ca161e"
+jurisdiction: "nl"
+holder_id: "nl-nederlands-instituut-voor-militaire-historie-nimh"
+law: "access-law"
+language: "nl"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Verzoek om wegwijzer naar meldingen van onbekende objecten in luchtmachtarchieven"
+text_ref: ""
+letter: "ref-01ca161e.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

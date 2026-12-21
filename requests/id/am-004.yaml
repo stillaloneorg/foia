@@ -1,0 +1,22 @@
+schema_version: 1
+id: "am-004"
+jurisdiction: "id"
+holder_id: "id-national-research-and-innovation-agency-brin"
+law: "access-law"
+language: "it"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Catatan identifikasi benda yang ditemukan di Sampit"
+text_ref: ""
+letter: "am-004.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ew-052"
+jurisdiction: "fr"
+holder_id: "fr-bibliotheque-de-l-observatoire-de-paris"
+law: "voluntary"
+language: "fr"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-20"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-20"
+summary: "Correspondance scientifique avec le GEPAN"
+text_ref: ""
+letter: "ew-052.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-20", "kind": "filed", "state": "filed"}

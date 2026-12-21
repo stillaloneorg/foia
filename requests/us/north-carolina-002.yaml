@@ -1,0 +1,22 @@
+schema_version: 1
+id: "north-carolina-002"
+jurisdiction: "us-nc"
+holder_id: "us-north-carolina-state-university-special-collections"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for records of Yervant Terzian's lecture \"The Evolution of Life in the Universe\""
+text_ref: "texts/en-house-style.md"
+letter: "north-carolina-002.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

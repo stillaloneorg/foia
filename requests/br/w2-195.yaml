@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w2-195"
+jurisdiction: "br-sp"
+holder_id: "br-governo-do-estado-de-sao-paulo"
+law: "br-lai"
+language: "pt"
+channel: "portal"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Assis · telefonemas ao aeroporto em 1995-01-07"
+text_ref: "texts/pt-br-lai-short.md"
+letter: "w2-195.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

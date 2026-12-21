@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w3-0287"
+jurisdiction: "br"
+holder_id: "br-nav-brasil"
+law: "br-lai"
+language: "pt"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: "2027-01-11"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Lançamento no livro de ocorrências do APP Londrina de 16/07/2011 descrito em ARX.0.0.678"
+text_ref: "texts/pt-br-lai-short.md"
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

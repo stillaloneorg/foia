@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ne-002"
+jurisdiction: "no"
+holder_id: "no-forsvaret-luftforsvaret-og-fft"
+law: "access-law"
+language: "no"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Krav om innsyn — UAP/UFO · 2026013095 og 2026020549"
+text_ref: ""
+letter: "ne-002.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

@@ -1,0 +1,23 @@
+schema_version: 1
+id: "uc1-005"
+jurisdiction: "us-il"
+holder_id: "us-chicago-police-department"
+law: "us-state-records"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-21"
+summary: "Request for Chicago Police Department UFO and UAP calls, dispatch logs and incident reports"
+text_ref: "texts/en-house-style.md"
+letter: "uc1-005.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}
+  - {"date": "2026-12-21", "kind": "acknowledged", "state": "filed"}

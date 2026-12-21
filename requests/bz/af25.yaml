@@ -1,0 +1,22 @@
+schema_version: 1
+id: "af25"
+jurisdiction: "bz"
+holder_id: "bz-belize-archives-and-records-service"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for access details for ANR-BOX 15, ANR-BOX 52, ANR-BOX 53, ASR-307, ASR-598 and ASR-975"
+text_ref: "texts/en-house-style.md"
+letter: "af25.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

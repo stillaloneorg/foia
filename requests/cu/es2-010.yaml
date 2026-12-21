@@ -1,0 +1,22 @@
+schema_version: 1
+id: "es2-010"
+jurisdiction: "cu"
+holder_id: "cu-instituto-de-geofisica-y-astronomia"
+law: "voluntary"
+language: "es"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Oriente de Cuba — estudio de los destellos del 19 y 20 de marzo de 2021"
+text_ref: "texts/es-access-request.md"
+letter: "es2-010.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w1-039"
+jurisdiction: "br"
+holder_id: "br-secretaria-de-defesa-social-de-pernambuco"
+law: "br-lai"
+language: "pt"
+channel: "portal"
+filed_by: "fred"
+date_filed: "2026-12-18"
+legal_deadline: "2027-01-07"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-18"
+summary: "Cabrobó · Ofício 377/DPI de 1969"
+text_ref: "texts/pt-br-lai-short.md"
+letter: "w1-039.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-18", "kind": "filed", "state": "filed"}

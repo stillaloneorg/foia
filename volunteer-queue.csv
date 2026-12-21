@@ -1,0 +1,71 @@
+id,jurisdiction,holder_id,availability,reason
+am01,ca,ca-library-and-archives-canada,fred-files-first,"Fred Estante can ask informally from abroad; a formal request needs a citizen, a resident or someone present in the country."
+an-015,ca,ca-library-and-archives-canada,fred-files-first,"Fred Estante can ask informally from abroad; a formal request needs a citizen, a resident or someone present in the country."
+an-016,ca,ca-innovation-science-and-economic-development-canada,fred-files-first,"Fred Estante can ask informally from abroad; a formal request needs a citizen, a resident or someone present in the country."
+an-090,ca,ca-national-research-council-canada,fred-files-first,"Fred Estante can ask informally from abroad; a formal request needs a citizen, a resident or someone present in the country."
+an-094,ca,ca-social-sciences-and-humanities-research-council,fred-files-first,"Fred Estante can ask informally from abroad; a formal request needs a citizen, a resident or someone present in the country."
+an-070,eu,eu-council-of-the-european-union,fred-files-first,"Requests from abroad are discretionary, so Fred Estante files first; a local can follow if it is ignored or refused."
+an-096,eu,eu-european-parliament,fred-files-first,"Requests from abroad are discretionary, so Fred Estante files first; a local can follow if it is ignored or refused."
+ref-60492fd0,eu,eu-general-secretariat-of-the-council-of-the-european-union,fred-files-first,"Access for others than citizens and residents is unconfirmed, so Fred Estante files first."
+ref-cda95d1b,eu,eu-european-union-aviation-safety-agency,local-only,The access law gives an enforceable right only to residents or citizens of the jurisdiction.
+am-039,in,in-government-college-dharamshala-principal,local-only,The Right to Information Act gives the right to file only to Indian citizens.
+am-041,in,in-lahaul-and-spiti-district-police-superintendent-s-office,local-only,The Right to Information Act gives the right to file only to Indian citizens.
+am-042,in,in-ministry-of-home-affairs-director-delhi-dp,local-only,The Right to Information Act gives the right to file only to Indian citizens.
+am-043,in,in-space-applications-centre-isro-ahmedabad,local-only,The Right to Information Act gives the right to file only to Indian citizens.
+an-009,nz,nz-new-zealand-defence-force,fred-files-first,"Fred Estante can ask informally from abroad; a formal request needs a citizen, a resident or someone present in the country."
+ref-32096c2e,nz,nz-new-zealand-defence-force,fred-files-first,"Fred Estante can ask informally from abroad; a formal request needs a citizen, a resident or someone present in the country."
+ref-32bac34d,nz,nz-civil-aviation-authority-of-new-zealand,fred-files-first,"Fred Estante can ask informally from abroad; a formal request needs a citizen, a resident or someone present in the country."
+ref-6820c486,nz,nz-new-zealand-police,fred-files-first,"Fred Estante can ask informally from abroad; a formal request needs a citizen, a resident or someone present in the country."
+ref-6e6a3c9a,nz,nz-new-zealand-defence-force,fred-files-first,"Fred Estante can ask informally from abroad; a formal request needs a citizen, a resident or someone present in the country."
+ref-b994db51,nz,nz-department-of-the-prime-minister-and-cabinet-new-zealand,fred-files-first,"Fred Estante can ask informally from abroad; a formal request needs a citizen, a resident or someone present in the country."
+ref-f5139132,nz,nz-ministry-of-business-innovation-and-employment,fred-files-first,"Fred Estante can ask informally from abroad; a formal request needs a citizen, a resident or someone present in the country."
+as01,tw,tw-national-archives-administration,fred-files-first,"Access depends on reciprocity with the requester's country, so Fred Estante files first."
+alabama-002,us-al,us-alabama-law-enforcement-agency-highway-patrol,local-only,The access law gives an enforceable right only to residents or citizens of the jurisdiction.
+alabama-003,us-al,us-alabama-national-guard-military-department,local-only,The access law gives an enforceable right only to residents or citizens of the jurisdiction.
+uc2-059,us-al,us-huntsville-police-department,local-only,The access law gives an enforceable right only to residents or citizens of the jurisdiction.
+uc2-060,us-al,us-limestone-county-sheriff-s-office,local-only,The access law gives an enforceable right only to residents or citizens of the jurisdiction.
+uc2-073,us-al,us-madison-county-sheriff-s-office,local-only,The access law gives an enforceable right only to residents or citizens of the jurisdiction.
+uc2-098,us-al,us-morgan-county-sheriff-s-office,local-only,The access law gives an enforceable right only to residents or citizens of the jurisdiction.
+arkansas-001,us-ar,us-arkansas-state-police,local-only,The access law gives an enforceable right only to citizens of the jurisdiction.
+arkansas-002,us-ar,us-arkansas-department-of-the-military-national-guard,local-only,The access law gives an enforceable right only to citizens of the jurisdiction.
+delaware-001,us-de,us-delaware-state-police,fred-files-first,"Access from outside the state is discretionary, so Fred Estante files first; a local can follow if it is ignored or refused."
+delaware-002,us-de,us-delaware-national-guard-joint-force-headquarters,fred-files-first,"Access from outside the state is discretionary, so Fred Estante files first; a local can follow if it is ignored or refused."
+idaho-001,us-id,us-idaho-commission-on-the-arts-folklife,local-only,The access law gives an enforceable right only to residents or citizens of the jurisdiction.
+idaho-002,us-id,us-idaho-state-police,local-only,The access law gives an enforceable right only to residents or citizens of the jurisdiction.
+idaho-003,us-id,us-idaho-military-division-idaho-national-guard,local-only,The access law gives an enforceable right only to residents or citizens of the jurisdiction.
+uc2-032,us-id,us-ada-county-sheriff-s-office,local-only,The access law gives an enforceable right only to residents or citizens of the jurisdiction.
+uc1-071,us-ky,us-louisville-metro-police-department,local-only,The access law gives an enforceable right only to residents or citizens of the jurisdiction.
+uc1-072,us-ky,us-jefferson-county-sheriff-s-office,local-only,The access law gives an enforceable right only to residents or citizens of the jurisdiction.
+uc2-016,us-ky,us-lexington-police-department,local-only,The access law gives an enforceable right only to residents or citizens of the jurisdiction.
+uc2-079,us-ky,us-fayette-county-sheriff-s-office,local-only,The access law gives an enforceable right only to residents or citizens of the jurisdiction.
+new-hampshire-001,us-nh,us-department-of-safety-division-of-state-police,fred-files-first,"Requests from abroad are discretionary, so Fred Estante files first; a local can follow if it is ignored or refused."
+new-hampshire-002,us-nh,us-department-of-military-affairs-and-veterans-services-adjutant-gener,fred-files-first,"Requests from abroad are discretionary, so Fred Estante files first; a local can follow if it is ignored or refused."
+uc2-017,us-nj,us-jersey-city-police-department,fred-files-first,"Filing needs statutory certifications, so Fred Estante files first."
+uc2-047,us-nj,us-newark-police-department,fred-files-first,"Filing needs statutory certifications, so Fred Estante files first."
+uc2-070,us-nj,us-essex-county-sheriff-s-office,fred-files-first,"Filing needs statutory certifications, so Fred Estante files first."
+uc2-072,us-nj,us-hudson-county-sheriff-s-office,fred-files-first,"Filing needs statutory certifications, so Fred Estante files first."
+pennsylvania-001,us-pa,us-pennsylvania-emergency-management-agency,local-only,The access law gives standing only to legal US residents.
+pennsylvania-002,us-pa,us-pennsylvania-state-police,local-only,The access law gives standing only to legal US residents.
+pennsylvania-003,us-pa,us-department-of-military-and-veterans-affairs-pennsylvania-national-g,local-only,The access law gives standing only to legal US residents.
+ref-2600591a,us-pa,us-pennsylvania-office-of-the-governor,local-only,The access law gives standing only to legal US residents.
+ref-5ac4f2e9,us-pa,us-pennsylvania-office-of-open-records,local-only,The access law gives standing only to legal US residents.
+ref-f1ce7701,us-pa,us-pennsylvania-emergency-management-agency,local-only,The access law gives standing only to legal US residents.
+uc1-015,us-pa,us-philadelphia-police-department,local-only,The access law gives standing only to legal US residents.
+uc1-016,us-pa,us-philadelphia-sheriff-s-office,local-only,The access law gives standing only to legal US residents.
+uc2-034,us-pa,us-pittsburgh-bureau-of-police,local-only,The access law gives standing only to legal US residents.
+uc2-038,us-pa,us-allegheny-county-sheriff-s-office,local-only,The access law gives standing only to legal US residents.
+tennessee-002,us-tn,us-tennessee-department-of-safety-and-homeland-security-highway-patrol,local-only,The access law gives an enforceable right only to citizens of the jurisdiction.
+tennessee-003,us-tn,us-tennessee-military-department-national-guard,local-only,The access law gives an enforceable right only to citizens of the jurisdiction.
+uc1-056,us-tn,us-metropolitan-nashville-police-department,local-only,The access law gives an enforceable right only to citizens of the jurisdiction.
+uc1-057,us-tn,us-davidson-county-sheriff-s-office,local-only,The access law gives an enforceable right only to citizens of the jurisdiction.
+uc1-077,us-tn,us-memphis-police-department,local-only,The access law gives an enforceable right only to citizens of the jurisdiction.
+uc1-078,us-tn,us-shelby-county-sheriff-s-office,local-only,The access law gives an enforceable right only to citizens of the jurisdiction.
+uc1-111,us-va,us-virginia-beach-police-department,fred-files-first,"Access from outside the state is discretionary, so Fred Estante files first; a local can follow if it is ignored or refused."
+uc1-112,us-va,us-virginia-beach-sheriff-s-office,fred-files-first,"Access from outside the state is discretionary, so Fred Estante files first; a local can follow if it is ignored or refused."
+uc2-015,us-va,us-chesapeake-police-department,fred-files-first,"Access from outside the state is discretionary, so Fred Estante files first; a local can follow if it is ignored or refused."
+uc2-037,us-va,us-richmond-police-department,fred-files-first,"Access from outside the state is discretionary, so Fred Estante files first; a local can follow if it is ignored or refused."
+uc2-093,us-va,us-chesapeake-sheriff-s-office,fred-files-first,"Access from outside the state is discretionary, so Fred Estante files first; a local can follow if it is ignored or refused."
+uc2-095,us-va,us-richmond-city-sheriff-s-office,fred-files-first,"Access from outside the state is discretionary, so Fred Estante files first; a local can follow if it is ignored or refused."
+virginia-001,us-va,us-virginia-department-of-conservation-and-recreation-southwest-virgin,fred-files-first,"Access from outside the state is discretionary, so Fred Estante files first; a local can follow if it is ignored or refused."
+virginia-002,us-va,us-virginia-state-police,fred-files-first,"Access from outside the state is discretionary, so Fred Estante files first; a local can follow if it is ignored or refused."
+virginia-003,us-va,us-virginia-department-of-military-affairs-national-guard,fred-files-first,"Access from outside the state is discretionary, so Fred Estante files first; a local can follow if it is ignored or refused."

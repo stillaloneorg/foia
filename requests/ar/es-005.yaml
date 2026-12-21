@@ -1,0 +1,22 @@
+schema_version: 1
+id: "es-005"
+jurisdiction: "ar"
+holder_id: "ar-fuerza-aerea-argentina-cefae-ciae-y-escuela-superior-de-guerra-aere"
+law: "ar-27275"
+language: "es"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Solicitud de acceso a la información pública — CEFAE y CIAE · organización, actuaciones históricas y actividad de 2026"
+text_ref: "texts/es-access-request.md"
+letter: "es-005.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w3-0476"
+jurisdiction: "br-pa"
+holder_id: "br-fundacao-cultural-do-para"
+law: "br-lai"
+language: "pt"
+channel: "portal"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: "2027-01-08"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Página 18 de O Liberal de 04/11/1977 com a matéria sobre o relato de queda em Acará"
+text_ref: "texts/pt-br-lai-short.md"
+letter: "w3-0476.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

@@ -1,0 +1,23 @@
+schema_version: 1
+id: "ref-6ecc5900"
+jurisdiction: "cz"
+holder_id: "cz-ministerstvo-obrany-cr"
+law: "access-law"
+language: "fr"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-21"
+summary: "Žádost o podmínky dalšího zveřejnění odpovědí MO 86405/2021-8694, MO 28282/2022-8694 a MO 598069/2023-8694"
+text_ref: "texts/fr-house-style.md"
+letter: "ref-6ecc5900.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}
+  - {"date": "2026-12-21", "kind": "acknowledged", "state": "filed"}

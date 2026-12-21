@@ -1,0 +1,22 @@
+schema_version: 1
+id: "es-018"
+jurisdiction: "mx"
+holder_id: "mx-unam"
+law: "mx-lgtaip"
+language: "es"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Solicitud de acceso a la información pública — UNAM · video de Campeche, exposición hemerográfica y alcance de dataciones"
+text_ref: "texts/es-access-request.md"
+letter: "es-018.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

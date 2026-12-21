@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-d5beda25"
+jurisdiction: "gb"
+holder_id: "gb-university-of-reading-special-collections"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for Random House permission to consult BH1 PR/1224 and BH1 RR1/166"
+text_ref: "texts/en-house-style.md"
+letter: "ref-d5beda25.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

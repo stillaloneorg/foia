@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-62f3d278"
+jurisdiction: "br"
+holder_id: "br-arquivo-nacional-brasilia"
+law: "br-lai"
+language: "pt"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Solicitação de informações sobre a origem do relatório da Operação Prato no arquivo br_dfanbsb_arx_0_0_0322_d0001de0001.pdf"
+text_ref: "texts/pt-br-lai-house-style.md"
+letter: "ref-62f3d278.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

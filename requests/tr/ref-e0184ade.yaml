@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-e0184ade"
+jurisdiction: "tr"
+holder_id: "tr-presidency-of-state-archives-ottoman-archives-istanbul"
+law: "voluntary"
+language: "tr"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Osmanlı Arşivi — BOA-HAT.1622.43-1 için künye ve çoğaltma koşulları"
+text_ref: ""
+letter: "ref-e0184ade.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

@@ -1,0 +1,23 @@
+schema_version: 1
+id: "cwb-c2"
+jurisdiction: "br"
+holder_id: "br-comando-da-aeronautica-decea-cindacta-ii"
+law: "br-lai"
+language: "pt"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-20"
+legal_deadline: "2027-01-11"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-20"
+summary: "Pedido de registros do CINDACTA II sobre ocorrências de tráfego não identificado na região de Curitiba"
+text_ref: "texts/pt-br-lai-house-style.md"
+letter: "cwb-c2.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-20", "kind": "filed", "state": "filed"}
+  - {"date": "2026-12-20", "kind": "acknowledged", "state": "filed"}

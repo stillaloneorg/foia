@@ -1,0 +1,22 @@
+schema_version: 1
+id: "eu-l008"
+jurisdiction: "de"
+holder_id: "de-bundesarchiv-koblenz"
+law: "voluntary"
+language: "de"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-20"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-20"
+summary: "Bitte um Auskunft und Kopie zur Akte des Bundesgrenzschutzes zu Grenzverletzungen einschließlich Meldungen über unidentifizierte Flugobjekte, 9c5e1e36-e659-4c1f-8706-dd3ee379d7e1"
+text_ref: "texts/de-house-style.md"
+letter: "eu-l008.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-20", "kind": "filed", "state": "filed"}

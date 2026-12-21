@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w2-012"
+jurisdiction: "br-sp"
+holder_id: "br-instituto-de-pesquisas-tecnologicas-do-estado-de-sao-paulo"
+law: "br-lai"
+language: "pt"
+channel: "portal"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Relatório de Ensaio 1 085 817-203"
+text_ref: "texts/pt-br-lai-short.md"
+letter: "w2-012.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

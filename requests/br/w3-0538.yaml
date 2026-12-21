@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w3-0538"
+jurisdiction: "br"
+holder_id: "br-casa-civil-da-presidencia-da-republica"
+law: "br-lai"
+language: "pt"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-20"
+legal_deadline: "2027-01-11"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-20"
+summary: "Pedido de cópia do ofício de 2025 do Comando do Exército à CMRI sobre os RIC 679/2011 e 3515/2018"
+text_ref: "texts/pt-br-lai-house-style.md"
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-20", "kind": "filed", "state": "filed"}

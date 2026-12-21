@@ -1,0 +1,23 @@
+schema_version: 1
+id: "oregon-002"
+jurisdiction: "us-or"
+holder_id: "us-university-of-oregon-special-collections-and-university-archives"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for drafts and correspondence for J. Hugh Pruett's July 26, 1953 column on flying saucers"
+text_ref: "texts/en-house-style.md"
+letter: "oregon-002.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}
+  - {"date": "2026-12-19", "kind": "acknowledged", "state": "filed"}

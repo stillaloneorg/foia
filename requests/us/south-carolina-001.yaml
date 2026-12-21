@@ -1,0 +1,22 @@
+schema_version: 1
+id: "south-carolina-001"
+jurisdiction: "us-sc"
+holder_id: "us-university-of-south-carolina-south-caroliniana-library"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for Newberry newspaper index entries on flying saucer reports in The Sun, 1950 and 1951"
+text_ref: "texts/en-house-style.md"
+letter: "south-carolina-001.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w2-192"
+jurisdiction: "br"
+holder_id: "br-instituto-nacional-de-pesquisas-espaciais"
+law: "br-lai"
+language: "pt"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: "2027-01-11"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Capanema · verificação do clarão de 2026-06-16"
+text_ref: "texts/pt-br-lai-short.md"
+letter: "w2-192.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

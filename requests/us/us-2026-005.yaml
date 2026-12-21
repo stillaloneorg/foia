@@ -1,0 +1,22 @@
+schema_version: 1
+id: "us-2026-005"
+jurisdiction: "us"
+holder_id: "us-nara-office-of-presidential-libraries-and-individual-libraries"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "UAP systematic-review releases at presidential libraries: release manifests and notice IDs"
+text_ref: "texts/en-house-style.md"
+letter: "us-2026-005.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

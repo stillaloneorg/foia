@@ -1,0 +1,22 @@
+schema_version: 1
+id: "an-088"
+jurisdiction: "au"
+holder_id: "au-national-archives-of-australia"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Access status of Queensland Flying Saucer Bureau Volume 1, A6122, 2155"
+text_ref: "texts/en-direct-style.md"
+letter: "an-088.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

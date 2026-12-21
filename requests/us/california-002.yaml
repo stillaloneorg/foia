@@ -1,0 +1,22 @@
+schema_version: 1
+id: "california-002"
+jurisdiction: "us-ca"
+holder_id: "us-cal-poly-humboldt-special-collections"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for the UFO pamphlet inventory and Times-Standard microfilm references"
+text_ref: "texts/en-house-style.md"
+letter: "california-002.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

@@ -1,0 +1,22 @@
+schema_version: 1
+id: "california-004"
+jurisdiction: "us-ca"
+holder_id: "us-san-diego-state-university-special-collections-and-university-archi"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for flying-saucer entries in the Craig Baldwin Collection, MS-0613, Aliens and Space subseries"
+text_ref: "texts/en-house-style.md"
+letter: "california-004.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

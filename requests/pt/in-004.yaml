@@ -1,0 +1,23 @@
+schema_version: 1
+id: "in-004"
+jurisdiction: "pt"
+holder_id: "pt-secretaria-geral-do-ministerio-da-administracao-interna"
+law: "access-law"
+language: "pt"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-21"
+summary: "Pesquisa no arquivo dos governos civis sobre a associação GIFI"
+text_ref: ""
+letter: "in-004.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}
+  - {"date": "2026-12-21", "kind": "acknowledged", "state": "filed"}

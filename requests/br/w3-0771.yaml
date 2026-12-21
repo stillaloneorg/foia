@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w3-0771"
+jurisdiction: "br"
+holder_id: "br-ministerio-das-relacoes-exteriores"
+law: "br-lai"
+language: "pt"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: "2027-01-11"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Expediente da Embaixada em Washington que encaminhou o questionário NICAP ao adido aeronáutico · 1979-04 a 1979-05"
+text_ref: "texts/pt-br-lai-short.md"
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

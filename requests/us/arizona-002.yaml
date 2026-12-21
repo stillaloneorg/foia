@@ -1,0 +1,23 @@
+schema_version: 1
+id: "arizona-002"
+jurisdiction: "us-az"
+holder_id: "us-arizona-state-library-archives-and-public-records"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for Arizona state correspondence on flying saucer reports in July 1947"
+text_ref: "texts/en-house-style.md"
+letter: "arizona-002.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}
+  - {"date": "2026-12-19", "kind": "acknowledged", "state": "filed"}

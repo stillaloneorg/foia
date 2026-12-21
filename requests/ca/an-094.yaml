@@ -1,0 +1,22 @@
+schema_version: 1
+id: "an-094"
+jurisdiction: "ca"
+holder_id: "ca-social-sciences-and-humanities-research-council"
+law: "ca-atia"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Sky Canada research funding review and any associated public award summaries"
+text_ref: "texts/en-direct-style.md"
+letter: "an-094.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

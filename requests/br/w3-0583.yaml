@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w3-0583"
+jurisdiction: "br"
+holder_id: "br-comando-do-exercito"
+law: "br-lai"
+language: "pt"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: "2027-01-11"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Expediente brasileiro que registra a autorização de entrada de oficiais da Missão Militar dos Estados Unidos no forte…"
+text_ref: "texts/pt-br-lai-short.md"
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

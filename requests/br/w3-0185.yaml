@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w3-0185"
+jurisdiction: "br"
+holder_id: "br-comando-do-exercito"
+law: "br-lai"
+language: "pt"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-21"
+legal_deadline: "2027-01-11"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-21"
+summary: "Decisão que encerrou a apuração sobre os anexos faltantes vinculada à referência CGU 632/2023, caso concluída"
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-21", "kind": "filed", "state": "filed"}

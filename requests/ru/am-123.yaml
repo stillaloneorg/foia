@@ -1,0 +1,22 @@
+schema_version: 1
+id: "am-123"
+jurisdiction: "ru"
+holder_id: "ru"
+law: "access-law"
+language: "ru"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Материалы совещания по Петрозаводскому феномену 1 ноября 1977 года"
+text_ref: ""
+letter: "am-123.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w3-0533"
+jurisdiction: "br"
+holder_id: "br-ministerio-das-relacoes-exteriores"
+law: "br-lai"
+language: "pt"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: "2027-01-11"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Resposta do Itamaraty ao questionário do UFO Manual referido em ARX.0.0.12, caso registrada em expediente próprio …"
+text_ref: "texts/pt-br-lai-short.md"
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

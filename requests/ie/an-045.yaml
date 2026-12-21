@@ -1,0 +1,22 @@
+schema_version: 1
+id: "an-045"
+jurisdiction: "ie"
+holder_id: "ie-irish-aviation-authority"
+law: "ie-foi"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-20"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-20"
+summary: "Shannon unusual air activity report of November 2018"
+text_ref: "texts/en-direct-style.md"
+letter: "an-045.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-20", "kind": "filed", "state": "filed"}

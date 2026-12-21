@@ -1,0 +1,22 @@
+schema_version: 1
+id: "us-2026-002"
+jurisdiction: "us"
+holder_id: "us-university-of-illinois-archives"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Permission to publish transcriptions of Edwin B. Peebles papers correspondence on UFOs (Record Series 35/2/50)"
+text_ref: "texts/en-house-style.md"
+letter: "us-2026-002.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

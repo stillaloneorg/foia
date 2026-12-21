@@ -1,0 +1,22 @@
+schema_version: 1
+id: "west-virginia-003"
+jurisdiction: "us-wv"
+holder_id: "us-west-virginia-legislature-office-of-reference-and-information"
+law: "us-state-records"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for source records for the Flatwoods entry in the 2017–2018 West Virginia Blue Book, page 972"
+text_ref: "texts/en-house-style.md"
+letter: "west-virginia-003.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

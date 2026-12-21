@@ -1,0 +1,22 @@
+schema_version: 1
+id: "es-010"
+jurisdiction: "es"
+holder_id: "es-archivo-historico-del-ejercito-del-aire-y-del-espacio"
+law: "voluntary"
+language: "es"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Solicitud de acceso a la información pública — Localización de transferencias de la serie OVNI y dos monografías"
+text_ref: "texts/es-access-request.md"
+letter: "es-010.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

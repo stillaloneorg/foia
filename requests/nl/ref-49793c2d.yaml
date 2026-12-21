@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-49793c2d"
+jurisdiction: "nl"
+holder_id: "nl-ministerie-van-onderwijs-cultuur-en-wetenschap"
+law: "access-law"
+language: "nl"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Verzoek om toegangen tot overgebrachte correspondentie van de Eerste Kamer over ongeïdentificeerde vliegende objecten"
+text_ref: ""
+letter: "ref-49793c2d.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

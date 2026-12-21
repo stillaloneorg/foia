@@ -1,0 +1,589 @@
+holder_id,name,jurisdiction,public_contact,source_url,checked_at,fee_rule
+ae-international-astronomical-center-iac,International Astronomical Center (IAC),ae,info@astronomycenter.net,,,unknown
+ae-sharjah-space-and-astronomy-hub,Sharjah Space and Astronomy Hub,ae,,,,unknown
+ar-archivo-general-de-la-nacion,Archivo General de la Nación,ar,infopublica@mininterior.gob.ar,,,unknown
+ar-armada-argentina,Armada Argentina,ar,accesoalainformacion@defensa.gob.ar,,,unknown
+ar-camara-de-diputados-de-la-provincia-de-buenos-aires,Cámara de Diputados de la Provincia de Buenos Aires,ar,contacto@hcdiputados-ba.gov.ar,,,unknown
+ar-comision-nacional-de-actividades-espaciales,Comisión Nacional de Actividades Espaciales,ar,accesoalainformacion@conae.gob.ar,,,unknown
+ar-comision-provincial-por-la-memoria,Comisión Provincial por la Memoria,ar,archivo@comisionporlamemoria.org,,,unknown
+ar-conicet-instituto-de-astronomia-y-fisica-del-espacio,CONICET — Instituto de Astronomía y Física del Espacio,ar,,,,unknown
+ar-fuerza-aerea-argentina-cefae-ciae-y-escuela-superior-de-guerra-aere,"Fuerza Aérea Argentina (CEFAE, CIAE y Escuela Superior de Guerra Aérea)",ar,accesoalainformacion@defensa.gob.ar,,,unknown
+ar-fuerza-aerea-argentina-ciae-and-former-cefae,"Fuerza Aérea Argentina, CIAE and former CEFAE",ar,,,,unknown
+ar-honorable-senado-de-la-nacion,Honorable Senado de la Nación,ar,transparencia@senado.gob.ar,,,unknown
+ar-ministerio-de-defensa-de-la-nacion,Ministerio de Defensa de la Nación,ar,accesoalainformacion@defensa.gob.ar,,,unknown
+ar-ministerio-de-seguridad-nacional,Ministerio de Seguridad Nacional,ar,acceso.infopublica@minseg.gob.ar,,,unknown
+ar-servicio-de-hidrografia-naval,Servicio de Hidrografía Naval,ar,accesoalainformacion@defensa.gob.ar,,,unknown
+ar-unknown-holder,Unknown holder,ar,archivo@comisionporlamemoria.org,,,unknown
+at-parlamentsarchiv-osterreich,Parlamentsarchiv Österreich,at,archiv@parlament.gv.at,,,unknown
+au-airservices-australia,Airservices Australia,au,foi@airservicesaustralia.com,,,unknown
+au-australian-transport-safety-bureau,Australian Transport Safety Bureau,au,FOI-ATSB@atsb.gov.au,,,unknown
+au-department-of-defence-australia,Department of Defence (Australia),au,foi@defence.gov.au,,,unknown
+au-department-of-foreign-affairs-and-trade,Department of Foreign Affairs and Trade,au,foi@dfat.gov.au,,,unknown
+au-department-of-industry-science-and-resources,"Department of Industry, Science and Resources",au,FOI@industry.gov.au,,,unknown
+au-national-archives-of-australia,National Archives of Australia,au,copyright@naa.gov.au,,,fee-possible
+au-unknown-holder,Unknown holder,au,foi@dfat.gov.au,,,unknown
+be-archives-generales-du-royaume,Archives générales du Royaume,be,archives.generales@arch.be,,,unknown
+be-chambre-des-representants-documentation-et-archives,"Chambre des représentants, Documentation et Archives",be,doc.archives@lachambre.be,,,unknown
+be-musee-royal-de-l-armee-centre-de-documentation,"Musée royal de l’Armée, Centre de documentation",be,cdoc.klm-mra@warheritage.be,,,unknown
+be-unknown-holder,Unknown holder,be,MOD-PUBADMIN_OPENBESTUUR@mil.be,,,unknown
+bg,Комисия по досиетата,bg,info@comdos.bg,,,unknown
+bo-agencia-boliviana-de-energia-nuclear,Agencia Boliviana de Energía Nuclear,bo,aben.informa@aben.gob.bo,,,unknown
+bo-archivo-y-biblioteca-nacionales-de-bolivia,Archivo y Biblioteca Nacionales de Bolivia,bo,,,,unknown
+bo-gobierno-autonomo-municipal-de-tarija,Gobierno Autónomo Municipal de Tarija,bo,municipio@tarija.bo,,,unknown
+bo-universidad-autonoma-juan-misael-saracho,Universidad Autónoma Juan Misael Saracho,bo,,,,unknown
+br-abin-agencia-brasileira-de-inteligencia,ABIN - Agência Brasileira de Inteligência,br,,,,unknown
+br-agencia-brasileira-de-inteligencia,Agência Brasileira de Inteligência,br,,,,unknown
+br-agencia-espacial-brasileira,Agência Espacial Brasileira,br,,,,unknown
+br-agencia-nacional-de-aviacao-civil,Agência Nacional de Aviação Civil,br,,,,unknown
+br-agencia-nacional-de-mineracao,Agência Nacional de Mineração,br,,,,unknown
+br-arquivo-nacional,Arquivo Nacional,br,consultasdf@an.gov.br,,,unknown
+br-arquivo-nacional-brasilia,"Arquivo Nacional, Brasília",br,consultasdf@arquivonacional.gov.br,,,unknown
+br-arquivo-publico-do-estado-da-bahia,Arquivo Público do Estado da Bahia,br-ba,,,,unknown
+br-arquivo-publico-do-estado-do-para,Arquivo Público do Estado do Pará,br-pa,,,,unknown
+br-arquivo-publico-do-estado-do-rio-de-janeiro,Arquivo Público do Estado do Rio de Janeiro,br-rj,https://www.rj.gov.br/ouverj/,,,unknown
+br-arquivo-publico-do-parana,Arquivo Público do Paraná,br,consultasai@seap.pr.gov.br,,,unknown
+br-camara-dos-deputados,Câmara dos Deputados,br,https://www.camara.leg.br/fale-conosco,,,unknown
+br-camara-municipal-de-campinas,Câmara Municipal de Campinas,br,,,,unknown
+br-casa-civil-da-presidencia-da-republica,Casa Civil da Presidência da República,br,,,,unknown
+br-comando-da-aeronautica,Comando da Aeronáutica,br,,,,unknown
+br-comando-da-aeronautica-decea-cindacta-ii,Comando da Aeronáutica (DECEA / CINDACTA II),br,,,,unknown
+br-comando-da-marinha,Comando da Marinha,br,,,,unknown
+br-comando-do-exercito,Comando do Exército,br,,,,unknown
+br-comissao-nacional-de-energia-nuclear,Comissão Nacional de Energia Nuclear,br,,,,unknown
+br-controladoria-geral-da-uniao,Controladoria-Geral da União,br,,,,unknown
+br-corpo-de-bombeiros-militar-de-minas-gerais,Corpo de Bombeiros Militar de Minas Gerais,br,,,,unknown
+br-corpo-de-bombeiros-militar-do-estado-do-rio-de-janeiro,Corpo de Bombeiros Militar do Estado do Rio de Janeiro,br-rj,,,,unknown
+br-corpo-de-bombeiros-militar-do-para,Corpo de Bombeiros Militar do Pará,br-pa,,,,unknown
+br-empresa-brasileira-de-correios-e-telegrafos,Empresa Brasileira de Correios e Telégrafos,br,,,,unknown
+br-fundacao-cultural-do-para,Fundação Cultural do Pará,br-pa,https://www.sistemas.pa.gov.br/esic/public/main/index.xhtml,,,unknown
+br-fundacao-nacional-dos-povos-indigenas,Fundação Nacional dos Povos Indígenas,br,,,,unknown
+br-governo-do-estado-de-sao-paulo,Governo do Estado de São Paulo,br-sp,https://fala.sp.gov.br/,,,unknown
+br-infraero,Infraero,br,,,,unknown
+br-instituto-chico-mendes-de-conservacao-da-biodiversidade,Instituto Chico Mendes de Conservação da Biodiversidade,br,,,,unknown
+br-instituto-de-pesquisas-tecnologicas-do-estado-de-sao-paulo,Instituto de Pesquisas Tecnológicas do Estado de São Paulo,br-sp,https://fala.sp.gov.br/,,,unknown
+br-instituto-nacional-de-meteorologia,Instituto Nacional de Meteorologia,br,,,,unknown
+br-instituto-nacional-de-pesquisas-espaciais,Instituto Nacional de Pesquisas Espaciais,br,,,,unknown
+br-justica-federal-do-acre,Justiça Federal do Acre,br,nuouv@trf1.jus.br,,,unknown
+br-ministerio-da-agricultura-e-pecuaria,Ministério da Agricultura e Pecuária,br,,,,unknown
+br-ministerio-da-ciencia-tecnologia-e-inovacao,"Ministério da Ciência, Tecnologia e Inovação",br,,,,unknown
+br-ministerio-da-defesa,Ministério da Defesa,br,,,,unknown
+br-ministerio-das-comunicacoes,Ministério das Comunicações,br,,,,unknown
+br-ministerio-das-relacoes-exteriores,Ministério das Relações Exteriores,br,,,,unknown
+br-ministerio-de-portos-e-aeroportos,Ministério de Portos e Aeroportos,br,,,,unknown
+br-museu-de-astronomia-e-ciencias-afins,Museu de Astronomia e Ciências Afins,br,,,,unknown
+br-nav-brasil,NAV Brasil,br,,,,unknown
+br-observatorio-nacional,Observatório Nacional,br,,,,unknown
+br-petrobras,Petrobras,br,,,,unknown
+br-policia-civil-do-espirito-santo,Polícia Civil do Espírito Santo,br-es,,,,unknown
+br-policia-civil-do-estado-de-sao-paulo,Polícia Civil do Estado de São Paulo,br-sp,https://fala.sp.gov.br/,,,unknown
+br-policia-civil-do-estado-do-para,Polícia Civil do Estado do Pará,br-pa,https://www.sistemas.pa.gov.br/esic/public/main/index.xhtml,,,unknown
+br-policia-civil-do-estado-do-rio-de-janeiro,Polícia Civil do Estado do Rio de Janeiro,br,https://www.rj.gov.br/ouverj/,,,unknown
+br-policia-federal,Polícia Federal,br,,,,unknown
+br-policia-militar-de-minas-gerais,Polícia Militar de Minas Gerais,br,,,,unknown
+br-policia-militar-de-pernambuco,Polícia Militar de Pernambuco,br-pe,,,,unknown
+br-policia-militar-de-rondonia,Polícia Militar de Rondônia,br-ro,,,,unknown
+br-policia-militar-do-distrito-federal,Polícia Militar do Distrito Federal,br-df,,,,unknown
+br-policia-militar-do-estado-de-sao-paulo,Polícia Militar do Estado de São Paulo,br-sp,https://fala.sp.gov.br/,,,unknown
+br-policia-militar-do-estado-do-rio-de-janeiro,Polícia Militar do Estado do Rio de Janeiro,br-rj,,,,unknown
+br-policia-militar-do-para,Polícia Militar do Pará,br-pa,,,,unknown
+br-policia-rodoviaria-federal,Polícia Rodoviária Federal,br,,,,unknown
+br-prefeitura-de-colares,Prefeitura de Colares,br,prefeitura@colares.pa.gov.br,,,unknown
+br-secretaria-da-seguranca-publica-do-estado-de-sao-paulo,Secretaria da Segurança Pública do Estado de São Paulo,br-sp,https://fala.sp.gov.br/,,,unknown
+br-secretaria-de-defesa-social-de-pernambuco,Secretaria de Defesa Social de Pernambuco,br,,,,unknown
+br-secretaria-de-estado-da-saude-de-sao-paulo,Secretaria de Estado da Saúde de São Paulo,br-sp,https://fala.sp.gov.br/,,,unknown
+br-secretaria-de-estado-de-administracao-penitenciaria-do-distrito-fed,Secretaria de Estado de Administração Penitenciária do Distrito Federal,br-df,,,,unknown
+br-secretaria-de-estado-de-saude-publica-do-para,Secretaria de Estado de Saúde Pública do Pará,br-pa,https://www.sistemas.pa.gov.br/esic/public/main/index.xhtml,,,unknown
+br-secretaria-de-estado-de-seguranca-publica-e-defesa-social-do-para,Secretaria de Estado de Segurança Pública e Defesa Social do Pará,br-pa,,,,unknown
+br-servico-geologico-do-brasil-sgb-cprm,Serviço Geológico do Brasil (SGB/CPRM),br,,,,unknown
+br-sgm-servico-geologico-do-brasil,SGM - Serviço Geológico do Brasil,br,,,,unknown
+br-superintendencia-da-policia-tecnico-cientifica-de-sao-paulo,Superintendência da Polícia Técnico-Científica de São Paulo,br-sp,https://fala.sp.gov.br/,,,unknown
+br-superior-tribunal-militar,Superior Tribunal Militar,br,ouvidoria@stm.jus.br,,,unknown
+br-thanks-will-cite-an-sian-code-asked-for-preferred-citation,thanks; will cite AN + SIAN code; asked for preferred citation,br,consultasdf@an.gov.br,,,unknown
+br-universidade-federal-do-para,Universidade Federal do Pará,br,,,,unknown
+br-unknown-holder,Unknown holder,br,consultasdf@an.gov.br,,,unknown
+bz-belize-archives-and-records-service,Belize Archives and Records Service,bz,info@archives.gov.bz,,,unknown
+ca-canadian-nuclear-safety-commission,Canadian Nuclear Safety Commission,ca,atip-aiprp@cnsc-ccsn.gc.ca,,,unknown
+ca-fisheries-and-oceans-canada,Fisheries and Oceans Canada,ca,,,,unknown
+ca-global-affairs-canada,Global Affairs Canada,ca,,,,unknown
+ca-innovation-science-and-economic-development-canada,"Innovation, Science and Economic Development Canada",ca,,,,unknown
+ca-innovation-science-and-economic-development-canada-canadian-space-a,"Innovation, Science and Economic Development Canada + Canadian Space Agency",ca,,,,unknown
+ca-library-and-archives-canada,Library and Archives Canada,ca,daiprp-atipd@bac-lac.gc.ca,,,unknown
+ca-library-and-archives-canada-ottawa,"Library and Archives Canada, Ottawa",ca,,,,unknown
+ca-national-defence,National Defence,ca,ATIP-AIPRP@forces.gc.ca,,,unknown
+ca-national-defence-canadian-armed-forces,National Defence / Canadian Armed Forces,ca,ATIP-AIPRP@forces.gc.ca,,,unknown
+ca-national-defence-directorate-of-flight-safety,"National Defence, Directorate of Flight Safety",ca,ATIP-AIPRP@forces.gc.ca,,,unknown
+ca-national-research-council-canada,National Research Council Canada,ca,atip-aiprp@nrc-cnrc.gc.ca,,,unknown
+ca-privy-council-office,Privy Council Office,ca,ATIP-AIPRP@pco-bcp.gc.ca,,,unknown
+ca-public-safety-canada,Public Safety Canada,ca,atip-aiprp@ps-sp.gc.ca,,,unknown
+ca-royal-canadian-mounted-police,Royal Canadian Mounted Police,ca,atip-aiprp@rcmp-grc.gc.ca,,,unknown
+ca-social-sciences-and-humanities-research-council,Social Sciences and Humanities Research Council,ca,ATIP-AIPRP@sshrc-crsh.gc.ca,,,unknown
+ca-transport-canada,Transport Canada,ca,ATIP-AIPRP@tc.gc.ca,,,unknown
+ca-transportation-safety-board-of-canada,Transportation Safety Board of Canada,ca,atip.aiprp@tsb-bst.gc.ca,,,unknown
+ca-unknown-holder,Unknown holder,ca,info@crkn.ca,,,unknown
+ch-bibliothek-am-guisanplatz,Bibliothek am Guisanplatz,ch,bibliothek@gs-vbs.admin.ch,,,fee-possible
+ch-parlamentsdienste-sekretariat-kvf,"Parlamentsdienste, Sekretariat KVF",ch,,,,unknown
+ch-schweizerisches-bundesarchiv,Schweizerisches Bundesarchiv,ch,info@bar.admin.ch,,,unknown
+ch-skyguide,Skyguide,ch,info@skyguide.ch,,,unknown
+ch-unknown-holder,Unknown holder,ch,,,,unknown
+cl-archivo-nacional-de-chile-arnad,Archivo Nacional de Chile — ARNAD,cl,archivo.nacional@archivonacional.gob.cl,,,unknown
+cl-servicio-nacional-del-patrimonio-cultural,Servicio Nacional del Patrimonio Cultural,cl,archivo.nacional@archivonacional.gob.cl,,,unknown
+cl-unknown-holder,Unknown holder,cl,dgactransparente@dgac.gob.cl,,,unknown
+co-archivo-general-de-la-nacion-de-colombia,Archivo General de la Nación de Colombia,co,contacto@archivogeneral.gov.co,,,unknown
+cr-archivo-nacional-de-costa-rica,Archivo Nacional de Costa Rica,cr,consultasala@dgan.go.cr,,,unknown
+cu-instituto-de-geofisica-y-astronomia,Instituto de Geofísica y Astronomía,cu,apoblacion@citma.gob.cu,,,unknown
+cz-astronomicky-ustav-av-cr,Astronomický ústav AV ČR,cz,info@asu.cas.cz,,,unknown
+cz-ministerstvo-obrany-cr,Ministerstvo obrany ČR,cz,epodatelna@mo.gov.cz,,,unknown
+de-bundesarchiv,Bundesarchiv,de,koblenz@bundesarchiv.de,,,unknown
+de-bundesarchiv-abteilung-militararchiv,Bundesarchiv – Abteilung Militärarchiv,de,militaerarchiv@bundesarchiv.de,,,unknown
+de-bundesarchiv-and-bundestag-research-service,Bundesarchiv and Bundestag research service,de,,,,unknown
+de-bundesarchiv-koblenz,"Bundesarchiv, Koblenz",de,koblenz@bundesarchiv.de,,,unknown
+de-bundesministerium-der-verteidigung,Bundesministerium der Verteidigung,de,,,,unknown
+de-bundesministerium-der-verteidigung-luftwaffe,"Bundesministerium der Verteidigung, Luftwaffe",de,poststelle@bmvg.bund.de,,,unknown
+de-bundesministerium-des-innern,Bundesministerium des Innern,de,poststelle@bmi.bund.de,,,unknown
+de-deutscher-bundestag-parlamentsarchiv,"Deutscher Bundestag, Parlamentsarchiv",de,parlamentsarchiv@bundestag.de,,,unknown
+de-deutscher-bundestag-wissenschaftliche-dienste,"Deutscher Bundestag, Wissenschaftliche Dienste",de,mail@bundestag.de,,,unknown
+de-stadt-und-stiftsarchiv-aschaffenburg,Stadt- und Stiftsarchiv Aschaffenburg,de,stadtarchiv@aschaffenburg.de,,,unknown
+dk-forsvarskommandoen,Forsvarskommandoen,dk,fko@mil.dk,,,unknown
+dk-forsvarskommandoen-flyvevabnet,Forsvarskommandoen / Flyvevåbnet,dk,fko@mil.dk,,,unknown
+dk-rigsarkivet,Rigsarkivet,dk,salg@rigsarkivet.dk,,,fee-possible
+dz-centre-des-archives-nationales-d-algerie,Centre des Archives nationales d’Algérie,dz,,,,unknown
+ec-archivo-historico-nacional-del-ecuador,Archivo Histórico Nacional del Ecuador,ec,info@archivohistoriconacionalec.gob.ec,,,unknown
+ee-estonian-literary-museum-estonian-folklore-archives,"Estonian Literary Museum, Estonian Folklore Archives",ee,era@folklore.ee,,,unknown
+ee-kaitsevagi-ohuvagi,Kaitsevägi / Õhuvägi,ee,,,,unknown
+es-agencia-estatal-de-seguridad-aerea-aesa,Agencia Estatal de Seguridad Aérea (AESA),es,,,,unknown
+es-archivo-historico-del-ejercito-del-aire-y-del-espacio,Archivo Histórico del Ejército del Aire y del Espacio,es,,,,unknown
+es-archivo-naval-de-canarias,Archivo Naval de Canarias,es,,,,unknown
+es-biblioteca-virtual-de-defensa,Biblioteca Virtual de Defensa,es,bibliotecas@oc.mde.es,,,unknown
+es-consejo-de-transparencia-y-buen-gobierno-ctbg,Consejo de Transparencia y Buen Gobierno (CTBG),es,,,,unknown
+es-unknown-holder,Unknown holder,es,,,,unknown
+eu-council-of-the-european-union,Council of the European Union,eu,access@consilium.europa.eu,,,unknown
+eu-european-parliament,European Parliament,eu,Historical-Archives@europarl.europa.eu,,,unknown
+eu-european-union-aviation-safety-agency,European Union Aviation Safety Agency,eu,,,,unknown
+eu-general-secretariat-of-the-council-of-the-european-union,General Secretariat of the Council of the European Union,eu,,,,unknown
+eu-unknown-holder,Unknown holder,eu,Historical-Archives@europarl.europa.eu,,,unknown
+fi-kansallisarkisto,Kansallisarkisto,fi,kirjaamo@kansallisarkisto.fi,,,unknown
+fr-archives-departementales-d-indre-et-loire,Archives départementales d’Indre-et-Loire,fr,archives@departement-touraine.fr,,,unknown
+fr-archives-diplomatiques,Archives diplomatiques,fr,lecture.archives@diplomatie.gouv.fr,,,unknown
+fr-assemblee-nationale-division-des-archives,"Assemblée nationale, Division des archives",fr,archives@assemblee-nationale.fr,,,unknown
+fr-bibliotheque-de-l-observatoire-de-paris,Bibliothèque de l’Observatoire de Paris,fr,la.bibliotheque@obspm.fr,,,unknown
+fr-cnes-geipan,CNES-GEIPAN,fr,,,,unknown
+fr-dgac-et-dsna,DGAC et DSNA,fr,prada.sg@developpement-durable.gouv.fr,,,unknown
+fr-meteo-france,Météo-France,fr,contact@meteo.fr,,,unknown
+fr-ministere-des-armees-et-des-anciens-combattants,Ministère des armées et des anciens combattants,fr,daj.prada.fct@intradef.gouv.fr,,,unknown
+fr-senat-division-des-archives,"Sénat, Division des archives",fr,archives@senat.fr,,,unknown
+fr-unknown-holder,Unknown holder,fr,lecture.archives@diplomatie.gouv.fr,,,unknown
+gb-avon-and-somerset-police,Avon and Somerset Police,gb,https://www.avonandsomerset.police.uk/about/freedom-of-information-and-publication-scheme/freedom-of-information/freedom-of-information-foi-request/make-a-freedom-of-information-request-form/,,,unknown
+gb-cable-wireless-archive,Cable & Wireless Archive,gb,archive@pkporthcurno.com,,,unknown
+gb-cambridgeshire-constabulary,Cambridgeshire Constabulary,gb,https://www.cambs.police.uk/rqo/request/ri/request-information/foi/forms/v1/foi-request-form/,,,unknown
+gb-canterbury-cathedral-archives-and-library,Canterbury Cathedral Archives and Library,gb,archives@canterbury-cathedral.org,,,unknown
+gb-cheshire-constabulary,Cheshire Constabulary,gb,https://www.cheshire.police.uk/rqo/request/ri/request-information/foi/forms/v1/foi-request-form/,,,unknown
+gb-city-of-london-police,City of London Police,gb,https://www.cityoflondon.police.uk/rqo/request/ri/request-information/foi/forms/v1/foi-request-form/,,,unknown
+gb-civil-aviation-authority-uk,Civil Aviation Authority (UK),gb,foi.requests@caa.co.uk,,,unknown
+gb-civil-nuclear-constabulary,Civil Nuclear Constabulary,gb,foi@cnc.pnn.police.uk,,,unknown
+gb-cleveland-police,Cleveland Police,gb,information.rights.requests@cleveland.police.uk,,,unknown
+gb-cumbria-constabulary,Cumbria Constabulary,gb,freedomofinformation@cumbria.police.uk,,,unknown
+gb-department-for-transport,Department for Transport,gb,FOI-Advice-Team-DFT@dft.gov.uk,,,unknown
+gb-derbyshire-constabulary,Derbyshire Constabulary,gb,https://www.derbyshire.police.uk/rqo/request/ri/request-information/foi/forms/v1/foi-request-form/,,,unknown
+gb-devon-cornwall-police,Devon & Cornwall Police,gb,,,,unknown
+gb-dorset-police,Dorset Police,gb,,,,unknown
+gb-durham-constabulary,Durham Constabulary,gb,https://www.durham.police.uk/rqo/request/ri/request-information/foi/forms/v1/foi-request-form/,,,unknown
+gb-dyfed-powys-police,Dyfed-Powys Police,gb,foi@dyfed-powys.police.uk,,,unknown
+gb-edinburgh-city-archives,Edinburgh City Archives,gb,archives@edinburgh.gov.uk,,,unknown
+gb-edinburgh-university-library-heritage-collections,"Edinburgh University Library, Heritage Collections",gb,HeritageCollections@ed.ac.uk,,,unknown
+gb-essex-police,Essex Police,gb,info.rights.of.access@essex.police.uk,,,unknown
+gb-exmoor-society-archive,Exmoor Society Archive,gb,info@exmoorsociety.com,,,unknown
+gb-glasgow-city-archives,Glasgow City Archives,gb,archives@glasgowlife.org.uk,,,unknown
+gb-gloucestershire-archives,Gloucestershire Archives,gb,archives@gloucestershire.gov.uk,,,unknown
+gb-gloucestershire-constabulary,Gloucestershire Constabulary,gb,FOI@gloucestershire.police.uk,,,unknown
+gb-goldsmiths-university-of-london,"Goldsmiths, University of London",gb,special.collections@gold.ac.uk,,,unknown
+gb-greater-manchester-police,Greater Manchester Police,gb,Freedomofinformation@gmp.police.uk,,,unknown
+gb-gwent-police,Gwent Police,gb,FOI@gwent.police.uk,,,unknown
+gb-hampshire-and-isle-of-wight-constabulary,Hampshire and Isle of Wight Constabulary,gb,https://www.hampshire.police.uk/rqo/request/ri/request-information/foi/forms/v2/foi-request-form/,,,unknown
+gb-hertfordshire-constabulary,Hertfordshire Constabulary,gb,https://www.herts.police.uk/rqo/request/ri/request-information/foi/forms/v1/foi-request-form/,,,unknown
+gb-humberside-police,Humberside Police,gb,https://www.humberside.police.uk/rqo/request/ri/request-information/foi/forms/v1/foi-request-form/,,,unknown
+gb-lambeth-palace-library,Lambeth Palace Library,gb,archives@churchofengland.org,,,unknown
+gb-lancashire-constabulary,Lancashire Constabulary,gb,https://www.lancashire.police.uk/rqo/request/ri/request-information/foi/forms/v1/foi-request-form/,,,unknown
+gb-leicestershire-police,Leicestershire Police,gb,https://www.leics.police.uk/rqo/request/ri/request-information/foi/forms/v1/foi-request-form/,,,unknown
+gb-lincolnshire-police,Lincolnshire Police,gb,https://www.lincs.police.uk/rqo/request/ri/request-information/foi/forms/v1/foi-request-form/,,,unknown
+gb-merseyside-police,Merseyside Police,gb,https://www.merseyside.police.uk/rqo/request/ri/request-information/foi/forms/v1/foi-request-form/,,,unknown
+gb-ministry-of-defence-information-management,"Ministry of Defence, information management",gb,CIO-FOI@mod.gov.uk,,,unknown
+gb-ministry-of-defence-police,Ministry of Defence Police,gb,CIO-FOI@mod.gov.uk,,,unknown
+gb-ministry-of-defence-uk,Ministry of Defence (UK),gb,CIO-FOI@mod.gov.uk,,,unknown
+gb-north-wales-police,North Wales Police,gb,freedomofinformationteam@northwales.police.uk,,,unknown
+gb-northamptonshire-police,Northamptonshire Police,gb,freedomofinformation@northants.police.uk,,,unknown
+gb-northern-ireland-office,Northern Ireland Office,gb,foi@nio.gov.uk,,,unknown
+gb-nottinghamshire-office-of-the-police-and-crime-commissioner,Nottinghamshire Office of the Police and Crime Commissioner,gb,officepcc@notts.police.uk,,,unknown
+gb-police-scotland,Police Scotland,gb,foi@scotland.police.uk,,,unknown
+gb-police-service-of-northern-ireland,Police Service of Northern Ireland,gb,FOI@psni.police.uk,,,unknown
+gb-royal-institution-of-great-britain,Royal Institution of Great Britain,gb,archivist@ri.ac.uk,,,unknown
+gb-scottish-government-transport-scotland,Scottish Government (Transport Scotland),gb,foi@gov.scot,,,unknown
+gb-staffordshire-police,Staffordshire Police,gb,foi@staffordshire.police.uk,,,unknown
+gb-the-national-archives,The National Archives,gb,,,,unknown
+gb-their-invite-new-foi-for-the-list-and-copies-of-ufo-uap-responses,their invite: new FOI for the list and copies of UFO/UAP responses,gb,FreedomofInformationTeam@northwales.police.uk,,,unknown
+gb-thread-eproa03097-not-a-sar-asked-to-pass-to-the-foi-team,thread EPROA03097: not a SAR; asked to pass to the FOI team,gb,info.rights.of.access@essex.police.uk,,,unknown
+gb-uk-airprox-board,UK Airprox Board,gb,contact@airproxboard.org,,,unknown
+gb-uk-hydrographic-office,UK Hydrographic Office,gb,UKHO-Secretariat@UKHO.gov.uk,,,unknown
+gb-uk-parliament-house-of-commons-and-house-of-lords-libraries,"UK Parliament, House of Commons and House of Lords Libraries",gb,hcenquiries@parliament.uk,,,unknown
+gb-university-of-bristol-special-collections,University of Bristol Special Collections,gb,special-collections@bristol.ac.uk,,,unknown
+gb-university-of-exeter-cornwall-campus,"University of Exeter, Cornwall Campus",gb,archives@fxplus.ac.uk,,,unknown
+gb-university-of-reading-special-collections,University of Reading Special Collections,gb,specialcollections@reading.ac.uk,,,unknown
+gb-unknown-holder,Unknown holder,gb,freedomofinformationteam@northwales.police.uk,,,unknown
+gb-warwickshire-police,Warwickshire Police,gb,dataprotectionofficerwarks@warwickshire.police.uk,,,unknown
+gb-west-mercia-police,West Mercia Police,gb,information@westmercia.police.uk,,,unknown
+gb-west-midlands-police,West Midlands Police,gb,foi@westmidlands.police.uk,,,unknown
+gb-west-yorkshire-police,West Yorkshire Police,gb,foi@westyorkshire.police.uk,,,unknown
+gb-wiltshire-police,Wiltshire Police,gb,,,,unknown
+gh-public-records-and-archives-administration-department,Public Records and Archives Administration Department,gh,info@praad.gov.gh,,,unknown
+gt-archivo-general-de-centro-america,Archivo General de Centro América,gt,,,,unknown
+gt-ministerio-de-cultura-y-deportes,Ministerio de Cultura y Deportes,gt,,,,unknown
+gw-arquivos-historicos-nacionais-da-guine-bissau,Arquivos Históricos Nacionais da Guiné-Bissau,gw,,,,unknown
+hk-hong-kong-police-force-societies-office,"Hong Kong Police Force, Societies Office",hk,societies-office@police.go,,,unknown
+hk-legislative-council-of-hong-kong,Legislative Council of Hong Kong,hk,enquiry@legco.gov.hk,,,unknown
+hk-wan-chai-district-council-secretariat,Wan Chai District Council Secretariat,hk,,,,unknown
+hk-wong-tai-sin-district-council-secretariat,Wong Tai Sin District Council Secretariat,hk,,,,unknown
+hn-agencia-hondurena-de-aeronautica-civil,Agencia Hondureña de Aeronáutica Civil,hn,info@ahac.gob.hn,,,unknown
+hn-archivo-nacional-de-honduras,Archivo Nacional de Honduras,hn,,,,unknown
+hu-honvedelmi-miniszterium-magyar-honvedseg,Honvédelmi Minisztérium / Magyar Honvédség,hu,,,,unknown
+id-national-research-and-innovation-agency-brin,"National Research and Innovation Agency, BRIN",id,,,,unknown
+ie-defence-forces-and-military-archives,Defence Forces and Military Archives,ie,foi@defenceforces.ie,,,unknown
+ie-defence-forces-military-ie,Defence Forces (military.ie),ie,foi@defenceforces.ie,,,unknown
+ie-irish-aviation-authority,Irish Aviation Authority,ie,info@iaa.ie,,,unknown
+ie-irish-defence-forces,Irish Defence Forces,ie,foi@defenceforces.ie,,,unknown
+ie-office-of-the-commissioner-for-environmental-information,Office of the Commissioner for Environmental Information,ie,info@ocei.ie,,,unknown
+ie-unknown-holder,Unknown holder,ie,foi@defenceforces.ie,,,unknown
+il-albert-einstein-archives-hebrew-university,"Albert Einstein Archives, Hebrew University",il,aearequests@savion.huji.ac.il,,,unknown
+in-airports-authority-of-india-directorate-of-atm,"Airports Authority of India, Directorate of ATM",in,,,,unknown
+in-central-industrial-security-force-public-relations-office,"Central Industrial Security Force, Public Relations Office",in,,,,unknown
+in-delhi-police-igi-airport-district,"Delhi Police, IGI Airport District",in,,,,unknown
+in-government-college-dharamshala-principal,"Government College Dharamshala, Principal",in,,,,unknown
+in-lahaul-and-spiti-district-police-superintendent-s-office,"Lahaul and Spiti District Police, Superintendent’s Office",in,,,,unknown
+in-lok-sabha-secretariat,Lok Sabha Secretariat,in,,,,unknown
+in-ministry-of-civil-aviation-parliament-unit,"Ministry of Civil Aviation, Parliament Unit",in,,,,unknown
+in-ministry-of-home-affairs-director-delhi-dp,"Ministry of Home Affairs, Director (Delhi & DP)",in,,,,unknown
+in-space-applications-centre-isro-ahmedabad,"Space Applications Centre, ISRO, Ahmedabad",in,,,,unknown
+int-esa,ESA,int,archive.services@esa.int,,,unknown
+int-eurocontrol,EUROCONTROL,int,evair@eurocontrol.int,,,unknown
+int-imo,IMO,int,info@imo.org,,,unknown
+int-itu,ITU,int,library-archives@itu.int,,,unknown
+int-nato-archives,NATO Archives,int,nato.archives@hq.nato.int,,,unknown
+int-nato-shape-historical-office,NATO SHAPE Historical Office,int,,,,unknown
+int-un-archives-arms,UN Archives (ARMS),int,arms@un.org,,,unknown
+int-unesco,UNESCO,int,access-to-information@unesco.org,,,unknown
+int-unknown-holder,Unknown holder,int,mailbox.natoarchives@hq.nato.int,,,unknown
+int-wmo,WMO,int,library@wmo.int,,,unknown
+is-haskoli-islands-felagsvisindastofnun-og-visindavefurinn,Háskóli Íslands / Félagsvísindastofnun og Vísindavefurinn,is,,,,unknown
+is-jo-skjalasafn-islands,Þjóðskjalasafn Íslands,is,upplysingar@skjalasafn.is,,,unknown
+it-archivio-centrale-dello-stato,Archivio Centrale dello Stato,it,acs.salastudio@cultura.gov.it,,,unknown
+it-archivio-di-stato-di-ferrara,Archivio di Stato di Ferrara,it,,,,unknown
+it-archivio-di-stato-di-milano,Archivio di Stato di Milano,it,as-mi@cultura.gov.it,,,unknown
+it-archivio-storico-dell-aeronautica-militare,Archivio storico dell’Aeronautica Militare,it,archiviostorico@aeronautica.difesa.it,,,unknown
+it-camera-dei-deputati-archivio-storico,"Camera dei deputati, Archivio storico",it,,,,unknown
+it-inaf-istituto-di-radioastronomia-bologna,"INAF Istituto di Radioastronomia, Bologna",it,biblio-oas-ira.oas@inaf.it,,,unknown
+it-unknown-holder,Unknown holder,it,,,,unknown
+je-government-of-jersey,Government of Jersey,je,FOI@gov.je,,,unknown
+jp-diplomatic-archives-of-japan,Diplomatic Archives of Japan,jp,gaishi-reserve@mofa.go.jp,,,unknown
+jp-house-of-councillors,House of Councillors,jp,webmaster@sangiin.go.jp,,,unknown
+jp-house-of-representatives,House of Representatives,jp,webmaster@shugiin.go.jp,,,unknown
+jp-national-archives-of-japan,National Archives of Japan,jp,naj-riyou@archives.go.jp,,,unknown
+jp-saga-prefecture-nuclear-safety-policy-division,"Saga Prefecture, Nuclear Safety Policy Division",jp,,,,unknown
+ke-kenya-national-archives-and-documentation-service,Kenya National Archives and Documentation Service,ke,info@archives.go.ke,,,fee-possible
+ke-kenya-space-agency,Kenya Space Agency,ke,info@ksa.go.ke,,,unknown
+ke-ministry-of-defence-including-kenya-air-force,"Ministry of Defence, including Kenya Air Force",ke,,,,unknown
+ke-parliament-of-kenya-senate-and-national-assembly,Parliament of Kenya: Senate and National Assembly,ke,clerk.senate@parliament.go,,,unknown
+lu-archives-nationales-de-luxembourg,Archives nationales de Luxembourg,lu,archives.nationales@an.etat.lu,,,unknown
+lu-chambre-des-deputes-du-luxembourg,Chambre des Députés du Luxembourg,lu,archives@chd.lu,,,unknown
+lu-direction-de-la-defense,Direction de la défense,lu,info.defense@mae.etat.lu,,,unknown
+lv-nacionalie-brunotie-speki-gaisa-speki,Nacionālie bruņotie spēki / Gaisa spēki,lv,,,,unknown
+lv-valmiera-integrated-library,Valmiera Integrated Library,lv,biblioteka.info@vb.valmier,,,unknown
+mx-agencia-federal-de-aviacion-civil,Agencia Federal de Aviación Civil,mx,,,,unknown
+mx-archivo-general-de-la-nacion,Archivo General de la Nación,mx,,,,unknown
+mx-guardia-nacional,Guardia Nacional,mx,transparenciagn@gn.gob.mx,,,unknown
+mx-secretaria-anticorrupcion-y-buen-gobierno,Secretaría Anticorrupción y Buen Gobierno,mx,unidadtransparencia@buengobierno.gob.mx,,,unknown
+mx-secretaria-de-la-defensa-nacional,Secretaría de la Defensa Nacional,mx,unidadtransparencia@defensa.gob.mx,,,unknown
+mx-secretaria-de-marina,Secretaría de Marina,mx,transparencia@semar.gob.mx,,,unknown
+mx-secretaria-de-seguridad-ciudadana-de-la-ciudad-de-mexico,Secretaría de Seguridad Ciudadana de la Ciudad de México,mx,,,,unknown
+mx-seneam,SENEAM,mx,,,,unknown
+mx-unam,UNAM,mx,unidaddetransparencia@unam.mx,,,unknown
+ng-national-archives-of-nigeria,National Archives of Nigeria,ng,support@nationalarchives.gov.ng,,,unknown
+nl-eerste-kamer-der-staten-generaal,Eerste Kamer der Staten-Generaal,nl,,,,unknown
+nl-knmi,KNMI,nl,,,,unknown
+nl-ministerie-van-ocw-overgebracht-eerste-kamerarchief,"Ministerie van OCW, overgebracht Eerste Kamerarchief",nl,contactpersoonwoo@minocw.nl,,,unknown
+nl-ministerie-van-onderwijs-cultuur-en-wetenschap,"Ministerie van Onderwijs, Cultuur en Wetenschap",nl,contactpersoonwoo@minocw.nl,,,unknown
+nl-nederlands-instituut-voor-militaire-historie-nimh,Nederlands Instituut voor Militaire Historie (NIMH),nl,informatievragennimh@mindef.nl,,,unknown
+nl-tweede-kamer-der-staten-generaal,Tweede Kamer der Staten-Generaal,nl,,,,unknown
+no-forsvaret,Forsvaret,no,postmottak@mil.no,,,unknown
+no-forsvaret-luftforsvaret-og-fft,Forsvaret / Luftforsvaret og FFT,no,postmottak@mil.no,,,unknown
+no-project-hessdalen,Project Hessdalen,no,admin@hessdalen.org,,,unknown
+nz-alexander-turnbull-library-national-library-of-new-zealand,Alexander Turnbull Library / National Library of New Zealand,nz,information@natlib.govt.nz,,,unknown
+nz-civil-aviation-authority-of-new-zealand,Civil Aviation Authority of New Zealand,nz,oia@caa.govt.nz,,,unknown
+nz-department-of-the-prime-minister-and-cabinet-new-zealand,"Department of the Prime Minister and Cabinet, New Zealand",nz,,,,unknown
+nz-hamilton-city-libraries,Hamilton City Libraries,nz,hamiltoncitylibraries@hcc.govt.nz,,,unknown
+nz-ministry-of-business-innovation-and-employment,"Ministry of Business, Innovation and Employment",nz,oia@mbie.govt.nz,,,unknown
+nz-ministry-of-foreign-affairs-and-trade,Ministry of Foreign Affairs and Trade,nz,,,,unknown
+nz-new-zealand-defence-force,New Zealand Defence Force,nz,ministerialservices@nzdf.mil.nz,,,unknown
+nz-new-zealand-police,New Zealand Police,nz,,,,unknown
+pe-archivo-general-de-la-nacion-del-peru,Archivo General de la Nación del Perú,pe,consultas@agn.gob.pe,,,unknown
+pe-fuerza-aerea-del-peru-difaa-former-oifaa,"Fuerza Aérea del Perú, DIFAA / former OIFAA",pe,dinia_transparencia@fap.mi,,,unknown
+pg-office-of-library-and-archives-papua-new-guinea,"Office of Library and Archives, Papua New Guinea",pg,info@ola.gov.pg,,,unknown
+ph-national-archives-of-the-philippines,National Archives of the Philippines,ph,reference@nationalarchives.gov.ph,,,unknown
+ph-philippine-space-agency,Philippine Space Agency,ph,foi@philsa.gov.ph,,,unknown
+pl-ministerstwo-obrony-narodowej,Ministerstwo Obrony Narodowej,pl,bip.wniosek@mon.gov.pl,,,unknown
+pl-ministerstwo-obrony-narodowej-si-y-powietrzne,Ministerstwo Obrony Narodowej / Siły Powietrzne,pl,bip.wniosek@mon.gov.pl,,,unknown
+pt-arquivo-historico-da-forca-aerea,Arquivo Histórico da Força Aérea,pt,ahfa@emfa.gov.pt,,,unknown
+pt-comissao-de-acesso-aos-documentos-administrativos,Comissão de Acesso aos Documentos Administrativos,pt,,,,unknown
+pt-secretaria-geral-do-ministerio-da-administracao-interna,Secretaria-Geral do Ministério da Administração Interna,pt,,,,unknown
+pt-unknown-holder,Unknown holder,pt,geral@cada.pt,,,unknown
+py-archivo-nacional-de-asuncion,Archivo Nacional de Asunción,py,,,,unknown
+ro-ministerul-apararii-nationale-fortele-aeriene-romane,Ministerul Apărării Naționale / Forțele Aeriene Române,ro,publicinfo@mapn.ro,,,unknown
+ro-unknown-holder,Unknown holder,ro,publicinfo@mapn.ro,,,unknown
+ru,ИЗМИРАН,ru,office@petrsu.ru,,,fee-possible
+ru-astronet-astronet-ru,Astronet (astronet.ru),ru,info@astronet.ru,,,unknown
+ru-historical-archive-of-omsk-oblast,Historical Archive of Omsk Oblast,ru,archive@iaoo.ru,,,fee-possible
+ru-karelian-hydrometeorology-and-environmental-monitoring-centre,Karelian Hydrometeorology and Environmental Monitoring Centre,ru,,,,fee-possible
+ru-rgantd,RGANTD,ru,,,,unknown
+ru-russian-state-archive-of-scientific-and-technical-documentation-rga,Russian State Archive of Scientific and Technical Documentation (RGANTD),ru,,,,unknown
+ru-russian-state-archive-of-the-economy-rgae,Russian State Archive of the Economy (RGAE),ru,,,,unknown
+ru-russian-state-historical-archive-rgia,Russian State Historical Archive (RGIA),ru,,,,fee-possible
+ru-setka-and-successor-programme-reports-custody-to-confirm,"Setka and successor programme reports, custody to confirm",ru,,,,unknown
+ru-state-archive-of-the-russian-federation-garf,State Archive of the Russian Federation (GARF),ru,,,,unknown
+ru-state-archive-of-tomsk-oblast,State Archive of Tomsk Oblast,ru,,,,unknown
+ru-tomsk-oblast-state-archive-gato,Tomsk Oblast State Archive (GATO),ru,,,,unknown
+ru-unknown-holder,Unknown holder,ru,archive@iaoo.ru,,,unknown
+se-forsvarsmakten-hogkvarteret,Försvarsmakten — Högkvarteret,se,exp-hkv@mil.se,,,fee-possible
+se-krigsarkivet,Krigsarkivet,se,riksarkivet@riksarkivet.se,,,unknown
+se-riksarkivet,Riksarkivet,se,riksarkivet@riksarkivet.se,,,fee-possible
+se-riksarkivet-i-taby-krigsarkivet,"Riksarkivet i Täby, Krigsarkivet",se,riksarkivet@riksarkivet.se,,,unknown
+se-riksarkivet-krigsarkivet,Riksarkivet / Krigsarkivet,se,riksarkivet@riksarkivet.se,,,unknown
+se-smhi,SMHI,se,registrator@smhi.se,,,unknown
+se-swedish-defence-research-agency-foi-krigsarkivet,Swedish Defence Research Agency (FOI) / Krigsarkivet,se,registrator@foi.se,,,unknown
+se-unknown-holder,Unknown holder,se,Registrator@smhi.se,,,unknown
+tn-archives-nationales-de-tunisie,Archives nationales de Tunisie,tn,archives.nationales@archives.nat.tn,,,fee-possible
+tr-presidency-of-state-archives-ottoman-archives-istanbul,"Presidency of State Archives, Ottoman Archives, İstanbul",tr,,,,fee-possible
+tr-unknown-holder,Unknown holder,tr,,,,unknown
+tw-national-archives-administration,National Archives Administration,tw,service@archives.gov.tw,,,fee-possible
+ua-central-state-historical-archive-of-ukraine-kyiv,"Central State Historical Archive of Ukraine, Kyiv (ЦДІАК України)",ua,mail.cdiak@arch.gov.ua,,,unknown
+us-ada-county-sheriff-s-office,Ada County Sheriff's Office,us-id,,,,unknown
+us-alabama-law-enforcement-agency-highway-patrol,"Alabama Law Enforcement Agency, Highway Patrol",us-al,,,,unknown
+us-alabama-national-guard-military-department,"Alabama National Guard, Military Department",us-al,,,,unknown
+us-allegheny-county-sheriff-s-office,Allegheny County Sheriff's Office,us-pa,,,,unknown
+us-american-institute-of-physics-niels-bohr-library-archives,"American Institute of Physics, Niels Bohr Library & Archives",us,nbl@aip.org,,,unknown
+us-american-philosophical-society-library,American Philosophical Society Library,us,reference@amphilsoc.org,,,unknown
+us-archivo-general-de-puerto-rico,Archivo General de Puerto Rico,us,referencia.archivo@icp.pr.gov,,,fee-possible
+us-arizona-state-library-archives-and-public-records,"Arizona State Library, Archives and Public Records",us-az,contact@azsos.libanswers.com,,,unknown
+us-arkansas-department-of-the-military-national-guard,"Arkansas Department of the Military, National Guard",us-ar,,,,unknown
+us-arkansas-state-police,Arkansas State Police,us-ar,,,,unknown
+us-atlanta-police-department,Atlanta Police Department,us-ga,OpenRecords-Police@AtlantaGa.Gov,,,unknown
+us-auburn-university-special-collections-and-archives,"Auburn University, Special Collections and Archives",us-al,archives@auburn.edu,,,unknown
+us-austin-police-department,Austin Police Department,us-tx,public.information@austintexas.gov,,,unknown
+us-baltimore-police-department,Baltimore Police Department,us-md,dcu@baltimorepolice.org,,,unknown
+us-barack-obama-presidential-library,Barack Obama Presidential Library,us,obama.library@nara.gov,,,unknown
+us-bastrop-county-sheriff-s-office,Bastrop County Sheriff's Office,us-tx,SORecords@co.bastrop.tx.us,,,unknown
+us-cal-poly-humboldt-special-collections,Cal Poly Humboldt — Special Collections,us-ca,archives@humboldt.edu,,,unknown
+us-california-state-university-northridge-special-collections-and-arch,"California State University, Northridge — Special Collections and Archives",us-ca,asksca@csun.edu,,,unknown
+us-caltech-archives-and-special-collections,Caltech Archives and Special Collections,us,archives@caltech.edu,,,unknown
+us-chesapeake-police-department,Chesapeake Police Department,us-va,,,,unknown
+us-chesapeake-sheriff-s-office,Chesapeake Sheriff’s Office,us-va,,,,unknown
+us-chicago-police-department,Chicago Police Department,us-il,foia@chicagopolice.org,,,unknown
+us-clinton-presidential-library,Clinton Presidential Library,us,clinton.library@nara.gov,,,unknown
+us-collin-county-sheriff-s-office,Collin County Sheriff's Office,us-tx,CCSOOpenRecords@CollinCountyTX.gov,,,unknown
+us-columbus-division-of-police,Columbus Division of Police,us-oh,PublicRecords@ColumbusPolice.org,,,unknown
+us-cook-county-sheriff-s-office,Cook County Sheriff's Office,us-il,ccso.foiaofficer@ccsheriff.org,,,unknown
+us-cufos,CUFOS,us,infocenter@cufos.org,,,unknown
+us-cuyahoga-county-sheriff-s-office,Cuyahoga County Sheriff's Office,us-oh,,,,unknown
+us-dallas-police-department,Dallas Police Department,us-tx,openrecords@dallas.gov,,,unknown
+us-davidson-county-sheriff-s-office,Davidson County Sheriff's Office,us-tn,,,,unknown
+us-defense-intelligence-agency,Defense Intelligence Agency,us,foia1@dodiis.mil,,,unknown
+us-defense-intelligence-agency-originating-dod-contract-office,Defense Intelligence Agency / originating DoD contract office,us,foia1@dodiis.mil,,,unknown
+us-delaware-county-sheriff-s-office,Delaware County Sheriff's Office,us-oh,PublicRecords@co.delaware.oh.us,,,unknown
+us-delaware-national-guard-joint-force-headquarters,"Delaware National Guard, Joint Force Headquarters",us-de,,,,unknown
+us-delaware-state-police,Delaware State Police,us-de,,,,unknown
+us-denton-county-sheriff-s-office,Denton County Sheriff's Office,us-tx,,,,unknown
+us-department-of-homeland-security-headquarters,Department of Homeland Security Headquarters,us,DHSFOIAPublicLiaison@hq.dhs.gov,,,unknown
+us-department-of-military-affairs-and-veterans-services-adjutant-gener,"Department of Military Affairs and Veterans Services, Adjutant General",us-nh,,,,unknown
+us-department-of-military-affairs-illinois-national-guard,"Department of Military Affairs, Illinois National Guard",us-il,,,,unknown
+us-department-of-military-and-veterans-affairs-pennsylvania-national-g,"Department of Military and Veterans Affairs, Pennsylvania National Guard",us-pa,,,,unknown
+us-department-of-public-safety-south-dakota-highway-patrol,"Department of Public Safety, South Dakota Highway Patrol",us-sd,dps.hpinfo@state.sd.us,,,unknown
+us-department-of-safety-division-of-state-police,"Department of Safety, Division of State Police",us-nh,,,,unknown
+us-department-of-the-air-force,Department of the Air Force,us,nasickmcorgbox@us.af.mil,,,unknown
+us-department-of-the-army,Department of the Army,us,usarmy.belvoir.hqda-esa.mbx.rmda-foia@army.mil,,,unknown
+us-department-of-the-navy,Department of the Navy,us,usn.ncr.dns.mbx.don-foia-pa@us.navy.mil,,,unknown
+us-department-of-transportation-wisconsin-state-patrol,"Department of Transportation, Wisconsin State Patrol",us-wi,DOTDSPOpenRecords@dot.wi.gov,,,unknown
+us-division-of-military-and-naval-affairs-new-york-national-guard,"Division of Military and Naval Affairs, New York National Guard",us-ny,ng.ny.nyarng.list.rcds-ny@army.mil,,,unknown
+us-dod-office-of-inspector-general,DoD Office of Inspector General,us,foiarequests@dodig.mil,,,unknown
+us-doe-nnsa,DOE / NNSA,us,foiofficer@nnsa.doe.gov,,,unknown
+us-durham-county-sheriff-s-office,Durham County Sheriff's Office,us-nc,PIO@DurhamSheriff.org,,,unknown
+us-dwight-d-eisenhower-library,Dwight D. Eisenhower Library,us,eisenhower.library@nara.gov,,,unknown
+us-east-carolina-university-north-carolina-collection,"East Carolina University, North Carolina Collection",us-nc,specialcollections@ecu.edu,,,unknown
+us-el-paso-county-sheriff-s-office,El Paso County Sheriff's Office,us-tx,DG-SO-Records@epcountytx.gov,,,unknown
+us-elgin-police-department,Elgin Police Department,us,CityClerk@ElginIL.gov,,,unknown
+us-erie-county-sheriff-s-office,Erie County Sheriff's Office,us-ny,psdfoils@erie.gov,,,unknown
+us-essex-county-sheriff-s-office,Essex County Sheriff's Office,us-nj,,,,unknown
+us-fairfield-county-sheriff-s-office,Fairfield County Sheriff's Office,us-oh,sheriff@sheriff.fairfield.oh.us,,,unknown
+us-fayette-county-sheriff-s-office,Fayette County Sheriff's Office,us-ky,,,,unknown
+us-fbi,FBI,us,,,,unknown
+us-fdr-presidential-library,FDR Presidential Library,us,Archives.FDR@nara.gov,,,unknown
+us-florida-highway-patrol-flhsmv,"Florida Highway Patrol, FLHSMV",us-fl,OGCFiling@flhsmv.gov,,,unknown
+us-fort-bend-county-sheriff-s-office,Fort Bend County Sheriff's Office,us-tx,fbcsorecords@fbctx.gov,,,unknown
+us-fort-worth-police-department,Fort Worth Police Department,us-tx,publicinfo@fortworthtexas.gov,,,unknown
+us-franklin-county-sheriff-s-office,Franklin County Sheriff's Office,us-oh,fcsopublicrecords@franklincountyohio.gov,,,unknown
+us-franklin-d-roosevelt-library,Franklin D. Roosevelt Library,us,roosevelt.library@nara.gov,,,unknown
+us-george-bush-library,George Bush Library,us,bush.library@nara.gov,,,unknown
+us-george-w-bush-library,George W. Bush Library,us,gwbush.library@nara.gov,,,unknown
+us-gerald-r-ford-library,Gerald R. Ford Library,us,ford.library@nara.gov,,,unknown
+us-harry-s-truman-library,Harry S. Truman Library,us,truman.library@nara.gov,,,unknown
+us-harvard-university-archives,Harvard University Archives,us,archives_reference@harvard.edu,,,unknown
+us-herbert-hoover-library,Herbert Hoover Library,us,hoover.library@nara.gov,,,unknown
+us-hillsborough-county-sheriff-s-office,Hillsborough County Sheriff's Office,us-fl,rec_request@hcso.tampa.fl.us,,,unknown
+us-hudson-county-sheriff-s-office,Hudson County Sheriff's Office,us-nj,,,,unknown
+us-huntsville-police-department,Huntsville Police Department,us-al,,,,unknown
+us-idaho-commission-on-the-arts-folklife,Idaho Commission on the Arts — Folklife,us-id,,,,unknown
+us-idaho-military-division-idaho-national-guard,Idaho Military Division — Idaho National Guard,us-id,,,,unknown
+us-idaho-state-police,Idaho State Police,us-id,,,,unknown
+us-illinois-state-police,Illinois State Police,us-il,ISP.FOIA.Officer@illinois.gov,,,unknown
+us-indiana-university-bloomington-university-archives,"Indiana University Bloomington, University Archives",us-in,archives@iu.edu,,,unknown
+us-indiana-university-northwest-calumet-regional-archives,"Indiana University Northwest, Calumet Regional Archives",us-in,,,,unknown
+us-jefferson-county-sheriff-s-office,Jefferson County Sheriff's Office,us-ky,,,,unknown
+us-jersey-city-police-department,Jersey City Police Department,us-nj,,,,unknown
+us-jimmy-carter-library,Jimmy Carter Library,us,carter.library@nara.gov,,,unknown
+us-john-f-kennedy-library,John F. Kennedy Library,us,kennedy.library@nara.gov,,,unknown
+us-kaufman-county-sheriff-s-office,Kaufman County Sheriff's Office,us-tx,openrecords@kaufmanso.com,,,unknown
+us-kern-county-sheriff-s-office,Kern County Sheriff's Office,us-ca,cprarequests@kernsheriff.org,,,unknown
+us-legislature-kansas-legislative-research-department,"Legislature, Kansas Legislative Research Department",us-ks,kslegres@klrd.ks.gov,,,unknown
+us-legislature-office-of-legislative-services,"Legislature, Office of Legislative Services",us-nj,leginfo@njleg.org,,,unknown
+us-lexington-police-department,Lexington Police Department,us-ky,,,,unknown
+us-library-of-congress-manuscript-division,Library of Congress Manuscript Division,us,,,,unknown
+us-limestone-county-sheriff-s-office,Limestone County Sheriff's Office,us-al,,,,unknown
+us-lincoln-police-department,Lincoln Police Department,us-ne,publicrecordsrequest@lincoln.ne.gov,,,unknown
+us-louisiana-state-university-hill-memorial-library-special-collection,"Louisiana State University, Hill Memorial Library Special Collections",us-la,special@lsu.edu,,,unknown
+us-louisville-metro-police-department,Louisville Metro Police Department,us-ky,,,,unknown
+us-lubbock-county-sheriff-s-office,Lubbock County Sheriff's Office,us-tx,LCDCRecords@LubbockCounty.gov,,,unknown
+us-lyndon-b-johnson-library,Lyndon B. Johnson Library,us,johnson.library@nara.gov,,,unknown
+us-madison-county-sheriff-s-office,Madison County Sheriff's Office,us-al,,,,unknown
+us-madison-police-department,Madison Police Department,us-wi,pdrecords@cityofmadison.com,,,unknown
+us-marshall-county-historical-society-minnesota,"Marshall County Historical Society, Minnesota",us,,,,unknown
+us-maryland-department-of-state-police,Maryland Department of State Police,us-md,msp.pia@maryland.gov,,,unknown
+us-maryland-military-department-national-guard,"Maryland Military Department, National Guard",us-md,,,,unknown
+us-maryland-state-archives,Maryland State Archives,us-md,msa.helpdesk@maryland.gov,,,unknown
+us-massachusetts-national-guard,Massachusetts National Guard,us-ma,,,,unknown
+us-massachusetts-state-police,Massachusetts State Police,us,msp.rao@pol.state.ma.us,,,unknown
+us-memphis-police-department,Memphis Police Department,us-tn,,,,unknown
+us-metropolitan-nashville-police-department,Metropolitan Nashville Police Department,us-tn,,,,unknown
+us-miami-dade-sheriff-s-office,Miami-Dade Sheriff's Office,us-fl,recordsrequest@mdso.com,,,unknown
+us-miami-police-department,Miami Police Department,us-fl,PublicRecords@miamigov.com,,,unknown
+us-military-archives-defence-forces,Military Archives (Defence Forces),us,militaryarchives@defenceforces.ie,,,unknown
+us-milwaukee-county-sheriff-s-office,Milwaukee County Sheriff's Office,us-wi,MCSOopenrecords@milwaukeecountywi.gov,,,unknown
+us-milwaukee-police-department,Milwaukee Police Department,us-wi,mpdopenrecords@milwaukee.gov,,,unknown
+us-mississippi-department-of-archives-and-history,Mississippi Department of Archives and History,us-ms,refdesk@mdah.ms.gov,,,unknown
+us-montana-legislature-legislative-reference-center,Montana Legislature — Legislative Reference Center,us-mt,leglib@mt.gov,,,unknown
+us-montana-state-university-archives-and-special-collections,Montana State University — Archives and Special Collections,us-mt,ask@montana.libanswers.com,,,unknown
+us-montgomery-county-sheriff-s-office,Montgomery County Sheriff's Office,us-tx,mcsoopenrecords@mctx.org,,,unknown
+us-morgan-county-sheriff-s-office,Morgan County Sheriff's Office,us-al,,,,unknown
+us-muckrock,MuckRock,us,info@muckrock.com,,,unknown
+us-nara-college-park-reference,NARA — College Park reference,us,archives2reference@nara.gov,,,unknown
+us-nara-college-park-textual-reference,NARA College Park textual reference,us,Archives2reference@nara.gov,,,unknown
+us-nara-electronic-records-transferring-agencies,"NARA, electronic records / transferring agencies",us,inquire@nara.gov,,,unknown
+us-nara-moving-image-and-sound,NARA Moving Image and Sound,us,,,,unknown
+us-nara-office-of-presidential-libraries-and-individual-libraries,NARA Office of Presidential Libraries and individual libraries,us,inquire@nara.gov,,,unknown
+us-nara-special-access,NARA — Special Access,us,specialaccess_foia@nara.gov,,,unknown
+us-national-archives-and-records-administration,National Archives and Records Administration,us,specialaccess_foia@nara.gov,,,unknown
+us-national-geospatial-intelligence-agency,National Geospatial-Intelligence Agency,us,FOIANGA@nga.mil,,,unknown
+us-nebraska-state-historical-society-state-archives,"Nebraska State Historical Society, State Archives",us-ne,hn.reference@nebraska.gov,,,unknown
+us-nevada-state-archives,Nevada State Archives,us-nv,StateArchives@admin.nv.gov,,,unknown
+us-new-york-public-library-manuscripts-and-archives-division,"New York Public Library, Manuscripts and Archives Division",us,manuscripts@nypl.org,,,unknown
+us-new-york-state-archives-motion-picture-division-records,"New York State Archives, Motion Picture Division records",us-ny,archref@nysed.gov,,,unknown
+us-newark-police-department,Newark Police Department,us-nj,,,,unknown
+us-noaa-central-library,NOAA Central Library,us,library.reference@noaa.gov,,,unknown
+us-north-carolina-state-university-special-collections,"North Carolina State University, Special Collections",us-nc,library_specialcollections@ncsu.edu,,,unknown
+us-north-dakota-highway-patrol,North Dakota Highway Patrol,us-nd,NDHPRecordRequest@nd.gov,,,unknown
+us-northwestern-university-archives,Northwestern University Archives,us,specialcollections@northwestern.edu,,,unknown
+us-nuclear-regulatory-commission,Nuclear Regulatory Commission,us,foia.resource@nrc.gov,,,unknown
+us-nufohrc,NUFOHRC,us,,,,unknown
+us-oakland-police-department,Oakland Police Department,us-ca,opdrecordrequest@oaklandca.gov,,,unknown
+us-odni,ODNI,us,ODNI_FOIA@odni.gov,,,unknown
+us-office-of-the-director-of-national-intelligence,Office of the Director of National Intelligence,us,ODNI_FOIA@odni.gov,,,unknown
+us-oklahoma-county-sheriff-s-office,Oklahoma County Sheriff's Office,us-ok,,,,unknown
+us-orange-county-sheriff-s-department-ca,Orange County Sheriff’s Department (CA),us,prarequests@ocsheriff.gov,,,unknown
+us-orange-county-sheriff-s-office-nc,Orange County Sheriff's Office (NC),us,websheriff@orangecountync.gov,,,unknown
+us-oregon-military-department-state-affairs,Oregon Military Department — State Affairs,us-or,,,,unknown
+us-osd-js-foia-rsc,OSD/JS FOIA RSC,us,whs.mc-alex.esd.mbx.osd-js-foia-requester-service-center@mail.mil,,,unknown
+us-parker-county-sheriff-s-office,Parker County Sheriff's Office,us-tx,,,,unknown
+us-pennsylvania-emergency-management-agency,Pennsylvania Emergency Management Agency,us-pa,,,,unknown
+us-pennsylvania-office-of-open-records,Pennsylvania Office of Open Records,us-pa,,,,unknown
+us-pennsylvania-office-of-the-governor,Pennsylvania Office of the Governor,us-pa,,,,unknown
+us-pennsylvania-state-police,Pennsylvania State Police,us-pa,,,,unknown
+us-philadelphia-police-department,Philadelphia Police Department,us-pa,,,,unknown
+us-philadelphia-sheriff-s-office,Philadelphia Sheriff's Office,us-pa,,,,unknown
+us-pinellas-county-sheriff-s-office,Pinellas County Sheriff's Office,us-fl,prr@pcsonet.com,,,unknown
+us-pittsburgh-bureau-of-police,Pittsburgh Bureau of Police,us-pa,,,,unknown
+us-platte-county-sheriff-s-office,Platte County Sheriff's Office,us-mo,CountyClerk@co.platte.mo.us,,,unknown
+us-ramsey-county-sheriff-s-office,Ramsey County Sheriff's Office,us-mn,,,,unknown
+us-rice-university-woodson-research-center,"Rice University, Woodson Research Center",us,woodson@rice.edu,,,unknown
+us-richard-nixon-library,Richard Nixon Library,us,,,,unknown
+us-richmond-city-sheriff-s-office,Richmond City Sheriff’s Office,us-va,,,,unknown
+us-richmond-police-department,Richmond Police Department,us-va,RPDfoia@rva.gov,,,unknown
+us-ronald-reagan-library,Ronald Reagan Library,us,reagan.library@nara.gov,,,unknown
+us-san-diego-state-university-special-collections-and-university-archi,San Diego State University — Special Collections and University Archives,us-ca,askscua@sdsu.edu,,,unknown
+us-shelby-county-sheriff-s-office,Shelby County Sheriff's Office,us-tn,,,,unknown
+us-south-carolina-state-library,South Carolina State Library,us-sc,reference@statelibrary.sc.gov,,,unknown
+us-south-dakota-state-archives,South Dakota State Archives,us,statearchives@state.sd.us,,,unknown
+us-southeast-missouri-state-university-kent-library-special-collection,"Southeast Missouri State University, Kent Library Special Collections and Archives",us-mo,semoarchives@semo.edu,,,unknown
+us-state-archives-ohio-history-connection,"State Archives, Ohio History Connection",us-oh,reference@ohiohistory.org,,,unknown
+us-state-department-nara-rg-59,"State Department / NARA, RG 59",us,inquire@nara.gov,,,unknown
+us-suffolk-county-sheriff-s-department,Suffolk County Sheriff's Department,us-ma,,,,unknown
+us-tarrant-county-sheriff-s-office,Tarrant County Sheriff's Office,us-tx,TCSO_Records@tarrantcountytx.gov,,,unknown
+us-tennessee-department-of-safety-and-homeland-security-highway-patrol,"Tennessee Department of Safety and Homeland Security, Highway Patrol",us-tn,,,,unknown
+us-tennessee-military-department-national-guard,"Tennessee Military Department, National Guard",us-tn,,,,unknown
+us-texas-a-m-university-cushing-memorial-library,"Texas A&M University, Cushing Memorial Library",us,cushingreference@library.tamu.edu,,,unknown
+us-texas-historical-commission,Texas Historical Commission,us-tx,PIA.thc@thc.texas.gov,,,unknown
+us-texas-military-department-office-of-the-general-counsel,"Texas Military Department, Office of the General Counsel",us-tx,ng.tx.txarng.mbx.freedom-of-information-act@army.mil,,,unknown
+us-texas-tech-university-southwest-collection,"Texas Tech University, Southwest Collection",us-tx,reference.swco@ttu.edu,,,unknown
+us-the-bancroft-library-uc-berkeley,"The Bancroft Library, UC Berkeley",us,bancref-library@berkeley.edu,,,unknown
+us-toledo-police-department,Toledo Police Department,us-oh,tpdprr@toledo.oh.gov,,,unknown
+us-u-s-coast-guard-foia,U.S. Coast Guard FOIA,us,EFOIA@uscg.mil,,,unknown
+us-university-of-alaska-fairbanks-geophysical-institute,University of Alaska Fairbanks — Geophysical Institute,us-ak,uaf-gi-public-info@alaska.edu,,,unknown
+us-university-of-arizona-libraries-special-collections,University of Arizona Libraries Special Collections,us,LBRY-askspcoll@arizona.edu,,,unknown
+us-university-of-california-santa-barbara-special-research-collections,"University of California, Santa Barbara — Special Research Collections",us-ca,library-special@ucsb.edu,,,unknown
+us-university-of-colorado-boulder-libraries,University of Colorado Boulder Libraries,us,rad@colorado.edu,,,unknown
+us-university-of-georgia-hargrett-rare-book-and-manuscript-library,"University of Georgia, Hargrett Rare Book and Manuscript Library",us-ga,hargrett@uga.edu,,,fee-possible
+us-university-of-georgia-walter-j-brown-media-archives-and-peabody-awa,"University of Georgia, Walter J. Brown Media Archives and Peabody Awards Collection",us-ga,bmareference@uga.edu,,,unknown
+us-university-of-illinois-archives,University of Illinois Archives,us,illiarch@illinois.edu,,,unknown
+us-university-of-illinois-urbana-champaign-mandeville-collection-at-ss,"University of Illinois Urbana-Champaign, Mandeville Collection at SSHEL",us-il,,,,unknown
+us-university-of-illinois-urbana-champaign-university-archives,"University of Illinois Urbana-Champaign, University Archives",us-il,illiarch@illinois.edu,,,unknown
+us-university-of-iowa-special-collections-and-archives,"University of Iowa, Special Collections and Archives",us-ia,lib-spec@uiowa.edu,,,unknown
+us-university-of-kansas-kenneth-spencer-research-library,"University of Kansas, Kenneth Spencer Research Library",us-ks,ksrlref@ku.edu,,,unknown
+us-university-of-michigan-bentley-historical-library,"University of Michigan, Bentley Historical Library",us-mi,bentley.ref@umich.edu,,,unknown
+us-university-of-nebraska-at-kearney-university-archives-and-special-c,"University of Nebraska at Kearney, University Archives and Special Collections",us-ne,,,,unknown
+us-university-of-nevada-las-vegas-special-collections-and-archives,"University of Nevada, Las Vegas — Special Collections and Archives",us-nv,special.collections@unlv.edu,,,unknown
+us-university-of-north-texas-libraries-special-collections,"University of North Texas Libraries, Special Collections",us-tx,specialcollections@unt.edu,,,unknown
+us-university-of-oregon-special-collections-and-university-archives,University of Oregon — Special Collections and University Archives,us-or,scua@uoregon.libanswers.com,,,unknown
+us-university-of-south-carolina-south-caroliniana-library,"University of South Carolina, South Caroliniana Library",us-sc,sclref@mailbox.sc.edu,,,unknown
+us-university-of-southern-mississippi-center-for-oral-history-and-cult,"University of Southern Mississippi, Center for Oral History and Cultural Heritage",us-ms,,,,unknown
+us-university-of-tennessee-knoxville-betsey-b-creekmore-special-collec,"University of Tennessee Knoxville, Betsey B. Creekmore Special Collections",us-tn,special@utk.edu,,,unknown
+us-university-of-texas-at-austin-briscoe-center-for-american-history,"University of Texas at Austin, Briscoe Center for American History",us-tx,cah.reference@austin.utexas.edu,,,unknown
+us-university-of-texas-at-austin-harry-ransom-center,"University of Texas at Austin, Harry Ransom Center",us-tx,reference@hrc.utexas.edu,,,fee-possible
+us-university-of-wyoming-american-heritage-center,University of Wyoming American Heritage Center,us,ahcref@uwyo.edu,,,unknown
+us-unknown-holder,Unknown holder,us,TPDPublicRecordsRequest@toledo.oh.gov,,,unknown
+us-us-nuclear-regulatory-commission,US Nuclear Regulatory Commission,us,FOIA.resource@nrc.gov,,,unknown
+us-virginia-beach-police-department,Virginia Beach Police Department,us-va,,,,unknown
+us-virginia-beach-sheriff-s-office,Virginia Beach Sheriff's Office,us-va,,,,unknown
+us-virginia-department-of-conservation-and-recreation-southwest-virgin,"Virginia Department of Conservation and Recreation, Southwest Virginia Museum",us-va,,,,unknown
+us-virginia-department-of-military-affairs-national-guard,"Virginia Department of Military Affairs, National Guard",us-va,,,,unknown
+us-virginia-state-police,Virginia State Police,us-va,,,,unknown
+us-wake-county-sheriff-s-office,Wake County Sheriff's Office,us-nc,Sheriff.Records@wake.gov,,,unknown
+us-washington-state-archives,Washington State Archives,us-wa,research@sos.wa.gov,,,unknown
+us-west-virginia-legislature-office-of-reference-and-information,"West Virginia Legislature, Office of Reference and Information",us-wv,,,,unknown
+us-west-virginia-university-west-virginia-and-regional-history-center,"West Virginia University, West Virginia and Regional History Center",us-wv,,,,unknown
+us-william-j-clinton-library,William J. Clinton Library,us,clinton.library@nara.gov,,,unknown
+us-wise-county-sheriff-s-office,Wise County Sheriff's Office,us-tx,Open_Records@sheriff.co.wise.tx.us,,,unknown
+us-wyoming-legislature-legislative-service-office,Wyoming Legislature — Legislative Service Office,us-wy,lso@wyoleg.gov,,,unknown
+us-wyoming-state-historic-preservation-office-cultural-resources-divis,Wyoming State Historic Preservation Office — Cultural Resources Division,us-wy,,,,unknown
+uy-archivo-general-de-la-nacion-de-uruguay,Archivo General de la Nación de Uruguay,uy,saladelectura@agn.gub.uy,,,unknown
+uy-fuerza-aerea-uruguaya-cridovni,"Fuerza Aérea Uruguaya, CRIDOVNI",uy,,,,unknown
+ve-archivo-general-de-la-nacion-de-venezuela,Archivo General de la Nación de Venezuela,ve,,,,unknown
+vn-tong-cong-ty-quan-ly-bay-viet-nam-cong-ty-quan-ly-bay-mien-nam,Tổng công ty Quản lý bay Việt Nam / Công ty Quản lý bay miền Nam,vn,,,,unknown
+xx-unknown-holder,Unknown holder,xx,nbl@aip.libanswers.com,,,unknown
+xx-w084425-122126,W084425-122126,xx,MiamiPolice@mycusthelp.net,,,unknown
+za-department-of-defence-south-africa,"Department of Defence, South Africa",za,info@dod.mil.za,,,unknown
+za-national-archives-and-records-service-of-south-africa-naairs,National Archives and Records Service of South Africa (NAAIRS),za,Enquiries2@dsac.gov.za,,,unknown
+za-south-african-astronomical-observatory,South African Astronomical Observatory,za,enquiries@saao.ac.za,,,unknown
+zm-national-archives-of-zambia,National Archives of Zambia,zm,info@moha.go.zm,,,fee-possible

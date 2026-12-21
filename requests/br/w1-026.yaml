@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w1-026"
+jurisdiction: "br"
+holder_id: "br-camara-dos-deputados"
+law: "br-lai"
+language: "pt"
+channel: "portal"
+filed_by: "fred"
+date_filed: "2026-12-18"
+legal_deadline: "2027-01-07"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-18"
+summary: "RIC 679/2011 · folha ausente do Ofício 150/GC3/35219"
+text_ref: "texts/pt-br-lai-short.md"
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-18", "kind": "filed", "state": "filed"}

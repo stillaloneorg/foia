@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w2-183"
+jurisdiction: "br-sp"
+holder_id: "br-policia-militar-do-estado-de-sao-paulo"
+law: "br-lai"
+language: "pt"
+channel: "portal"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Guarulhos · ocorrência das 22h45 de 2025-06-11"
+text_ref: "texts/pt-br-lai-short.md"
+letter: "w2-183.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-37444e63"
+jurisdiction: "it"
+holder_id: "it-archivio-storico-dell-aeronautica-militare"
+law: "voluntary"
+language: "it"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Richiesta di consultazione dell’8° Reparto Difesa aerea, busta 46, fascicolo 31"
+text_ref: ""
+letter: "ref-37444e63.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

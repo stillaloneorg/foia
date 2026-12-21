@@ -1,0 +1,22 @@
+schema_version: 1
+id: "gb-2026-005"
+jurisdiction: "gb"
+holder_id: "gb-nottinghamshire-office-of-the-police-and-crime-commissioner"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request to reuse FOI response 1549-21 (UFO-related): permission to publish a transcription"
+text_ref: "texts/en-house-style.md"
+letter: "gb-2026-005.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

@@ -1,0 +1,22 @@
+schema_version: 1
+id: "eu-l021"
+jurisdiction: "gb"
+holder_id: "gb-uk-parliament-house-of-commons-and-house-of-lords-libraries"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-20"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-20"
+summary: "Request for deposited paper DEP 01/1473, Army letter on possible Benaughlin Mountain crash"
+text_ref: "texts/en-house-style.md"
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-20", "kind": "filed", "state": "filed"}

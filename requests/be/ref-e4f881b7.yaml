@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-e4f881b7"
+jurisdiction: "be"
+holder_id: "be-archives-generales-du-royaume"
+law: "voluntary"
+language: "fr"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Demande d’orientation dans les archives de la gendarmerie sur les observations aériennes"
+text_ref: "texts/fr-house-style.md"
+letter: "ref-e4f881b7.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

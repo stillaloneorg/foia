@@ -1,0 +1,22 @@
+schema_version: 1
+id: "uc1-099"
+jurisdiction: "us-mo"
+holder_id: "us-platte-county-sheriff-s-office"
+law: "us-state-records"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for UFO and UAP calls, dispatch logs and incident reports held by the Sheriff"
+text_ref: "texts/en-house-style.md"
+letter: "uc1-099.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

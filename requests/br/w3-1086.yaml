@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w3-1086"
+jurisdiction: "br-pa"
+holder_id: "br-policia-civil-do-estado-do-para"
+law: "br-lai"
+language: "pt"
+channel: "portal"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: "2027-01-08"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Registro de verificação do relato de queda em Acará, se lavrado no início de novembro de 1977"
+text_ref: "texts/pt-br-lai-short.md"
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

@@ -1,0 +1,22 @@
+schema_version: 1
+id: "af03"
+jurisdiction: "za"
+holder_id: "za-national-archives-and-records-service-of-south-africa-naairs"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for finding-aid guidance on the Silverton–Bronkhorstspruit report and DWB records"
+text_ref: "texts/en-house-style.md"
+letter: "af03.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

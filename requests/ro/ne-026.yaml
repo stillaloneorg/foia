@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ne-026"
+jurisdiction: "ro"
+holder_id: "ro-ministerul-apararii-nationale-fortele-aeriene-romane"
+law: "access-law"
+language: "ro"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Cerere de informații de interes public — ținta aeriană asemănătoare unui balon meteorologic"
+text_ref: ""
+letter: "ne-026.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

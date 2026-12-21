@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ew-026"
+jurisdiction: "de"
+holder_id: "de-bundesministerium-der-verteidigung-luftwaffe"
+law: "access-law"
+language: "de"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "IFG — Übersendungsschreiben und Unterlagen zur Antwort 21/8662"
+text_ref: ""
+letter: "ew-026.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

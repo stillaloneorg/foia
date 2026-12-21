@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-f5139132"
+jurisdiction: "nz"
+holder_id: "nz-ministry-of-business-innovation-and-employment"
+law: "nz-oia"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for a permanent link to Ministry decision DOIA 2324-1937 and for reuse guidance"
+text_ref: "texts/en-house-style.md"
+letter: "ref-f5139132.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

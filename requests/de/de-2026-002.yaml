@@ -1,0 +1,22 @@
+schema_version: 1
+id: "de-2026-002"
+jurisdiction: "de"
+holder_id: "de-bundesarchiv-and-bundestag-research-service"
+law: "voluntary"
+language: "de"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Anfrage zu Akten und Aktenzeichen im Zusammenhang mit der Ausarbeitung WD 8-3000-104/2009 (Grenzsichtungen)"
+text_ref: "texts/de-house-style.md"
+letter: "de-2026-002.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

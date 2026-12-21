@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w2-158"
+jurisdiction: "br-pa"
+holder_id: "br-fundacao-cultural-do-para"
+law: "br-lai"
+language: "pt"
+channel: "portal"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: "2027-01-08"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "O Estado do Pará · edição 16.545, página 14"
+text_ref: "texts/pt-br-lai-short.md"
+letter: "w2-158.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

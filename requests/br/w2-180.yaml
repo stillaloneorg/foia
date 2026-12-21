@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w2-180"
+jurisdiction: "br-ba"
+holder_id: "br-arquivo-publico-do-estado-da-bahia"
+law: "br-lai"
+language: "pt"
+channel: "portal"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Ituaçu · relatório policial sobre Adelino Roque em 1969"
+text_ref: "texts/pt-br-lai-short.md"
+letter: "w2-180.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

@@ -1,0 +1,22 @@
+schema_version: 1
+id: "us-068"
+jurisdiction: "us"
+holder_id: "us-department-of-the-army"
+law: "us-foia"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-21"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-21"
+summary: "Request for Army referral copies with UFO annexes: Case 21 and 1948 Report of Flying Discs"
+text_ref: "texts/en-house-style.md"
+letter: "us-068.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-21", "kind": "filed", "state": "filed"}

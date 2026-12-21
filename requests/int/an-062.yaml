@@ -1,0 +1,22 @@
+schema_version: 1
+id: "an-062"
+jurisdiction: "int"
+holder_id: "int-wmo"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-20"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-20"
+summary: "Weather agency registry search for the Grenada initiative"
+text_ref: "texts/en-direct-style.md"
+letter: "an-062.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-20", "kind": "filed", "state": "filed"}

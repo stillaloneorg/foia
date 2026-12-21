@@ -1,0 +1,22 @@
+schema_version: 1
+id: "us-027"
+jurisdiction: "us"
+holder_id: "us-nara-college-park-reference"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-20"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-20"
+summary: "Request for accession inventories and companion volumes to RG 72 Volume 3A, and missing enclosures in RG 38, RG 319 and RG 374 files"
+text_ref: "texts/en-house-style.md"
+letter: "us-027.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-20", "kind": "filed", "state": "filed"}

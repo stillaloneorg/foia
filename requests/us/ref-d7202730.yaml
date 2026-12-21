@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-d7202730"
+jurisdiction: "us"
+holder_id: "us-university-of-arizona-libraries-special-collections"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for folder references and scans in James E. McDonald papers, MS 412, concerning the Condon study"
+text_ref: "texts/en-house-style.md"
+letter: "ref-d7202730.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

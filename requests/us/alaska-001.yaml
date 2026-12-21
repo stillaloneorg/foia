@@ -1,0 +1,22 @@
+schema_version: 1
+id: "alaska-001"
+jurisdiction: "us-ak"
+holder_id: "us-university-of-alaska-fairbanks-geophysical-institute"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for unidentified flying object reports in the Geophysical Institute's unusual-events file"
+text_ref: "texts/en-house-style.md"
+letter: "alaska-001.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

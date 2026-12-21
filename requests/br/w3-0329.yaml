@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w3-0329"
+jurisdiction: "br"
+holder_id: "br-agencia-nacional-de-aviacao-civil"
+law: "br-lai"
+language: "pt"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: "2027-01-11"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Lançamento de inspeção e liberação da pista 11R/29L após a busca pelo drone em Brasília · 19/09/2025"
+text_ref: "texts/pt-br-lai-short.md"
+letter: "w3-0329.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-e16d0997"
+jurisdiction: "fr"
+holder_id: "fr-archives-departementales-d-indre-et-loire"
+law: "voluntary"
+language: "fr"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Demande d’informations sur les pièces administratives du fonds Menie Grégoire, 66J"
+text_ref: "texts/fr-house-style.md"
+letter: "ref-e16d0997.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

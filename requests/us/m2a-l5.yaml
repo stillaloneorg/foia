@@ -1,0 +1,22 @@
+schema_version: 1
+id: "m2a-l5"
+jurisdiction: "us"
+holder_id: "us-university-of-wyoming-american-heritage-center"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-20"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-20"
+summary: "Request for box and folder lists of UFO-related material in the Jack D. Pickett papers and the R. Leo Sprinkle papers"
+text_ref: "texts/en-house-style.md"
+letter: "m2a-l5.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-20", "kind": "filed", "state": "filed"}

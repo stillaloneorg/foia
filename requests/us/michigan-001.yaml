@@ -1,0 +1,23 @@
+schema_version: 1
+id: "michigan-001"
+jurisdiction: "us-mi"
+holder_id: "us-university-of-michigan-bentley-historical-library"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-20"
+summary: "Request for Senator Phil Hart UFO correspondence before the Michigan sightings of 1966"
+text_ref: "texts/en-house-style.md"
+letter: "michigan-001.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}
+  - {"date": "2026-12-20", "kind": "acknowledged", "state": "filed"}

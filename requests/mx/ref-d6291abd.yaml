@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-d6291abd"
+jurisdiction: "mx"
+holder_id: "mx-unam"
+law: "mx-lgtaip"
+language: "es"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-21"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-21"
+summary: "Solicitud de copias publicables de dos transcripciones del LANMO sobre luces en Iztapalapa y Tampico (C0430) y condiciones de uso"
+text_ref: ""
+letter: "ref-d6291abd.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-21", "kind": "filed", "state": "filed"}

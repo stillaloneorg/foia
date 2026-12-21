@@ -1,0 +1,22 @@
+schema_version: 1
+id: "au-2026-001"
+jurisdiction: "au"
+holder_id: "au-national-archives-of-australia"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-18"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-18"
+summary: "Volunteer transcription of NAA's UFO-related files: an item list and permission to transcribe"
+text_ref: "texts/en-house-style.md"
+letter: "au-2026-001.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-18", "kind": "filed", "state": "filed"}

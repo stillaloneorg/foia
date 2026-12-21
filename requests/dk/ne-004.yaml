@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ne-004"
+jurisdiction: "dk"
+holder_id: "dk-forsvarskommandoen-flyvevabnet"
+law: "access-law"
+language: "da"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Anmodning om aktindsigt — Flyvevåbnets UFO-arkiv · offentliggørelsen i 2009"
+text_ref: ""
+letter: "ne-004.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

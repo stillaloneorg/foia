@@ -1,0 +1,22 @@
+schema_version: 1
+id: "us-046"
+jurisdiction: "us"
+holder_id: "us-doe-nnsa"
+law: "us-foia"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-20"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-20"
+summary: "Request for NNSA final findings for investigative plans Y18-127, Y18-169, Y18-279, Y20-025, Y21-055, Y21-061 and Y21-098"
+text_ref: "texts/en-house-style.md"
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-20", "kind": "filed", "state": "filed"}

@@ -1,0 +1,22 @@
+schema_version: 1
+id: "louisiana-001"
+jurisdiction: "us-la"
+holder_id: "us-louisiana-state-university-hill-memorial-library-special-collection"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for Baton Rouge UFO Bulletin, 1957–1958, in the Evans Wall Papers, Mss. 4411"
+text_ref: "texts/en-house-style.md"
+letter: "louisiana-001.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

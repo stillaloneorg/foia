@@ -1,0 +1,22 @@
+schema_version: 1
+id: "an-070"
+jurisdiction: "eu"
+holder_id: "eu-council-of-the-european-union"
+law: "eu-1049"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Circulation and approval of the Council reply to E-002973/2024"
+text_ref: "texts/en-direct-style.md"
+letter: "an-070.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

@@ -1,0 +1,22 @@
+schema_version: 1
+id: "hn-2026-001"
+jurisdiction: "hn"
+holder_id: "hn-agencia-hondurena-de-aeronautica-civil"
+law: "voluntary"
+language: "es"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Proyecto voluntario: permiso para publicar la transcripción del comunicado de la AHAC sobre el objeto visto en el cielo de Honduras"
+text_ref: ""
+letter: "hn-2026-001.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

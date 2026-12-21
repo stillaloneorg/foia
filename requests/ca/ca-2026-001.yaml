@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ca-2026-001"
+jurisdiction: "ca"
+holder_id: "ca-library-and-archives-canada"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-18"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-18"
+summary: "Volunteer transcription of the \"Canada's UFOs\" records: an item list and permission to transcribe and translate"
+text_ref: "texts/en-house-style.md"
+letter: "ca-2026-001.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-18", "kind": "filed", "state": "filed"}

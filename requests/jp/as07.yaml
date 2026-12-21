@@ -1,0 +1,22 @@
+schema_version: 1
+id: "as07"
+jurisdiction: "jp"
+holder_id: "jp-diplomatic-archives-of-japan"
+law: "voluntary"
+language: "ja"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "ご教示のお願い：航空機領空侵犯（F'-0037）の閲覧と複写について"
+text_ref: ""
+letter: "as07.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

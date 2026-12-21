@@ -1,0 +1,22 @@
+schema_version: 1
+id: "am-009"
+jurisdiction: "ru"
+holder_id: "ru-karelian-hydrometeorology-and-environmental-monitoring-centre"
+law: "voluntary"
+language: "ru"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Наблюдение на метеостанции Зашеек 20 сентября 1977 года"
+text_ref: ""
+letter: "am-009.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

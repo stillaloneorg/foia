@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w3-0717"
+jurisdiction: "br"
+holder_id: "br-empresa-brasileira-de-correios-e-telegrafos"
+law: "br-lai"
+language: "pt"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: "2027-01-11"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Processo administrativo aberto pelo serviço de Correios e Telégrafos contra o telegrafista Anor Ferreira da Silva …"
+text_ref: "texts/pt-br-lai-short.md"
+letter: "w3-0717.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

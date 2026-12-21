@@ -1,0 +1,22 @@
+schema_version: 1
+id: "massachusetts-002"
+jurisdiction: "us-ma"
+holder_id: "us-massachusetts-national-guard"
+law: "us-state-records"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "State National Guard sighting referrals and public reporting guidance"
+text_ref: "texts/en-direct-style.md"
+letter: "massachusetts-002.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

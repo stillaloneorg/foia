@@ -1,0 +1,22 @@
+schema_version: 1
+id: "af26"
+jurisdiction: "gh"
+holder_id: "gh-public-records-and-archives-administration-department"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for finding aids for Brong Ahafo regional reports BRG1/9 and BRG1/11"
+text_ref: "texts/en-house-style.md"
+letter: "af26.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

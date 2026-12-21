@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ne-073"
+jurisdiction: "hu"
+holder_id: "hu-honvedelmi-miniszterium-magyar-honvedseg"
+law: "access-law"
+language: "hu"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Közérdekű adatigénylés — a 2022. március 11-i két nappali riasztás"
+text_ref: ""
+letter: "ne-073.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

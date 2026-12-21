@@ -1,0 +1,22 @@
+schema_version: 1
+id: "us-081"
+jurisdiction: "us"
+holder_id: "us-national-geospatial-intelligence-agency"
+law: "us-foia"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-20"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-20"
+summary: "Request for NGA records officer’s response under NARA AC 04.2025 on UAP transfers"
+text_ref: "texts/en-house-style.md"
+letter: "us-081.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-20", "kind": "filed", "state": "filed"}

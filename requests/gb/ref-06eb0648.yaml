@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-06eb0648"
+jurisdiction: "gb"
+holder_id: "gb-university-of-reading-special-collections"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for details of enclosures with MS 1393 3/13096, the Lewis Jones agreement dated 6 January 1976"
+text_ref: "texts/en-house-style.md"
+letter: "ref-06eb0648.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

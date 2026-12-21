@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-ea51eca8"
+jurisdiction: "no"
+holder_id: "no-forsvaret"
+law: "access-law"
+language: "no"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Anmodning om innsyn i dokument 2026020549-2 om UAP/UFO-observasjoner med vedlegg"
+text_ref: ""
+letter: "ref-ea51eca8.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

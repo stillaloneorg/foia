@@ -1,0 +1,22 @@
+schema_version: 1
+id: "an-058"
+jurisdiction: "gb"
+holder_id: "gb-uk-airprox-board"
+law: "gb-foia"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Source reports reviewed for Airprox 2013086 west of Heathrow"
+text_ref: "texts/en-direct-style.md"
+letter: "an-058.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

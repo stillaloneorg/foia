@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w3-0158"
+jurisdiction: "br"
+holder_id: "br-policia-federal"
+law: "br-lai"
+language: "pt"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: "2027-01-11"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Resposta da Polícia Federal à imprensa sobre o encaminhamento das imagens enviadas por testemunha · 08/2023"
+text_ref: "texts/pt-br-lai-short.md"
+letter: "w3-0158.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

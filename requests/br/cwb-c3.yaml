@@ -1,0 +1,22 @@
+schema_version: 1
+id: "cwb-c3"
+jurisdiction: "br"
+holder_id: "br-arquivo-publico-do-parana"
+law: "br-lai"
+language: "pt"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-20"
+legal_deadline: "2027-01-09"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-20"
+summary: "Pedido de pesquisa no acervo da DOPS-PR sobre \"discos voadores\" e objetos não identificados (1954–1989)"
+text_ref: "texts/pt-br-lai-house-style.md"
+letter: "cwb-c3.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-20", "kind": "filed", "state": "filed"}

@@ -1,0 +1,22 @@
+schema_version: 1
+id: "am-006"
+jurisdiction: "in"
+holder_id: "in-ministry-of-civil-aviation-parliament-unit"
+law: "in-rti"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Parliamentary source files for Delhi and Imphal airport reports"
+text_ref: "texts/en-direct-style.md"
+letter: "am-006.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

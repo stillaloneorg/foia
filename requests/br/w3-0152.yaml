@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w3-0152"
+jurisdiction: "br"
+holder_id: "br-ministerio-da-defesa"
+law: "br-lai"
+language: "pt"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-20"
+legal_deadline: "2027-01-11"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-20"
+summary: "Pedido de expediente 7481-GM/Aspar-MD que encaminhou perguntas da Câmara à Aeronáutica (06/07/2011)"
+text_ref: "texts/pt-br-lai-house-style.md"
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-20", "kind": "filed", "state": "filed"}

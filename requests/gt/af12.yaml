@@ -1,0 +1,22 @@
+schema_version: 1
+id: "af12"
+jurisdiction: "gt"
+holder_id: "gt-archivo-general-de-centro-america"
+law: "voluntary"
+language: "es"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Solicitud de libro de novedades o parte diario de la zona 1 de la Ciudad de Guatemala, enero de 1972"
+text_ref: ""
+letter: "af12.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

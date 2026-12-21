@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ca-2026-007"
+jurisdiction: "ca"
+holder_id: "ca-national-defence"
+law: "ca-atia"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Informal request: released copies of 45 completed ATI packages on UAP/UFO records"
+text_ref: "texts/en-house-style.md"
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

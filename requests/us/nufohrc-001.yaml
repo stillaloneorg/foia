@@ -1,0 +1,22 @@
+schema_version: 1
+id: "nufohrc-001"
+jurisdiction: "us"
+holder_id: "us-nufohrc"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-20"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-20"
+summary: "Research enquiry: government-origin records in the NICAP, APRO and CUFOS collections"
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-20", "kind": "filed", "state": "filed"}

@@ -1,0 +1,22 @@
+schema_version: 1
+id: "am-168"
+jurisdiction: "ae"
+holder_id: "ae-sharjah-space-and-astronomy-hub"
+law: "access-law"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Observation table for the UAE Meteor Monitoring Network fireball study"
+text_ref: "texts/en-direct-style.md"
+letter: "am-168.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

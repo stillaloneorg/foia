@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w2-153"
+jurisdiction: "br"
+holder_id: "br-agencia-nacional-de-aviacao-civil"
+law: "br-lai"
+language: "pt"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: "2027-01-11"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "AVANAC · N612YM, SBEG–SBKP, 2025-08-06/07"
+text_ref: "texts/pt-br-lai-short.md"
+letter: "w2-153.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

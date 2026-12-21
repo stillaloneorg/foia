@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w3-0494"
+jurisdiction: "br"
+holder_id: "br-servico-geologico-do-brasil-sgb-cprm"
+law: "br-lai"
+language: "pt"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-20"
+legal_deadline: "2027-01-11"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-20"
+summary: "Pedido de cópia do Convênio DNPM–CPRM do art. 5º do Decreto 67.583/1970"
+text_ref: "texts/pt-br-lai-house-style.md"
+letter: "w3-0494.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-20", "kind": "filed", "state": "filed"}

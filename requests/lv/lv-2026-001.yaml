@@ -1,0 +1,22 @@
+schema_version: 1
+id: "lv-2026-001"
+jurisdiction: "lv"
+holder_id: "lv-valmiera-integrated-library"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Volunteer project: permission to publish an extract from Edmunds Ozoliņš's collected ghost stories and folklore materials"
+text_ref: "texts/en-house-style.md"
+letter: "lv-2026-001.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

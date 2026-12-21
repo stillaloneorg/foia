@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-c2fe92b3"
+jurisdiction: "gb"
+holder_id: "gb-university-of-exeter-cornwall-campus"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for access advice on ICS13/A/1/5/3, Weekend Telegraph of 27 January 1967"
+text_ref: "texts/en-house-style.md"
+letter: "ref-c2fe92b3.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

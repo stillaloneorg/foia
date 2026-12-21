@@ -1,0 +1,22 @@
+schema_version: 1
+id: "af21"
+jurisdiction: "ng"
+holder_id: "ng-national-archives-of-nigeria"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for catalogue identification and access details for “Police - General Correspondence”"
+text_ref: "texts/en-house-style.md"
+letter: "af21.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

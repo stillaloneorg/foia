@@ -1,0 +1,22 @@
+schema_version: 1
+id: "eu-l007"
+jurisdiction: "de"
+holder_id: "de-bundesarchiv-koblenz"
+law: "voluntary"
+language: "de"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-20"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-20"
+summary: "Bitte um Auskunft und Kopie zur Akte des Verkehrsministeriums zur Entwicklung sogenannter fliegender Untertassen, 01fc4f96-5b6a-4529-9dd4-a14073cdc714"
+text_ref: "texts/de-house-style.md"
+letter: "eu-l007.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-20", "kind": "filed", "state": "filed"}

@@ -1,0 +1,22 @@
+schema_version: 1
+id: "pack4-ministry-of-defence-uk"
+jurisdiction: "gb"
+holder_id: "gb-ministry-of-defence-uk"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Permission to transcribe published UFO and UAP responses — Ministry of Defence (UK)"
+text_ref: "texts/en-reuse-permission.md"
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

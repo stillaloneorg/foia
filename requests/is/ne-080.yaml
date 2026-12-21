@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ne-080"
+jurisdiction: "is"
+holder_id: "is-jo-skjalasafn-islands"
+law: "access-law"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-20"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-20"
+summary: "Beiðni um aðgang að gögnum — UFO / UAP · Skrár og afhent skjöl um varnir og löggæslu"
+text_ref: "texts/en-direct-style.md"
+letter: "ne-080.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-20", "kind": "filed", "state": "filed"}

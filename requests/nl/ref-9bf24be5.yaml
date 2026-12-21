@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-9bf24be5"
+jurisdiction: "nl"
+holder_id: "nl-eerste-kamer-der-staten-generaal"
+law: "access-law"
+language: "nl"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Verzoek om informatie over hergebruik van de openbaar gemaakte bijlagen bij U181806"
+text_ref: ""
+letter: "ref-9bf24be5.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

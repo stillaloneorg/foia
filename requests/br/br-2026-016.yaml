@@ -1,0 +1,22 @@
+schema_version: 1
+id: "br-2026-016"
+jurisdiction: "br"
+holder_id: "br-superior-tribunal-militar"
+law: "voluntary"
+language: "pt"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Pedido de autorização para publicar transcrições do Inquérito Policial Militar n. 18/1997 (Arquimedes)"
+text_ref: "texts/pt-br-lai-house-style.md"
+letter: "br-2026-016.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

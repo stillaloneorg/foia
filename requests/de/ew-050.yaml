@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ew-050"
+jurisdiction: "de"
+holder_id: "de-deutscher-bundestag-parlamentsarchiv"
+law: "voluntary"
+language: "de"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-20"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-20"
+summary: "Parlamentsarchiv — Anlagen zu UFO-Fragen"
+text_ref: ""
+letter: "ew-050.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-20", "kind": "filed", "state": "filed"}

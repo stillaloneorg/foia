@@ -1,0 +1,22 @@
+schema_version: 1
+id: "af05"
+jurisdiction: "us"
+holder_id: "us-archivo-general-de-puerto-rico"
+law: "voluntary"
+language: "es"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Solicitud de identificación de libros de Novedades de la Policía (PR-SJ-AGPR-00986) — San Juan, junio y julio de 1947"
+text_ref: ""
+letter: "af05.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

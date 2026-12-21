@@ -1,0 +1,22 @@
+schema_version: 1
+id: "br-008"
+jurisdiction: "br"
+holder_id: "br-justica-federal-do-acre"
+law: "br-lai"
+language: "pt"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Acre — distribuição e baixa do IPL 0184/2014-4-DPF/CZS/AC"
+text_ref: ""
+letter: "br-008.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

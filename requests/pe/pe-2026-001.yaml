@@ -1,0 +1,22 @@
+schema_version: 1
+id: "pe-2026-001"
+jurisdiction: "pe"
+holder_id: "pe-fuerza-aerea-del-peru-difaa-former-oifaa"
+law: "access-law"
+language: "es"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: "2027-01-05"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Solicitud de acceso a la información pública (Ley 27806): índice y expedientes de avistamientos 2002-julio 2023 (DIFAA)"
+text_ref: ""
+letter: "pe-2026-001.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

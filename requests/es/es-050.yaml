@@ -1,0 +1,23 @@
+schema_version: 1
+id: "es-050"
+jurisdiction: "es"
+holder_id: "es-agencia-estatal-de-seguridad-aerea-aesa"
+law: "es-19-2013"
+language: "es"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Criterios del Sistema de Notificación de Sucesos sobre fenómenos sin identificar"
+text_ref: "texts/es-access-request.md"
+letter: "es-050.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}
+  - {"date": "2026-12-19", "kind": "acknowledged", "state": "filed"}

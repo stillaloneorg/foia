@@ -1,0 +1,23 @@
+schema_version: 1
+id: "an-006"
+jurisdiction: "gb"
+holder_id: "gb-police-scotland"
+law: "gb-foia"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Incident summaries behind the Police Scotland UFO keyword table"
+text_ref: "texts/en-direct-style.md"
+letter: "an-006.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}
+  - {"date": "2026-12-19", "kind": "acknowledged", "state": "filed"}

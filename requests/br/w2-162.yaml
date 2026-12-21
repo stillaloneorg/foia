@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w2-162"
+jurisdiction: "br-pa"
+holder_id: "br-secretaria-de-estado-de-seguranca-publica-e-defesa-social-do-para"
+law: "br-lai"
+language: "pt"
+channel: "portal"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: "2027-01-08"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Informe 045/77 · entrada na SEGUP/PA"
+text_ref: "texts/pt-br-lai-short.md"
+letter: "w2-162.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

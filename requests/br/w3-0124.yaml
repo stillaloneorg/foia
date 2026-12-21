@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w3-0124"
+jurisdiction: "br"
+holder_id: "br-camara-dos-deputados"
+law: "br-lai"
+language: "pt"
+channel: "portal"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Carta de Uchoa ao deputado Brígido Tinoco que propôs a palestra de Hynek · 10/04/1975"
+text_ref: "texts/pt-br-lai-short.md"
+letter: "w3-0124.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

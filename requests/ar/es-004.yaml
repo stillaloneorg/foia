@@ -1,0 +1,22 @@
+schema_version: 1
+id: "es-004"
+jurisdiction: "ar"
+holder_id: "ar-comision-nacional-de-actividades-espaciales"
+law: "ar-27275"
+language: "es"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Solicitud de acceso a la información pública — Transferencias de la CNIE · investigaciones sobre objetos aéreos de 1980 a 1985"
+text_ref: "texts/es-access-request.md"
+letter: "es-004.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

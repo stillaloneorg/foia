@@ -1,0 +1,22 @@
+schema_version: 1
+id: "mississippi-003"
+jurisdiction: "us-ms"
+holder_id: "us-mississippi-department-of-archives-and-history"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for October 1966 UFO clippings in the W.C. Bryant and Family Papers, Z/1828"
+text_ref: "texts/en-house-style.md"
+letter: "mississippi-003.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

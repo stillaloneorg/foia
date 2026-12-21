@@ -1,0 +1,22 @@
+schema_version: 1
+id: "an-090"
+jurisdiction: "ca"
+holder_id: "ca-national-research-council-canada"
+law: "ca-atia"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Referral records for enquiries about unidentified aerial phenomena in the Sky Canada review"
+text_ref: "texts/en-direct-style.md"
+letter: "an-090.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

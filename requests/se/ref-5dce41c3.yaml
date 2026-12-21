@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-5dce41c3"
+jurisdiction: "se"
+holder_id: "se-forsvarsmakten-hogkvarteret"
+law: "access-law"
+language: "sv"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Begäran om diarieförda beslut om utlämnande av handlingar om UFO och UAP"
+text_ref: ""
+letter: "ref-5dce41c3.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

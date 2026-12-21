@@ -1,0 +1,22 @@
+schema_version: 1
+id: "an-034"
+jurisdiction: "au"
+holder_id: "au-department-of-industry-science-and-resources"
+law: "au-foi"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Australian Space Agency replies and referral guidance for UAP enquiries"
+text_ref: "texts/en-direct-style.md"
+letter: "an-034.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

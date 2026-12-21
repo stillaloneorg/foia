@@ -1,0 +1,22 @@
+schema_version: 1
+id: "af22"
+jurisdiction: "ve"
+holder_id: "ve-archivo-general-de-la-nacion-de-venezuela"
+law: "voluntary"
+language: "es"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Solicitud de registros de entrada e índices sobre Petare, 29 de noviembre de 1954"
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

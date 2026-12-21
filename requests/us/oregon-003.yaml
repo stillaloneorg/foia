@@ -1,0 +1,22 @@
+schema_version: 1
+id: "oregon-003"
+jurisdiction: "us-or"
+holder_id: "us-oregon-military-department-state-affairs"
+law: "us-state-records"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for State Affairs records on UFO and UAP reports and referrals for the most recently completed calendar year"
+text_ref: "texts/en-house-style.md"
+letter: "oregon-003.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

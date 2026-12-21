@@ -1,0 +1,22 @@
+schema_version: 1
+id: "an-037"
+jurisdiction: "int"
+holder_id: "int-eurocontrol"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-20"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-20"
+summary: "EVAIR classification of the Bulletin 18 encounter"
+text_ref: "texts/en-direct-style.md"
+letter: "an-037.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-20", "kind": "filed", "state": "filed"}

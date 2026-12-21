@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-5d15968c"
+jurisdiction: "fr"
+holder_id: "fr-cnes-geipan"
+law: "access-law"
+language: "fr"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Demande d'inventaire des archives scientifiques du GEPAN et du GEIPAN, hors dossiers de cas"
+text_ref: "texts/fr-house-style.md"
+letter: "ref-5d15968c.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

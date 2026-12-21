@@ -1,0 +1,22 @@
+schema_version: 1
+id: "california-003"
+jurisdiction: "us-ca"
+holder_id: "us-california-state-university-northridge-special-collections-and-arch"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for Vern L. Bullough Papers file id135692 and the Stanton Friedman lecture file of November 9, 1977"
+text_ref: "texts/en-house-style.md"
+letter: "california-003.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

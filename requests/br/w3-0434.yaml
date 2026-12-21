@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w3-0434"
+jurisdiction: "br-pa"
+holder_id: "br-secretaria-de-estado-de-saude-publica-do-para"
+law: "br-lai"
+language: "pt"
+channel: "portal"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: "2027-01-08"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Ato de designação da médica responsável pela Unidade Sanitária de Colares em outubro de 1977"
+text_ref: "texts/pt-br-lai-short.md"
+letter: "w3-0434.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

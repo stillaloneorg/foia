@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ew-023"
+jurisdiction: "be"
+holder_id: "be-chambre-des-representants-documentation-et-archives"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-20"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-20"
+summary: "Question 525 — protocole belge relatif aux phénomènes aériens non identifiés"
+text_ref: "texts/en-direct-style.md"
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-20", "kind": "filed", "state": "filed"}

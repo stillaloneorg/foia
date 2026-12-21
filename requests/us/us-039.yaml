@@ -1,0 +1,22 @@
+schema_version: 1
+id: "us-039"
+jurisdiction: "us"
+holder_id: "us-department-of-the-navy"
+law: "us-foia"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-21"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-21"
+summary: "Request for Navy P3 mission summary (Alaska, February 2023) and routing record for 457UAP00005 (1979)"
+text_ref: "texts/en-house-style.md"
+letter: "us-039.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-21", "kind": "filed", "state": "filed"}

@@ -1,0 +1,22 @@
+schema_version: 1
+id: "as03"
+jurisdiction: "jp"
+holder_id: "jp-national-archives-of-japan"
+law: "voluntary"
+language: "ja"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for advice before a formal application on records marked 要審査 concerning airspace violations and air warning unit histories"
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

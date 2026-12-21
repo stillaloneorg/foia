@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ne-089"
+jurisdiction: "lv"
+holder_id: "lv-nacionalie-brunotie-speki-gaisa-speki"
+law: "access-law"
+language: "lv"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Informācijas pieprasījums — 2026. gada 1. novembra brīdinājums Krāslavas un Ludzas novadā"
+text_ref: ""
+letter: "ne-089.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

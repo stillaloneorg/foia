@@ -1,0 +1,22 @@
+schema_version: 1
+id: "tennessee-001"
+jurisdiction: "us-tn"
+holder_id: "us-university-of-tennessee-knoxville-betsey-b-creekmore-special-collec"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for the 1979 UFO entry in the Howard H. Baker, Jr. Papers, UTK-MS-2000"
+text_ref: "texts/en-house-style.md"
+letter: "tennessee-001.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

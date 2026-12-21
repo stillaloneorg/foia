@@ -1,0 +1,22 @@
+schema_version: 1
+id: "us-004"
+jurisdiction: "us"
+holder_id: "us-department-of-the-air-force"
+law: "us-foia"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-20"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-20"
+summary: "Request for Vandenberg AFB security forces records for October 14, 2003"
+text_ref: "texts/en-house-style.md"
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-20", "kind": "filed", "state": "filed"}

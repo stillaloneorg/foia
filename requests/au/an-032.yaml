@@ -1,0 +1,22 @@
+schema_version: 1
+id: "an-032"
+jurisdiction: "au"
+holder_id: "au-department-of-defence-australia"
+law: "au-foi"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Revision and clearance history for estimates brief SB24-000023"
+text_ref: "texts/en-direct-style.md"
+letter: "an-032.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

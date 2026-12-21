@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-86d9086e"
+jurisdiction: "ie"
+holder_id: "ie-irish-defence-forces"
+law: "ie-foi"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for redacted final decision letters for Defence Forces requests 4870, 5145, 5275, 5383, 5491, 5928, 6094, 6193, 6309, 6370, 6457 and 6518"
+text_ref: "texts/en-house-style.md"
+letter: "ref-86d9086e.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

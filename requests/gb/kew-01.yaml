@@ -1,0 +1,22 @@
+schema_version: 1
+id: "kew-01"
+jurisdiction: "gb"
+holder_id: "gb-the-national-archives"
+law: "gb-foia"
+language: "en"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for review of closed MoD UFO policy files DEFE 24/3152–3155"
+text_ref: "texts/gb-tna-foi-review.md"
+letter: "kew-01.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

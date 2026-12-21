@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ru-2026-001"
+jurisdiction: "ru"
+holder_id: "ru-astronet-astronet-ru"
+law: "voluntary"
+language: "ru"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Просьба о разрешении: публикация расшифровки и перевода материалов раздела «Неопознанные летающие объекты» (astronet.ru/db/msg/1169491)"
+text_ref: ""
+letter: "ru-2026-001.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

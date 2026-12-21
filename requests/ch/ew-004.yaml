@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ew-004"
+jurisdiction: "ch"
+holder_id: "ch-schweizerisches-bundesarchiv"
+law: "voluntary"
+language: "de"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Fliegende Teller — Unterlagen der Fliegertruppen"
+text_ref: ""
+letter: "ew-004.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

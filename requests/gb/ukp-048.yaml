@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ukp-048"
+jurisdiction: "gb"
+holder_id: "gb-ministry-of-defence-police"
+law: "gb-foia"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for Ministry of Defence Police UFO and UAP incident records and retention schedule"
+text_ref: "texts/en-house-style.md"
+letter: "ukp-048.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

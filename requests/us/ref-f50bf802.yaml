@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-f50bf802"
+jurisdiction: "us"
+holder_id: "us-american-institute-of-physics-niels-bohr-library-archives"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for Samuel Goudsmit papers and digitised UFO correspondence"
+text_ref: "texts/en-house-style.md"
+letter: "ref-f50bf802.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

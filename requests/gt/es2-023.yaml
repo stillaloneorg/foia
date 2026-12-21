@@ -1,0 +1,22 @@
+schema_version: 1
+id: "es2-023"
+jurisdiction: "gt"
+holder_id: "gt-ministerio-de-cultura-y-deportes"
+law: "access-law"
+language: "es"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Inventarios de la antigua Policía Nacional sobre avisos de Mixco"
+text_ref: "texts/es-access-request.md"
+letter: "es2-023.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

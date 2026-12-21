@@ -1,0 +1,22 @@
+schema_version: 1
+id: "gb-2026-001"
+jurisdiction: "gb"
+holder_id: "gb-the-national-archives"
+law: "voluntary"
+language: "en"
+channel: "portal"
+filed_by: "fred"
+date_filed: "2026-12-14"
+legal_deadline: "2026-12-30"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-14"
+summary: "Bulk copy of the 263 digitised MoD UFO files (DEFE 24, AIR 2, DEFE 31, DEFE 44, AIR 20, PREM 11) and OGL re-use terms"
+text_ref: "texts/en-house-style.md"
+letter: "gb-2026-001.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-14", "kind": "filed", "state": "filed"}

@@ -1,0 +1,22 @@
+schema_version: 1
+id: "am-005"
+jurisdiction: "in"
+holder_id: "in-airports-authority-of-india-directorate-of-atm"
+law: "in-rti"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Airport hazard records behind Rajya Sabha answer 2423"
+text_ref: "texts/en-direct-style.md"
+letter: "am-005.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

@@ -1,0 +1,26 @@
+name: check
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the pushed tree
+        uses: actions/checkout@v4
+        with:
+          path: tree
+          persist-credentials: false
+      - name: Check out the tools from main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: tools-main
+          persist-credentials: false
+      - name: Schema and pattern check (codes and paths only)
+        run: python3 tools-main/tools/check.py tree

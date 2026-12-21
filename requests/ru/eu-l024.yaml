@@ -1,0 +1,22 @@
+schema_version: 1
+id: "eu-l024"
+jurisdiction: "ru"
+holder_id: "ru-state-archive-of-tomsk-oblast"
+law: "voluntary"
+language: "ru"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-21"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-21"
+summary: "Запрос скан-копий анкеты наблюдения неопознанного летающего объекта, Р–1718, оп. 1, ед. хр. 239"
+text_ref: ""
+letter: "eu-l024.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-21", "kind": "filed", "state": "filed"}

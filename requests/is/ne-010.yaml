@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ne-010"
+jurisdiction: "is"
+holder_id: "is-haskoli-islands-felagsvisindastofnun-og-visindavefurinn"
+law: "access-law"
+language: "da"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Beiðni um aðgang að gögnum — Þjóðtrúarkönnun · spurningar 48 og 69"
+text_ref: ""
+letter: "ne-010.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

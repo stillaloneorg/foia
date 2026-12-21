@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ew-051"
+jurisdiction: "fr"
+holder_id: "fr-senat-division-des-archives"
+law: "voluntary"
+language: "fr"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-20"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-20"
+summary: "Débat du 13 juin 1980 sur les objets volants non identifiés"
+text_ref: ""
+letter: "ew-051.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-20", "kind": "filed", "state": "filed"}

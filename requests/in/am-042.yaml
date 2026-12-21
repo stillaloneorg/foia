@@ -1,0 +1,22 @@
+schema_version: 1
+id: "am-042"
+jurisdiction: "in"
+holder_id: "in-ministry-of-home-affairs-director-delhi-dp"
+law: "in-rti"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Delhi airport observation and police registration in October 2015"
+text_ref: "texts/en-direct-style.md"
+letter: "am-042.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

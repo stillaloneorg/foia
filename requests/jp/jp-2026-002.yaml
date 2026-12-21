@@ -1,0 +1,22 @@
+schema_version: 1
+id: "jp-2026-002"
+jurisdiction: "jp"
+holder_id: "jp-house-of-representatives"
+law: "voluntary"
+language: "ja"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "質問主意書の転載・翻訳に関するお願い(第196回国会 質問第84号)"
+text_ref: ""
+letter: "jp-2026-002.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

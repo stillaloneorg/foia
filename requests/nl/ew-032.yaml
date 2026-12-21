@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ew-032"
+jurisdiction: "nl"
+holder_id: "nl-tweede-kamer-der-staten-generaal"
+law: "access-law"
+language: "nl"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Woo-verzoek — brief UAP Coalitie Nederland, zaak 2025Z19565"
+text_ref: ""
+letter: "ew-032.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

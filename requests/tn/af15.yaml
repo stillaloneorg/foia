@@ -1,0 +1,22 @@
+schema_version: 1
+id: "af15"
+jurisdiction: "tn"
+holder_id: "tn-archives-nationales-de-tunisie"
+law: "voluntary"
+language: "fr"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Demande de rapports SG10 sur le signalement à la frontière algéro-tunisienne en juin 1952"
+text_ref: "texts/fr-house-style.md"
+letter: "af15.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

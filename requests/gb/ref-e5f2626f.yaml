@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-e5f2626f"
+jurisdiction: "gb"
+holder_id: "gb-cable-wireless-archive"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for documentary material for ADV///129, UFO? Virgin Light Ship, dated 18 February 1991"
+text_ref: "texts/en-house-style.md"
+letter: "ref-e5f2626f.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

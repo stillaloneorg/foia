@@ -1,0 +1,22 @@
+schema_version: 1
+id: "nevada-003"
+jurisdiction: "us-nv"
+holder_id: "us-nevada-state-archives"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for Nevada publications on Rachel and the Extraterrestrial Highway"
+text_ref: "texts/en-house-style.md"
+letter: "nevada-003.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

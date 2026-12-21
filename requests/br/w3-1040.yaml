@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w3-1040"
+jurisdiction: "br"
+holder_id: "br-agencia-nacional-de-mineracao"
+law: "br-lai"
+language: "pt"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-21"
+legal_deadline: "2027-01-11"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-21"
+summary: "Folha de leituras espectrométricas de raios X da amostra 1 anterior ao exame final de difração · 1957"
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-21", "kind": "filed", "state": "filed"}

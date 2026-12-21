@@ -1,0 +1,23 @@
+schema_version: 1
+id: "ukp-022"
+jurisdiction: "gb"
+holder_id: "gb-merseyside-police"
+law: "gb-foia"
+language: "en"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-20"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-21"
+summary: "Request for UFO and UAP incident records and incident log retention schedule"
+text_ref: "texts/gb-police-incident-log.md"
+letter: "ukp-022.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-20", "kind": "filed", "state": "filed"}
+  - {"date": "2026-12-21", "kind": "acknowledged", "state": "filed"}

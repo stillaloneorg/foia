@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w1-020"
+jurisdiction: "br"
+holder_id: "br-ministerio-das-relacoes-exteriores"
+law: "br-lai"
+language: "pt"
+channel: "portal"
+filed_by: "fred"
+date_filed: "2026-12-18"
+legal_deadline: "2027-01-11"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-18"
+summary: "Ofício 049 de 14/08/1973 · informações sobre OVNIs"
+text_ref: "texts/pt-br-lai-short.md"
+letter: "w1-020.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-18", "kind": "filed", "state": "filed"}

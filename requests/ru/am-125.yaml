@@ -1,0 +1,22 @@
+schema_version: 1
+id: "am-125"
+jurisdiction: "ru"
+holder_id: "ru"
+law: "access-law"
+language: "ru"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Опросный лист о наблюдении НЛО из фонда Н. В. Васильева"
+text_ref: ""
+letter: "am-125.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

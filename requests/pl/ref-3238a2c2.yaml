@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-3238a2c2"
+jurisdiction: "pl"
+holder_id: "pl-ministerstwo-obrony-narodowej"
+law: "access-law"
+language: "pt"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Wniosek o kopie odpowiedzi MON na wcześniejsze wnioski dotyczące UFO i UAP"
+text_ref: "texts/pt-br-lai-house-style.md"
+letter: "ref-3238a2c2.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

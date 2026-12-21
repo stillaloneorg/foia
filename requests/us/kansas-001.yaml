@@ -1,0 +1,22 @@
+schema_version: 1
+id: "kansas-001"
+jurisdiction: "us-ks"
+holder_id: "us-legislature-kansas-legislative-research-department"
+law: "us-state-records"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Committee records on two Kansas UAP testimony passages"
+text_ref: "texts/en-direct-style.md"
+letter: "kansas-001.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

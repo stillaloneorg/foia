@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w3-1009"
+jurisdiction: "br"
+holder_id: "br-agencia-nacional-de-mineracao"
+law: "br-lai"
+language: "pt"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-21"
+legal_deadline: "2027-01-11"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-21"
+summary: "Ficha do índice de análises do LPM referente ao boletim 15 001 e à referência 571/57 · 09/1957"
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-21", "kind": "filed", "state": "filed"}

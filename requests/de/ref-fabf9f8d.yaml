@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-fabf9f8d"
+jurisdiction: "de"
+holder_id: "de-bundesministerium-der-verteidigung"
+law: "access-law"
+language: "de"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Bitte um die abschließenden Antworten zu den Vorgängen 39-22-17/-1705, 39-22-17/A5/V65 und 39-22-17/A5/V639"
+text_ref: "texts/de-house-style.md"
+letter: "ref-fabf9f8d.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ne-005"
+jurisdiction: "se"
+holder_id: "se-riksarkivet-krigsarkivet"
+law: "access-law"
+language: "sv"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Begäran om allmänna handlingar — Krigsarkivet · SE/KrA/0726/008:H/F III · spökflygaren"
+text_ref: ""
+letter: "ne-005.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

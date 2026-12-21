@@ -1,0 +1,22 @@
+schema_version: 1
+id: "af18"
+jurisdiction: "ke"
+holder_id: "ke-kenya-national-archives-and-documentation-service"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for original district, police or airfield reports on the Lokichoggio aircraft incident, March 1989"
+text_ref: "texts/en-house-style.md"
+letter: "af18.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

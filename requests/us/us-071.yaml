@@ -1,0 +1,22 @@
+schema_version: 1
+id: "us-071"
+jurisdiction: "us"
+holder_id: "us-defense-intelligence-agency"
+law: "us-foia"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-20"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-20"
+summary: "Request for DIA UAPTF assessment response (June 25, 2021) and DIA/MSIC coordination records (FY 2024)"
+text_ref: "texts/en-house-style.md"
+letter: "us-071.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-20", "kind": "filed", "state": "filed"}

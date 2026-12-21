@@ -1,0 +1,22 @@
+schema_version: 1
+id: "nebraska-003"
+jurisdiction: "us-ne"
+holder_id: "us-university-of-nebraska-at-kearney-university-archives-and-special-c"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Kearney State College records on the 1977 reporting proposal"
+text_ref: "texts/en-direct-style.md"
+letter: "nebraska-003.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

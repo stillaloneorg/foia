@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-02b42849"
+jurisdiction: "int"
+holder_id: "int-un-archives-arms"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-21"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-21"
+summary: "Request for Grenada entries in Executive Office incoming letter logs S-0297-0005-01, S-0297-0005-03 and S-0297-0005-04, 1977–1978"
+text_ref: "texts/en-house-style.md"
+letter: "ref-02b42849.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-21", "kind": "filed", "state": "filed"}

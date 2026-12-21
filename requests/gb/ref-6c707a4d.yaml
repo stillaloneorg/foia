@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-6c707a4d"
+jurisdiction: "gb"
+holder_id: "gb-university-of-bristol-special-collections"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for advice on Powell press cuttings POWELL/E/P/E.319-E.332/E.322-E.328 on unidentified flying objects"
+text_ref: "texts/en-house-style.md"
+letter: "ref-6c707a4d.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

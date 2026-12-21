@@ -1,0 +1,22 @@
+schema_version: 1
+id: "gb-2026-006"
+jurisdiction: "gb"
+holder_id: "gb-ministry-of-defence-information-management"
+law: "gb-foia"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: "2027-01-20"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Freedom of Information request: publication and transfer of the files held back under FOI2018/12790"
+text_ref: "texts/en-house-style.md"
+letter: "gb-2026-006.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

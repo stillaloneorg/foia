@@ -1,0 +1,22 @@
+schema_version: 1
+id: "am-001"
+jurisdiction: "ru"
+holder_id: "ru-historical-archive-of-omsk-oblast"
+law: "voluntary"
+language: "ru"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Омск и Павлодар, 1915 год, фонд 270, опись 1, дело 648"
+text_ref: ""
+letter: "am-001.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

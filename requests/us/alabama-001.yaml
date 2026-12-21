@@ -1,0 +1,22 @@
+schema_version: 1
+id: "alabama-001"
+jurisdiction: "us-al"
+holder_id: "us-auburn-university-special-collections-and-archives"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for the reverse of photograph 101-96-066-2-104 in the Eddie Rickenbacker Papers"
+text_ref: "texts/en-house-style.md"
+letter: "alabama-001.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

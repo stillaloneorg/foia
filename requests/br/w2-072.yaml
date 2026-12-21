@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w2-072"
+jurisdiction: "br"
+holder_id: "br-agencia-espacial-brasileira"
+law: "br-lai"
+language: "pt"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: "2027-01-11"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Ipatinga · resposta à Itatiaia de 28/10/2025"
+text_ref: "texts/pt-br-lai-short.md"
+letter: "w2-072.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

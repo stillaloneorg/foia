@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ar-2026-001"
+jurisdiction: "ar"
+holder_id: "ar-fuerza-aerea-argentina-ciae-and-former-cefae"
+law: "ar-27275"
+language: "es"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: "2027-01-12"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Solicitud de acceso a la información pública (Ley 27.275): expedientes de trabajo del CIAE, 2015-2025"
+text_ref: ""
+letter: "ar-2026-001.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

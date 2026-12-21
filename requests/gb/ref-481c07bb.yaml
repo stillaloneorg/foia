@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-481c07bb"
+jurisdiction: "gb"
+holder_id: "gb-goldsmiths-university-of-london"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for advice on consulting ORAM/6/1/056 UFO clippings dated 10 February 1983"
+text_ref: "texts/en-house-style.md"
+letter: "ref-481c07bb.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

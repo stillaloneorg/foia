@@ -1,0 +1,22 @@
+schema_version: 1
+id: "m2a-l1"
+jurisdiction: "us"
+holder_id: "us-library-of-congress-manuscript-division"
+law: "voluntary"
+language: "en"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-20"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-20"
+summary: "Request for box and folder lists for UFO files in the Carl Sagan and Ann Druyan Archive and the Walter Sullivan papers"
+text_ref: "texts/en-house-style.md"
+letter: "m2a-l1.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-20", "kind": "filed", "state": "filed"}

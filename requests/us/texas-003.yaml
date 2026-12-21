@@ -1,0 +1,22 @@
+schema_version: 1
+id: "texas-003"
+jurisdiction: "us-tx"
+holder_id: "us-university-of-north-texas-libraries-special-collections"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Request for NBC5/KXAS Television News Archive scripts on Aurora and Stephenville UFO reports"
+text_ref: "texts/en-house-style.md"
+letter: "texas-003.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

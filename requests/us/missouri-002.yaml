@@ -1,0 +1,22 @@
+schema_version: 1
+id: "missouri-002"
+jurisdiction: "us-mo"
+holder_id: "us-southeast-missouri-state-university-kent-library-special-collection"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Piedmont sighting study and Project Identification"
+text_ref: "texts/en-direct-style.md"
+letter: "missouri-002.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

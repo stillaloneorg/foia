@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ew-018"
+jurisdiction: "fr"
+holder_id: "fr-meteo-france"
+law: "access-law"
+language: "fr"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Protocole Météo-France et GEIPAN — radiosondages"
+text_ref: ""
+letter: "ew-018.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}

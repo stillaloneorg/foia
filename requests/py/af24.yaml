@@ -1,0 +1,22 @@
+schema_version: 1
+id: "af24"
+jurisdiction: "py"
+holder_id: "py-archivo-nacional-de-asuncion"
+law: "voluntary"
+language: "es"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-19"
+summary: "Solicitud de partes locales sobre el posible avistamiento en Asunción del 20 de febrero de 1948"
+text_ref: ""
+letter: "af24.letter.md"
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}
