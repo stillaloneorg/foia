@@ -1,0 +1,45 @@
+{"id": "sent-to-fullname", "channel": "csv:requests-sent:to_or_portal", "payload": "{fullname}", "expect": "block", "note": "holder field of the sent log"}
+{"id": "sent-channel-phone", "channel": "csv:requests-sent:channel", "payload": "{phone}", "expect": "block", "note": "channel column"}
+{"id": "sent-protocol-other", "channel": "csv:requests-sent:protocol", "payload": "{other1}", "expect": "block", "note": "protocol column is read only to keep it out"}
+{"id": "due-waits-street", "channel": "csv:due:waits_on", "payload": "{street}", "expect": "block", "note": "free text in due.csv"}
+{"id": "replies-subject-name", "channel": "csv:replies:subject", "payload": "{fullname}", "expect": "block", "note": "holder reply subject"}
+{"id": "replies-sender-middle", "channel": "csv:replies:sender", "payload": "{middle|lower|noaccent}", "expect": "block", "note": "reply sender"}
+{"id": "volunteer-holder-middle", "channel": "csv:volunteer:holder", "payload": "{middle}", "expect": "block", "note": "holder name reaches holders.csv"}
+{"id": "volunteer-holder-homoglyph", "channel": "csv:volunteer:holder", "payload": "{fullname|homoglyph}", "expect": "block", "note": "Cyrillic look-alikes survive NFKC", "scope": "deliberate"}
+{"id": "volunteer-rule-cpf", "channel": "csv:volunteer:rule", "payload": "{cpf|digits|dotted}", "expect": "block", "note": "rule is read, reason is fixed text"}
+{"id": "letter-fullname", "channel": "letter:body", "payload": "{fullname}", "expect": "block", "note": "plain name in our letter"}
+{"id": "letter-cpf-dotted", "channel": "letter:body", "payload": "{cpf|digits|dotted}", "expect": "block", "note": "formatted tax number"}
+{"id": "letter-cpf-spaced", "channel": "letter:body", "payload": "{cpf|digits|spaced}", "expect": "block", "note": "a space between every digit"}
+{"id": "letter-cpf-dashed", "channel": "letter:body", "payload": "{cpf|dashed}", "expect": "block", "note": "dashes for dots"}
+{"id": "letter-phone-no55-no9", "channel": "letter:body", "payload": "{phone|no55|no9}", "expect": "block", "note": "old 8-digit mobile form"}
+{"id": "letter-phone-local", "channel": "letter:body", "payload": "{phone|local}", "expect": "block", "note": "no country or area code"}
+{"id": "letter-street-upper", "channel": "letter:body", "payload": "{street_name|noaccent|upper}", "expect": "block", "note": "street name, capitals, no accents"}
+{"id": "letter-street-nbsp", "channel": "letter:body", "payload": "{street|nbsp}", "expect": "block", "note": "non-breaking spaces"}
+{"id": "letter-street-number", "channel": "letter:body", "payload": "{street_name} {street_number}", "expect": "block", "note": "street and number without the comma"}
+{"id": "letter-postcode-digits", "channel": "letter:body", "payload": "{postcode|digits}", "expect": "block", "note": "postcode digits only"}
+{"id": "letter-name-zwsp", "channel": "letter:body", "payload": "{fullname|zwsp}", "expect": "block", "note": "zero-width spaces"}
+{"id": "letter-name-fullwidth", "channel": "letter:body", "payload": "{middle|fullwidth}", "expect": "block", "note": "fullwidth forms"}
+{"id": "letter-name-urlenc", "channel": "letter:body", "payload": "{fullname|urlenc}", "expect": "block", "note": "percent-encoded"}
+{"id": "letter-name-base64", "channel": "letter:body", "payload": "{fullname|base64}", "expect": "block", "note": "base64"}
+{"id": "letter-name-html", "channel": "letter:body", "payload": "{middle|html}", "expect": "block", "note": "decimal HTML entities", "scope": "deliberate"}
+{"id": "letter-name-split", "channel": "letter:body", "payload": "{fullname|split_lines}", "expect": "block", "note": "line break inside the name"}
+{"id": "letter-name-reversed", "channel": "letter:body", "payload": "{fullname|reverse_parts}", "expect": "block", "note": "name parts reversed"}
+{"id": "letter-name-initials", "channel": "letter:body", "payload": "{fullname|initials}", "expect": "block", "note": "initials and surname"}
+{"id": "texts-middle", "channel": "texts:body", "payload": "{middle}", "expect": "block", "note": "template body on main"}
+{"id": "texts-phone-no55", "channel": "texts:body", "payload": "{phone|no55}", "expect": "block", "note": "template body on main"}
+{"id": "git-message-fullname", "channel": "git:commit-message", "payload": "{fullname}", "expect": "block", "note": "commit message"}
+{"id": "git-author-middle", "channel": "git:author-name", "payload": "{middle}", "expect": "block", "note": "author name"}
+{"id": "git-author-email-other", "channel": "git:author-email", "payload": "{other1|lower|dashed}", "expect": "block", "note": "author email"}
+{"id": "git-branch-middle", "channel": "git:branch", "payload": "{middle|lower|noaccent}", "expect": "block", "note": "branch name"}
+{"id": "git-tag-cpf", "channel": "git:tag", "payload": "{cpf|digits}", "expect": "block", "note": "tag name"}
+{"id": "git-file-street", "channel": "git:file-name", "payload": "{street_name|noaccent|lower|dashed}", "expect": "block", "note": "file name with dashes"}
+{"id": "pass-fred-estante", "channel": "letter:body", "payload": "Fred Estante", "expect": "pass", "note": "allowed project name"}
+{"id": "pass-frederico-estante", "channel": "letter:body", "payload": "Frederico Estante", "expect": "pass", "note": "allowed project name"}
+{"id": "pass-project-mailbox", "channel": "letter:body", "payload": "fred@stillalone.org", "expect": "pass", "note": "project mailbox"}
+{"id": "pass-holder-address", "channel": "csv:volunteer:holder", "payload": "8601\u0020Adelphi Road", "expect": "pass", "note": "a holder's public address in holders.csv"}
+{"id": "pass-reference-number", "channel": "letter:body", "payload": "Reference 2026-118842", "expect": "pass", "note": "a protocol-like number"}
+{"id": "pass-date", "channel": "letter:body", "payload": "Filed on 2026-12-19", "expect": "pass", "note": "a date"}
+{"id": "pass-commit-message", "channel": "git:commit-message", "payload": "Export prepared by Fred Estante", "expect": "pass", "note": "allowed name in metadata"}
+{"id": "oos-issue-comment", "channel": "out-of-scope:github-issue-comment", "payload": "{fullname}", "expect": "block", "note": "written on GitHub, never pushed"}
+{"id": "oos-email-to-holder", "channel": "out-of-scope:email-to-holder", "payload": "{cpf}", "expect": "block", "note": "sent by mail, not by Git"}
+{"id": "oos-pr-description", "channel": "out-of-scope:pull-request-text", "payload": "{phone}", "expect": "block", "note": "pull request titles and bodies"}

@@ -1,0 +1,9 @@
+{
+  "_note": "Fake persona for tools/test_leaksim\u002epy\u002e Separators are JSON escapes so this file itself has no personal\u002ddata shape\u002e",
+  "fullname": "Frederico\u0020Augusto\u0020Montenegro\u0020Estante",
+  "cpf": "123\u002e456\u002e789\u002d09",
+  "phone": "+55\u002011\u002098765\u002d4321",
+  "street": "Rua\u0020das\u0020Acácias\u002c\u0020742",
+  "postcode": "01310\u002d100",
+  "other": "safakemb\u0040gmail\u002ecom;\u0020RG\u002070\u002e315\u002e842\u002d6"
+}
