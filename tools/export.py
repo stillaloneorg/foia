@@ -885,6 +885,13 @@ def load_guard():
         return None
 
 
+def is_request(r):
+    """False for what the sent log also holds: replies, follow-ups, appeals, resends and bounced mail."""
+    raw = r["id"].strip()
+    return not ("reply" in r["channel"].lower() or r["status"].strip() == "bounced"
+                or re.match(r"(fu|al)-", raw) or re.search(r"-(rec\d+|resend)$", raw))
+
+
 def build(root, out, register, texts_dir, generated_at, guard=None):
     src = Sources(root, register)
     guarded = lambda text: bool(guard and guard[1](text, guard[0]))  # noqa: E731
@@ -907,7 +914,7 @@ def build(root, out, register, texts_dir, generated_at, guard=None):
     requests = []
     from collections import Counter
     report = {"guarded": 0, "jurisdiction": 0, "holder": 0, "summary": 0, "text_ref": 0, "letter": 0,
-              "unresolved_prefixes": {}, "dropped": Counter()}
+              "not_requests": 0, "unresolved_prefixes": {}, "dropped": Counter()}
 
     def free_text(kind, text, maxlen, multiline=False):
         """Published free text fails closed: '' when it hides or encodes content."""
@@ -938,6 +945,9 @@ def build(root, out, register, texts_dir, generated_at, guard=None):
         raw = r["id"].strip()
         if guarded(raw):
             raise SystemExit("E-GUARD-ID")
+        if not is_request(r):
+            report["not_requests"] += 1
+            continue
         pid = public_id(raw)
         if pid in seen_ids:
             raise SystemExit("E-ID-COLLISION " + pid)
@@ -1133,6 +1143,8 @@ def build(root, out, register, texts_dir, generated_at, guard=None):
 # --------------------------------------------------------------------------- numbers
 
 AFTER_FILED = ("answered", "refused", "appealed", "closed")
+NO_ANSWERS_YET = ("Answers and released records are not entered here yet, so every stage after Acknowledged "
+                  "reads 0. It does not mean that nobody answered.")
 NON_COUNTRIES = ("eu", "int", "xx")
 
 
@@ -1206,6 +1218,8 @@ def numbers_md(nums):
     lines += ["", "## From filed to published", "", "| Stage | Requests | Share of filed |",
               "| --- | ---: | ---: |"]
     lines += [f"| {label} | {n} | {pct(n, filed)} |" for label, n in nums["funnel"]]
+    if not any(n for label, n in nums["funnel"] if label not in ("Filed", "Acknowledged")):
+        lines += ["", NO_ANSWERS_YET]
     return lines
 
 
