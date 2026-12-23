@@ -1,15 +1,15 @@
 # Still Alone public-records requests: status
 
-- Generated at: 2026-12-23T09:30:07Z
-- Last successful export: 2026-12-23T09:30:07Z
+- Generated at: 2026-12-23T10:10:27Z
+- Last successful export: 2026-12-23T10:10:27Z
 
 ## In numbers
 
 | Measure | Value |
 | --- | ---: |
-| Requests filed | 945 |
+| Requests filed | 789 |
 | Countries | 66 |
-| Holders | 555 |
+| Holders | 534 |
 | Pages released | 0 |
 | Pages published | 0 |
 
@@ -17,16 +17,18 @@
 
 | Stage | Requests | Share of filed |
 | --- | ---: | ---: |
-| Filed | 945 | 100% |
-| Acknowledged | 31 | 3% |
+| Filed | 789 | 100% |
+| Acknowledged | 30 | 4% |
 | Answered | 0 | 0% |
 | Records released | 0 | 0% |
 | Confirmed | 0 | 0% |
 | Published | 0 | 0% |
 
+Answers and released records are not entered here yet, so every stage after Acknowledged reads 0. It does not mean that nobody answered.
+
 ## Totals
 
-- Requests: 945
+- Requests: 789
 - Outcomes confirmed: 0
 
 Totals count requests filed apart from confirmed outcomes. Only `confirmed` evidence counts as an outcome.
@@ -36,7 +38,7 @@ Totals count requests filed apart from confirmed outcomes. Only `confirmed` evid
 | State | Requests |
 | --- | ---: |
 | draft | 0 |
-| filed | 945 |
+| filed | 789 |
 | answered | 0 |
 | refused | 0 |
 | appealed | 0 |
@@ -46,7 +48,7 @@ Totals count requests filed apart from confirmed outcomes. Only `confirmed` evid
 
 | Evidence | Requests |
 | --- | ---: |
-| none | 945 |
+| none | 789 |
 | reported | 0 |
 | confirmed | 0 |
 
@@ -55,31 +57,31 @@ Totals count requests filed apart from confirmed outcomes. Only `confirmed` evid
 | Country | Requests |
 | --- | ---: |
 | ae | 2 |
-| ar | 24 |
-| at | 3 |
-| au | 17 |
-| be | 7 |
-| bg | 3 |
+| ar | 14 |
+| at | 1 |
+| au | 13 |
+| be | 5 |
+| bg | 1 |
 | bo | 4 |
-| br | 212 |
+| br | 207 |
 | bz | 1 |
-| ca | 34 |
-| ch | 8 |
-| cl | 3 |
+| ca | 27 |
+| ch | 5 |
+| cl | 2 |
 | co | 1 |
-| cr | 2 |
+| cr | 1 |
 | cu | 1 |
 | cz | 2 |
-| de | 14 |
+| de | 12 |
 | dk | 4 |
 | dz | 1 |
 | ec | 1 |
 | ee | 2 |
-| es | 7 |
-| eu | 3 |
+| es | 6 |
+| eu | 2 |
 | fi | 1 |
-| fr | 19 |
-| gb | 125 |
+| fr | 12 |
+| gb | 100 |
 | gh | 1 |
 | gt | 2 |
 | gw | 1 |
@@ -87,40 +89,40 @@ Totals count requests filed apart from confirmed outcomes. Only `confirmed` evid
 | hn | 2 |
 | hu | 1 |
 | id | 1 |
-| ie | 9 |
+| ie | 6 |
 | il | 1 |
 | in | 6 |
-| int | 14 |
+| int | 11 |
 | is | 2 |
-| it | 10 |
+| it | 9 |
 | je | 1 |
 | jp | 6 |
 | ke | 5 |
-| lu | 4 |
-| lv | 3 |
+| lu | 3 |
+| lv | 2 |
 | mx | 10 |
 | ng | 1 |
-| nl | 7 |
+| nl | 6 |
 | no | 3 |
-| nz | 11 |
+| nz | 8 |
 | pe | 2 |
 | pg | 1 |
 | ph | 2 |
 | pl | 2 |
-| pt | 7 |
+| pt | 4 |
 | py | 1 |
-| ro | 2 |
-| ru | 22 |
-| se | 11 |
+| ro | 1 |
+| ru | 18 |
+| se | 7 |
 | tn | 1 |
 | tr | 2 |
 | tw | 1 |
 | ua | 1 |
-| us | 261 |
+| us | 216 |
 | uy | 3 |
 | ve | 1 |
 | vn | 1 |
-| xx | 14 |
+| xx | 1 |
 | za | 3 |
 | zm | 1 |
 
@@ -133,21 +135,19 @@ Totals count requests filed apart from confirmed outcomes. Only `confirmed` evid
 | 2026-12-19 | filed | 517 |
 | 2026-12-20 | acknowledged | 5 |
 | 2026-12-20 | filed | 104 |
-| 2026-12-21 | acknowledged | 17 |
-| 2026-12-21 | filed | 156 |
+| 2026-12-21 | acknowledged | 16 |
+| 2026-12-21 | filed | 95 |
 | 2026-12-22 | acknowledged | 1 |
-| 2026-12-22 | filed | 144 |
+| 2026-12-22 | filed | 49 |
 
 ## Legal deadlines in the next 14 days (2026-12-23 to 2027-01-06)
 
 | Deadline | Requests |
 | --- | ---: |
-| 2026-12-26 | 1 |
-| 2026-12-28 | 4 |
 | 2026-12-29 | 2 |
 | 2026-12-30 | 1 |
 | 2027-01-04 | 2 |
-| 2027-01-05 | 3 |
+| 2027-01-05 | 2 |
 
 ## Volunteer work
 
