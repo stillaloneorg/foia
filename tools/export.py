@@ -1276,7 +1276,8 @@ def status_md(reqs, queue, generated_at, gen_date):
         lines.append("| - | 0 |")
     qa = Counter((q["jurisdiction"], q["availability"]) for q in queue)
     lines += ["", "## Volunteer work", "",
-              "Open volunteer issues: 0. Requests that only a local can file are listed in `volunteer-queue.csv`;",
+              "Requests that only a local can file are listed in `volunteer-queue.csv`. The ones open to volunteers are",
+              "[the repository's open issues](https://github.com/stillaloneorg/foia/issues);",
               "an issue opens for a `local-only` row once Fred Estante approves its text.", "",
               "| Jurisdiction | Availability | Rows |", "| --- | --- | ---: |"]
     lines += [f"| {j} | {a} | {n} |" for (j, a), n in sorted(qa.items())]
