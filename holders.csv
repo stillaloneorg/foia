@@ -15,6 +15,7 @@ ar-ministerio-de-seguridad-nacional,Ministerio de Seguridad Nacional,ar,acceso.i
 ar-servicio-de-hidrografia-naval,Servicio de Hidrografía Naval,ar,accesoalainformacion@defensa.gob.ar,,,unknown
 ar-unknown-holder,Unknown holder,ar,archivo@comisionporlamemoria.org,,,unknown
 at-parlamentsarchiv-osterreich,Parlamentsarchiv Österreich,at,archiv@parlament.gv.at,,,unknown
+at-unknown-holder,Unknown holder,at,,,,unknown
 au-airservices-australia,Airservices Australia,au,foi@airservicesaustralia.com,,,unknown
 au-australian-transport-safety-bureau,Australian Transport Safety Bureau,au,FOI-ATSB@atsb.gov.au,,,unknown
 au-department-of-defence-australia,Department of Defence (Australia),au,foi@defence.gov.au,,,unknown
@@ -27,11 +28,13 @@ be-chambre-des-representants-documentation-et-archives,"Chambre des représentan
 be-musee-royal-de-l-armee-centre-de-documentation,"Musée royal de l’Armée, Centre de documentation",be,cdoc.klm-mra@warheritage.be,,,unknown
 be-unknown-holder,Unknown holder,be,MOD-PUBADMIN_OPENBESTUUR@mil.be,,,unknown
 bg,Комисия по досиетата,bg,info@comdos.bg,,,unknown
+bg-unknown-holder,Unknown holder,bg,info@comdos.bg,,,unknown
 bo-agencia-boliviana-de-energia-nuclear,Agencia Boliviana de Energía Nuclear,bo,aben.informa@aben.gob.bo,,,unknown
 bo-archivo-y-biblioteca-nacionales-de-bolivia,Archivo y Biblioteca Nacionales de Bolivia,bo,,,,unknown
 bo-gobierno-autonomo-municipal-de-tarija,Gobierno Autónomo Municipal de Tarija,bo,municipio@tarija.bo,,,unknown
 bo-universidad-autonoma-juan-misael-saracho,Universidad Autónoma Juan Misael Saracho,bo,,,,unknown
 br-abin-agencia-brasileira-de-inteligencia,ABIN - Agência Brasileira de Inteligência,br,,,,unknown
+br-abin-casa-civil-da-presidencia-da-republica,ABIN (Casa Civil da Presidência da República),br,,,,unknown
 br-agencia-brasileira-de-inteligencia,Agência Brasileira de Inteligência,br,,,,unknown
 br-agencia-espacial-brasileira,Agência Espacial Brasileira,br,,,,unknown
 br-agencia-nacional-de-aviacao-civil,Agência Nacional de Aviação Civil,br,,,,unknown
@@ -45,6 +48,7 @@ br-arquivo-publico-do-parana,Arquivo Público do Paraná,br,consultasai@seap.pr.
 br-camara-dos-deputados,Câmara dos Deputados,br,https://www.camara.leg.br/fale-conosco,,,unknown
 br-camara-municipal-de-campinas,Câmara Municipal de Campinas,br,,,,unknown
 br-casa-civil-da-presidencia-da-republica,Casa Civil da Presidência da República,br,,,,unknown
+br-comaer,COMAER,br,,,,unknown
 br-comando-da-aeronautica,Comando da Aeronáutica,br,,,,unknown
 br-comando-da-aeronautica-decea-cindacta-ii,Comando da Aeronáutica (DECEA / CINDACTA II),br,,,,unknown
 br-comando-da-marinha,Comando da Marinha,br,,,,unknown
@@ -130,6 +134,7 @@ cl-servicio-nacional-del-patrimonio-cultural,Servicio Nacional del Patrimonio Cu
 cl-unknown-holder,Unknown holder,cl,dgactransparente@dgac.gob.cl,,,unknown
 co-archivo-general-de-la-nacion-de-colombia,Archivo General de la Nación de Colombia,co,contacto@archivogeneral.gov.co,,,unknown
 cr-archivo-nacional-de-costa-rica,Archivo Nacional de Costa Rica,cr,consultasala@dgan.go.cr,,,unknown
+cr-unknown-holder,Unknown holder,cr,salah@dgan.go.cr,,,unknown
 cu-instituto-de-geofisica-y-astronomia,Instituto de Geofísica y Astronomía,cu,apoblacion@citma.gob.cu,,,unknown
 cz-astronomicky-ustav-av-cr,Astronomický ústav AV ČR,cz,info@asu.cas.cz,,,unknown
 cz-ministerstvo-obrany-cr,Ministerstvo obrany ČR,cz,epodatelna@mo.gov.cz,,,unknown
@@ -143,6 +148,7 @@ de-bundesministerium-des-innern,Bundesministerium des Innern,de,poststelle@bmi.b
 de-deutscher-bundestag-parlamentsarchiv,"Deutscher Bundestag, Parlamentsarchiv",de,parlamentsarchiv@bundestag.de,,,unknown
 de-deutscher-bundestag-wissenschaftliche-dienste,"Deutscher Bundestag, Wissenschaftliche Dienste",de,mail@bundestag.de,,,unknown
 de-stadt-und-stiftsarchiv-aschaffenburg,Stadt- und Stiftsarchiv Aschaffenburg,de,stadtarchiv@aschaffenburg.de,,,unknown
+de-unknown-holder,Unknown holder,de,,,,unknown
 dk-forsvarskommandoen,Forsvarskommandoen,dk,fko@mil.dk,,,unknown
 dk-forsvarskommandoen-flyvevabnet,Forsvarskommandoen / Flyvevåbnet,dk,fko@mil.dk,,,unknown
 dk-rigsarkivet,Rigsarkivet,dk,salg@rigsarkivet.dk,,,fee-possible
@@ -173,6 +179,7 @@ fr-ministere-des-armees-et-des-anciens-combattants,Ministère des armées et des
 fr-senat-division-des-archives,"Sénat, Division des archives",fr,archives@senat.fr,,,unknown
 fr-unknown-holder,Unknown holder,fr,lecture.archives@diplomatie.gouv.fr,,,unknown
 gb-avon-and-somerset-police,Avon and Somerset Police,gb,https://www.avonandsomerset.police.uk/about/freedom-of-information-and-publication-scheme/freedom-of-information/freedom-of-information-foi-request/make-a-freedom-of-information-request-form/,,,unknown
+gb-british-transport-police,British Transport Police,gb,,,,unknown
 gb-cable-wireless-archive,Cable & Wireless Archive,gb,archive@pkporthcurno.com,,,unknown
 gb-cambridgeshire-constabulary,Cambridgeshire Constabulary,gb,https://www.cambs.police.uk/rqo/request/ri/request-information/foi/forms/v1/foi-request-form/,,,unknown
 gb-canterbury-cathedral-archives-and-library,Canterbury Cathedral Archives and Library,gb,archives@canterbury-cathedral.org,,,unknown
@@ -201,15 +208,19 @@ gb-gwent-police,Gwent Police,gb,FOI@gwent.police.uk,,,unknown
 gb-hampshire-and-isle-of-wight-constabulary,Hampshire and Isle of Wight Constabulary,gb,https://www.hampshire.police.uk/rqo/request/ri/request-information/foi/forms/v2/foi-request-form/,,,unknown
 gb-hertfordshire-constabulary,Hertfordshire Constabulary,gb,https://www.herts.police.uk/rqo/request/ri/request-information/foi/forms/v1/foi-request-form/,,,unknown
 gb-humberside-police,Humberside Police,gb,https://www.humberside.police.uk/rqo/request/ri/request-information/foi/forms/v1/foi-request-form/,,,unknown
+gb-kent,Kent,gb,,,,unknown
 gb-lambeth-palace-library,Lambeth Palace Library,gb,archives@churchofengland.org,,,unknown
 gb-lancashire-constabulary,Lancashire Constabulary,gb,https://www.lancashire.police.uk/rqo/request/ri/request-information/foi/forms/v1/foi-request-form/,,,unknown
 gb-leicestershire-police,Leicestershire Police,gb,https://www.leics.police.uk/rqo/request/ri/request-information/foi/forms/v1/foi-request-form/,,,unknown
 gb-lincolnshire-police,Lincolnshire Police,gb,https://www.lincs.police.uk/rqo/request/ri/request-information/foi/forms/v1/foi-request-form/,,,unknown
 gb-merseyside-police,Merseyside Police,gb,https://www.merseyside.police.uk/rqo/request/ri/request-information/foi/forms/v1/foi-request-form/,,,unknown
+gb-metropolitan,Metropolitan,gb,,,,unknown
 gb-ministry-of-defence-information-management,"Ministry of Defence, information management",gb,CIO-FOI@mod.gov.uk,,,unknown
 gb-ministry-of-defence-police,Ministry of Defence Police,gb,CIO-FOI@mod.gov.uk,,,unknown
 gb-ministry-of-defence-uk,Ministry of Defence (UK),gb,CIO-FOI@mod.gov.uk,,,unknown
+gb-norfolk,Norfolk,gb,,,,unknown
 gb-north-wales-police,North Wales Police,gb,freedomofinformationteam@northwales.police.uk,,,unknown
+gb-north-yorkshire,North Yorkshire,gb,,,,unknown
 gb-northamptonshire-police,Northamptonshire Police,gb,freedomofinformation@northants.police.uk,,,unknown
 gb-northern-ireland-office,Northern Ireland Office,gb,foi@nio.gov.uk,,,unknown
 gb-nottinghamshire-office-of-the-police-and-crime-commissioner,Nottinghamshire Office of the Police and Crime Commissioner,gb,officepcc@notts.police.uk,,,unknown
@@ -217,7 +228,9 @@ gb-police-scotland,Police Scotland,gb,foi@scotland.police.uk,,,unknown
 gb-police-service-of-northern-ireland,Police Service of Northern Ireland,gb,FOI@psni.police.uk,,,unknown
 gb-royal-institution-of-great-britain,Royal Institution of Great Britain,gb,archivist@ri.ac.uk,,,unknown
 gb-scottish-government-transport-scotland,Scottish Government (Transport Scotland),gb,foi@gov.scot,,,unknown
+gb-south-wales,South Wales,gb,,,,unknown
 gb-staffordshire-police,Staffordshire Police,gb,foi@staffordshire.police.uk,,,unknown
+gb-suffolk,Suffolk,gb,,,,unknown
 gb-the-national-archives,The National Archives,gb,,,,unknown
 gb-their-invite-new-foi-for-the-list-and-copies-of-ufo-uap-responses,their invite: new FOI for the list and copies of UFO/UAP responses,gb,FreedomofInformationTeam@northwales.police.uk,,,unknown
 gb-thread-eproa03097-not-a-sar-asked-to-pass-to-the-foi-team,thread EPROA03097: not a SAR; asked to pass to the FOI team,gb,info.rights.of.access@essex.police.uk,,,unknown
@@ -279,7 +292,7 @@ it-archivio-di-stato-di-milano,Archivio di Stato di Milano,it,as-mi@cultura.gov.
 it-archivio-storico-dell-aeronautica-militare,Archivio storico dell’Aeronautica Militare,it,archiviostorico@aeronautica.difesa.it,,,unknown
 it-camera-dei-deputati-archivio-storico,"Camera dei deputati, Archivio storico",it,,,,unknown
 it-inaf-istituto-di-radioastronomia-bologna,"INAF Istituto di Radioastronomia, Bologna",it,biblio-oas-ira.oas@inaf.it,,,unknown
-it-unknown-holder,Unknown holder,it,,,,unknown
+it-unknown-holder,Unknown holder,it,archiviostorico@aeronautica.difesa.it,,,unknown
 je-government-of-jersey,Government of Jersey,je,FOI@gov.je,,,unknown
 jp-diplomatic-archives-of-japan,Diplomatic Archives of Japan,jp,gaishi-reserve@mofa.go.jp,,,unknown
 jp-house-of-councillors,House of Councillors,jp,webmaster@sangiin.go.jp,,,unknown
@@ -293,7 +306,9 @@ ke-parliament-of-kenya-senate-and-national-assembly,Parliament of Kenya: Senate 
 lu-archives-nationales-de-luxembourg,Archives nationales de Luxembourg,lu,archives.nationales@an.etat.lu,,,unknown
 lu-chambre-des-deputes-du-luxembourg,Chambre des Députés du Luxembourg,lu,archives@chd.lu,,,unknown
 lu-direction-de-la-defense,Direction de la défense,lu,info.defense@mae.etat.lu,,,unknown
+lu-unknown-holder,Unknown holder,lu,,,,unknown
 lv-nacionalie-brunotie-speki-gaisa-speki,Nacionālie bruņotie spēki / Gaisa spēki,lv,,,,unknown
+lv-unknown-holder,Unknown holder,lv,,,,unknown
 lv-valmiera-integrated-library,Valmiera Integrated Library,lv,biblioteka.info@vb.valmier,,,unknown
 mx-agencia-federal-de-aviacion-civil,Agencia Federal de Aviación Civil,mx,,,,unknown
 mx-archivo-general-de-la-nacion,Archivo General de la Nación,mx,,,,unknown
@@ -311,6 +326,7 @@ nl-ministerie-van-ocw-overgebracht-eerste-kamerarchief,"Ministerie van OCW, over
 nl-ministerie-van-onderwijs-cultuur-en-wetenschap,"Ministerie van Onderwijs, Cultuur en Wetenschap",nl,contactpersoonwoo@minocw.nl,,,unknown
 nl-nederlands-instituut-voor-militaire-historie-nimh,Nederlands Instituut voor Militaire Historie (NIMH),nl,informatievragennimh@mindef.nl,,,unknown
 nl-tweede-kamer-der-staten-generaal,Tweede Kamer der Staten-Generaal,nl,,,,unknown
+nl-unknown-holder,Unknown holder,nl,,,,unknown
 no-forsvaret,Forsvaret,no,postmottak@mil.no,,,unknown
 no-forsvaret-luftforsvaret-og-fft,Forsvaret / Luftforsvaret og FFT,no,postmottak@mil.no,,,unknown
 no-project-hessdalen,Project Hessdalen,no,admin@hessdalen.org,,,unknown
@@ -322,6 +338,7 @@ nz-ministry-of-business-innovation-and-employment,"Ministry of Business, Innovat
 nz-ministry-of-foreign-affairs-and-trade,Ministry of Foreign Affairs and Trade,nz,,,,unknown
 nz-new-zealand-defence-force,New Zealand Defence Force,nz,ministerialservices@nzdf.mil.nz,,,unknown
 nz-new-zealand-police,New Zealand Police,nz,,,,unknown
+nz-unknown-holder,Unknown holder,nz,heritage@hcc.govt.nz,,,unknown
 pe-archivo-general-de-la-nacion-del-peru,Archivo General de la Nación del Perú,pe,consultas@agn.gob.pe,,,unknown
 pe-fuerza-aerea-del-peru-difaa-former-oifaa,"Fuerza Aérea del Perú, DIFAA / former OIFAA",pe,dinia_transparencia@fap.mi,,,unknown
 pg-office-of-library-and-archives-papua-new-guinea,"Office of Library and Archives, Papua New Guinea",pg,info@ola.gov.pg,,,unknown
@@ -388,6 +405,7 @@ us-clinton-presidential-library,Clinton Presidential Library,us,clinton.library@
 us-collin-county-sheriff-s-office,Collin County Sheriff's Office,us-tx,CCSOOpenRecords@CollinCountyTX.gov,,,unknown
 us-columbus-division-of-police,Columbus Division of Police,us-oh,PublicRecords@ColumbusPolice.org,,,unknown
 us-cook-county-sheriff-s-office,Cook County Sheriff's Office,us-il,ccso.foiaofficer@ccsheriff.org,,,unknown
+us-csu-northridge-bullough-papers-box-268-folder-1,"CSU Northridge, Bullough Papers box 268 folder 1",us-ca,,,,unknown
 us-cufos,CUFOS,us,infocenter@cufos.org,,,unknown
 us-cuyahoga-county-sheriff-s-office,Cuyahoga County Sheriff's Office,us-oh,,,,unknown
 us-dallas-police-department,Dallas Police Department,us-tx,openrecords@dallas.gov,,,unknown
@@ -579,8 +597,10 @@ us-wyoming-legislature-legislative-service-office,Wyoming Legislature — Legisl
 us-wyoming-state-historic-preservation-office-cultural-resources-divis,Wyoming State Historic Preservation Office — Cultural Resources Division,us-wy,,,,unknown
 uy-archivo-general-de-la-nacion-de-uruguay,Archivo General de la Nación de Uruguay,uy,saladelectura@agn.gub.uy,,,unknown
 uy-fuerza-aerea-uruguaya-cridovni,"Fuerza Aérea Uruguaya, CRIDOVNI",uy,,,,unknown
+uy-unknown-holder,Unknown holder,uy,,,,unknown
 ve-archivo-general-de-la-nacion-de-venezuela,Archivo General de la Nación de Venezuela,ve,,,,unknown
 vn-tong-cong-ty-quan-ly-bay-viet-nam-cong-ty-quan-ly-bay-mien-nam,Tổng công ty Quản lý bay Việt Nam / Công ty Quản lý bay miền Nam,vn,,,,unknown
+xx-aeon-library-tamu-edu,aeon.library.tamu.edu,xx,,,,unknown
 xx-unknown-holder,Unknown holder,xx,nbl@aip.libanswers.com,,,unknown
 xx-w084425-122126,W084425-122126,xx,MiamiPolice@mycusthelp.net,,,unknown
 za-department-of-defence-south-africa,"Department of Defence, South Africa",za,info@dod.mil.za,,,unknown

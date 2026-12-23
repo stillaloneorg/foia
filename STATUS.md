@@ -1,15 +1,15 @@
 # Still Alone public-records requests: status
 
-- Generated at: 2026-12-22T09:30:07Z
-- Last successful export: 2026-12-22T09:30:07Z
+- Generated at: 2026-12-23T09:30:07Z
+- Last successful export: 2026-12-23T09:30:07Z
 
 ## In numbers
 
 | Measure | Value |
 | --- | ---: |
-| Requests filed | 801 |
+| Requests filed | 945 |
 | Countries | 66 |
-| Holders | 536 |
+| Holders | 555 |
 | Pages released | 0 |
 | Pages published | 0 |
 
@@ -17,8 +17,8 @@
 
 | Stage | Requests | Share of filed |
 | --- | ---: | ---: |
-| Filed | 801 | 100% |
-| Acknowledged | 30 | 4% |
+| Filed | 945 | 100% |
+| Acknowledged | 31 | 3% |
 | Answered | 0 | 0% |
 | Records released | 0 | 0% |
 | Confirmed | 0 | 0% |
@@ -26,7 +26,7 @@
 
 ## Totals
 
-- Requests: 801
+- Requests: 945
 - Outcomes confirmed: 0
 
 Totals count requests filed apart from confirmed outcomes. Only `confirmed` evidence counts as an outcome.
@@ -36,7 +36,7 @@ Totals count requests filed apart from confirmed outcomes. Only `confirmed` evid
 | State | Requests |
 | --- | ---: |
 | draft | 0 |
-| filed | 801 |
+| filed | 945 |
 | answered | 0 |
 | refused | 0 |
 | appealed | 0 |
@@ -46,7 +46,7 @@ Totals count requests filed apart from confirmed outcomes. Only `confirmed` evid
 
 | Evidence | Requests |
 | --- | ---: |
-| none | 801 |
+| none | 945 |
 | reported | 0 |
 | confirmed | 0 |
 
@@ -55,31 +55,31 @@ Totals count requests filed apart from confirmed outcomes. Only `confirmed` evid
 | Country | Requests |
 | --- | ---: |
 | ae | 2 |
-| ar | 18 |
-| at | 1 |
-| au | 14 |
-| be | 6 |
-| bg | 1 |
+| ar | 24 |
+| at | 3 |
+| au | 17 |
+| be | 7 |
+| bg | 3 |
 | bo | 4 |
-| br | 198 |
+| br | 212 |
 | bz | 1 |
-| ca | 29 |
-| ch | 6 |
+| ca | 34 |
+| ch | 8 |
 | cl | 3 |
 | co | 1 |
-| cr | 1 |
+| cr | 2 |
 | cu | 1 |
 | cz | 2 |
-| de | 12 |
+| de | 14 |
 | dk | 4 |
 | dz | 1 |
 | ec | 1 |
 | ee | 2 |
-| es | 6 |
+| es | 7 |
 | eu | 3 |
 | fi | 1 |
-| fr | 18 |
-| gb | 96 |
+| fr | 19 |
+| gb | 125 |
 | gh | 1 |
 | gt | 2 |
 | gw | 1 |
@@ -87,44 +87,44 @@ Totals count requests filed apart from confirmed outcomes. Only `confirmed` evid
 | hn | 2 |
 | hu | 1 |
 | id | 1 |
-| ie | 8 |
+| ie | 9 |
 | il | 1 |
 | in | 6 |
-| int | 13 |
+| int | 14 |
 | is | 2 |
-| it | 7 |
+| it | 10 |
 | je | 1 |
 | jp | 6 |
 | ke | 5 |
-| lu | 3 |
-| lv | 2 |
+| lu | 4 |
+| lv | 3 |
 | mx | 10 |
 | ng | 1 |
-| nl | 6 |
+| nl | 7 |
 | no | 3 |
-| nz | 9 |
+| nz | 11 |
 | pe | 2 |
 | pg | 1 |
 | ph | 2 |
 | pl | 2 |
-| pt | 5 |
+| pt | 7 |
 | py | 1 |
 | ro | 2 |
-| ru | 20 |
-| se | 9 |
+| ru | 22 |
+| se | 11 |
 | tn | 1 |
 | tr | 2 |
 | tw | 1 |
 | ua | 1 |
-| us | 211 |
-| uy | 2 |
+| us | 261 |
+| uy | 3 |
 | ve | 1 |
 | vn | 1 |
-| xx | 6 |
+| xx | 14 |
 | za | 3 |
 | zm | 1 |
 
-## Changes in the last 7 days (2026-12-16 to 2026-12-22)
+## Changes in the last 7 days (2026-12-17 to 2026-12-23)
 
 | Date | Change | Requests |
 | --- | --- | ---: |
@@ -135,13 +135,15 @@ Totals count requests filed apart from confirmed outcomes. Only `confirmed` evid
 | 2026-12-20 | filed | 104 |
 | 2026-12-21 | acknowledged | 17 |
 | 2026-12-21 | filed | 156 |
+| 2026-12-22 | acknowledged | 1 |
+| 2026-12-22 | filed | 144 |
 
-## Legal deadlines in the next 14 days (2026-12-22 to 2027-01-05)
+## Legal deadlines in the next 14 days (2026-12-23 to 2027-01-06)
 
 | Deadline | Requests |
 | --- | ---: |
 | 2026-12-26 | 1 |
-| 2026-12-28 | 1 |
+| 2026-12-28 | 4 |
 | 2026-12-29 | 2 |
 | 2026-12-30 | 1 |
 | 2027-01-04 | 2 |
@@ -149,7 +151,8 @@ Totals count requests filed apart from confirmed outcomes. Only `confirmed` evid
 
 ## Volunteer work
 
-Open volunteer issues: 0. Requests that only a local can file are listed in `volunteer-queue.csv`;
+Requests that only a local can file are listed in `volunteer-queue.csv`. The ones open to volunteers are
+[the repository's open issues](https://github.com/stillaloneorg/foia/issues);
 an issue opens for a `local-only` row once Fred Estante approves its text.
 
 | Jurisdiction | Availability | Rows |
@@ -162,6 +165,7 @@ an issue opens for a `local-only` row once Fred Estante approves its text.
 | tw | fred-files-first | 1 |
 | us-al | local-only | 6 |
 | us-ar | local-only | 2 |
+| us-ca | fred-files-first | 1 |
 | us-de | fred-files-first | 2 |
 | us-id | local-only | 4 |
 | us-ky | local-only | 4 |

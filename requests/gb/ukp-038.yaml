@@ -11,7 +11,7 @@ legal_deadline: ""
 state: "filed"
 evidence: "none"
 last_checked: ""
-last_changed: "2026-12-19"
+last_changed: "2026-12-22"
 summary: "Request for UFO and UAP incident records and the incident log retention schedule"
 text_ref: "texts/gb-police-incident-log.md"
 letter: ""
@@ -20,3 +20,4 @@ outcome:
   archive_url: null
 events:
   - {"date": "2026-12-19", "kind": "filed", "state": "filed"}
+  - {"date": "2026-12-22", "kind": "acknowledged", "state": "filed"}
