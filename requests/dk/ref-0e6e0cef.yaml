@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-0e6e0cef"
+jurisdiction: "dk"
+holder_id: "dk-unknown-holder"
+law: "access-law"
+language: "da"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-24"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-24"
+summary: "Request for public records on reported UAP or UFO sightings."
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-24", "kind": "filed", "state": "filed"}

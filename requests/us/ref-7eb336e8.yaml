@@ -11,7 +11,7 @@ legal_deadline: "2027-01-21"
 state: "filed"
 evidence: "none"
 last_checked: ""
-last_changed: "2026-12-21"
+last_changed: "2026-12-23"
 summary: "Request for public records on reported UAP or UFO sightings."
 text_ref: ""
 letter: ""
@@ -20,3 +20,4 @@ outcome:
   archive_url: null
 events:
   - {"date": "2026-12-21", "kind": "filed", "state": "filed"}
+  - {"date": "2026-12-23", "kind": "acknowledged", "state": "filed"}
