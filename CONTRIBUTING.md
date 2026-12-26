@@ -30,8 +30,26 @@ volunteer gets an issue.
 - Never file in Still Alone's name.
 - After filing, email fred@stillalone.org the filing date and the holder. Nothing else is needed:
   do not send receipts, reference numbers or your own personal details.
-- If records are released to you, tell us. They reach the archive through the project's normal
-  intake, with the same personal-data check as every other record.
+- If records are released to you, tell us, and send them as described below.
+
+## When records are released to you
+
+We publish a file only when we can show that it came from the holder.
+
+1. Keep the holder's email exactly as it arrived. Forward it **as an attachment** (an `.eml` file) to
+   fred@stillalone.org. A normal forward removes the holder's digital signature. If the files came
+   by a public link or portal, send us the link and the holder's cover letter instead.
+2. We check the digital signature of the email (DKIM), which shows that the holder's server sent it
+   and that the attachments were not changed, and we record the SHA-256 of each file as it arrived.
+3. If the signature is missing or does not check out, we write to the holder's public address and
+   ask it to confirm the reference number and the number of pages.
+4. We compare the holder's letter with the approved text and note what was answered, partly answered
+   or refused.
+5. Your own details in the email and the letter stay private: we remove them before anything is
+   published. The records then go through the same personal-data check as every other record.
+
+A file that cannot be proved this way is not published as a released record. Tell us anyway: it may
+show us what to ask for.
 
 ## Removal requests
 
