@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-85f75ff1"
+jurisdiction: "xx"
+holder_id: "xx-https-www-archivorta-com-ar-contacto-archivo-rta-argentina"
+law: "voluntary"
+language: "und"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-25"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-25"
+summary: "Request for public records on reported UAP or UFO sightings."
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-25", "kind": "filed", "state": "filed"}

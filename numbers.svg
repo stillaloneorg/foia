@@ -2,11 +2,11 @@
 <title id="t">Still Alone public-records requests in numbers</title>
 <rect width="900" height="420" rx="12" fill="#fafaf8"/>
 <text x="40" y="40" font-size="15" fill="#6b7280">Still Alone public-records requests</text>
-<text x="40" y="96" font-size="40" font-weight="700" fill="#1f2328">1,118</text>
+<text x="40" y="96" font-size="40" font-weight="700" fill="#1f2328">1,122</text>
 <text x="40" y="120" font-size="14" fill="#6b7280">Requests filed</text>
 <text x="208" y="96" font-size="40" font-weight="700" fill="#1f2328">78</text>
 <text x="208" y="120" font-size="14" fill="#6b7280">Countries</text>
-<text x="376" y="96" font-size="40" font-weight="700" fill="#1f2328">572</text>
+<text x="376" y="96" font-size="40" font-weight="700" fill="#1f2328">576</text>
 <text x="376" y="120" font-size="14" fill="#6b7280">Holders</text>
 <text x="544" y="96" font-size="40" font-weight="700" fill="#1f2328">0</text>
 <text x="544" y="120" font-size="14" fill="#6b7280">Pages released</text>
@@ -17,7 +17,7 @@
 <text x="40" y="206" font-size="15" fill="#1f2328">Filed</text>
 <rect x="230" y="192" width="470" height="20" rx="3" fill="#2f6fdf" opacity="0.12"/>
 <rect x="230" y="192" width="470" height="20" rx="3" fill="#2f6fdf"/>
-<text x="716" y="207" font-size="15" fill="#1f2328">1,118 <tspan fill="#6b7280">· 100%</tspan></text>
+<text x="716" y="207" font-size="15" fill="#1f2328">1,122 <tspan fill="#6b7280">· 100%</tspan></text>
 <text x="40" y="238" font-size="15" fill="#1f2328">Acknowledged</text>
 <rect x="230" y="224" width="470" height="20" rx="3" fill="#2f6fdf" opacity="0.12"/>
 <rect x="230" y="224" width="15" height="20" rx="3" fill="#2f6fdf"/>
@@ -34,5 +34,5 @@
 <text x="40" y="366" font-size="15" fill="#1f2328">Published</text>
 <rect x="230" y="352" width="470" height="20" rx="3" fill="#2f6fdf" opacity="0.12"/>
 <text x="716" y="367" font-size="15" fill="#1f2328">0 <tspan fill="#6b7280">· 0%</tspan></text>
-<text x="40" y="400" font-size="13" fill="#6b7280">Updated 2026-12-25 · stillalone.org</text>
+<text x="40" y="400" font-size="13" fill="#6b7280">Updated 2026-12-26 · stillalone.org</text>
 </svg>

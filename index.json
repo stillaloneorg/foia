@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T09:30:06Z",
+ "generated_at": "2026-12-26T09:30:07Z",
  "requests": [
   {
    "id": "adc-022",
@@ -4167,6 +4167,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-11e4eb0c",
+   "path": "requests/xx/ref-11e4eb0c.yaml",
+   "jurisdiction": "xx",
+   "holder_id": "xx-https-www-un-org-en-library-contact-us-un-library",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-25",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-1208b139",
    "path": "requests/us/ref-1208b139.yaml",
    "jurisdiction": "us",
@@ -6479,7 +6491,7 @@
    "evidence": "none",
    "last_changed": "2026-12-24",
    "volunteer_issue": null,
-   "availability": "none",
+   "availability": "fred-files-first",
    "claim_expires": ""
   },
   {
@@ -6766,6 +6778,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-24",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-85f75ff1",
+   "path": "requests/xx/ref-85f75ff1.yaml",
+   "jurisdiction": "xx",
+   "holder_id": "xx-https-www-archivorta-com-ar-contacto-archivo-rta-argentina",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-25",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -7462,6 +7486,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-21",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-a30a53d6",
+   "path": "requests/xx/ref-a30a53d6.yaml",
+   "jurisdiction": "xx",
+   "holder_id": "xx-https-archiv-diplo-de-arc-de-das-politische-archiv-kontakt-kontaktf",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-25",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -8935,6 +8971,18 @@
    "path": "requests/us/ref-ebb4a518.yaml",
    "jurisdiction": "us",
    "holder_id": "us-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-25",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-ec12c388",
+   "path": "requests/xx/ref-ec12c388.yaml",
+   "jurisdiction": "xx",
+   "holder_id": "xx-https-library-unr-edu-places-knowledge-center-special-collections-a",
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-25",

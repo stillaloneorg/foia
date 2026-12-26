@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-ec12c388"
+jurisdiction: "xx"
+holder_id: "xx-https-library-unr-edu-places-knowledge-center-special-collections-a"
+law: "voluntary"
+language: "und"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-25"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-25"
+summary: "Request for public records on reported UAP or UFO sightings."
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-25", "kind": "filed", "state": "filed"}

@@ -1,15 +1,15 @@
 # Still Alone public-records requests: status
 
-- Generated at: 2026-12-25T09:30:06Z
-- Last successful export: 2026-12-25T09:30:06Z
+- Generated at: 2026-12-26T09:30:07Z
+- Last successful export: 2026-12-26T09:30:07Z
 
 ## In numbers
 
 | Measure | Value |
 | --- | ---: |
-| Requests filed | 1118 |
+| Requests filed | 1122 |
 | Countries | 78 |
-| Holders | 572 |
+| Holders | 576 |
 | Pages released | 0 |
 | Pages published | 0 |
 
@@ -17,7 +17,7 @@
 
 | Stage | Requests | Share of filed |
 | --- | ---: | ---: |
-| Filed | 1118 | 100% |
+| Filed | 1122 | 100% |
 | Acknowledged | 35 | 3% |
 | Answered | 0 | 0% |
 | Records released | 0 | 0% |
@@ -28,7 +28,7 @@ Answers and released records are not entered here yet, so every stage after Ackn
 
 ## Totals
 
-- Requests: 1118
+- Requests: 1122
 - Outcomes confirmed: 0
 
 Totals count requests filed apart from confirmed outcomes. Only `confirmed` evidence counts as an outcome.
@@ -38,7 +38,7 @@ Totals count requests filed apart from confirmed outcomes. Only `confirmed` evid
 | State | Requests |
 | --- | ---: |
 | draft | 0 |
-| filed | 1118 |
+| filed | 1122 |
 | answered | 0 |
 | refused | 0 |
 | appealed | 0 |
@@ -48,7 +48,7 @@ Totals count requests filed apart from confirmed outcomes. Only `confirmed` evid
 
 | Evidence | Requests |
 | --- | ---: |
-| none | 1118 |
+| none | 1122 |
 | reported | 0 |
 | confirmed | 0 |
 
@@ -134,16 +134,14 @@ Totals count requests filed apart from confirmed outcomes. Only `confirmed` evid
 | uy | 3 |
 | ve | 1 |
 | vn | 1 |
-| xx | 42 |
+| xx | 46 |
 | za | 4 |
 | zm | 1 |
 
-## Changes in the last 7 days (2026-12-19 to 2026-12-25)
+## Changes in the last 7 days (2026-12-20 to 2026-12-26)
 
 | Date | Change | Requests |
 | --- | --- | ---: |
-| 2026-12-19 | acknowledged | 8 |
-| 2026-12-19 | filed | 517 |
 | 2026-12-20 | acknowledged | 5 |
 | 2026-12-20 | filed | 104 |
 | 2026-12-21 | acknowledged | 16 |
@@ -153,9 +151,9 @@ Totals count requests filed apart from confirmed outcomes. Only `confirmed` evid
 | 2026-12-23 | acknowledged | 5 |
 | 2026-12-23 | filed | 33 |
 | 2026-12-24 | filed | 202 |
-| 2026-12-25 | filed | 94 |
+| 2026-12-25 | filed | 98 |
 
-## Legal deadlines in the next 14 days (2026-12-25 to 2027-01-08)
+## Legal deadlines in the next 14 days (2026-12-26 to 2027-01-09)
 
 | Deadline | Requests |
 | --- | ---: |
@@ -165,6 +163,7 @@ Totals count requests filed apart from confirmed outcomes. Only `confirmed` evid
 | 2027-01-05 | 2 |
 | 2027-01-07 | 5 |
 | 2027-01-08 | 22 |
+| 2027-01-09 | 1 |
 
 ## Volunteer work
 
@@ -190,6 +189,7 @@ an issue opens for a `local-only` row once Fred Estante approves its text.
 | us-ne | local-only | 1 |
 | us-nh | fred-files-first | 2 |
 | us-nj | fred-files-first | 4 |
+| us-pa | fred-files-first | 1 |
 | us-pa | local-only | 10 |
 | us-tn | local-only | 6 |
 | us-va | fred-files-first | 9 |
