@@ -38,7 +38,7 @@ Every value is written as JSON on its own line (valid YAML). Fields appear in th
 | `summary` | string | one line, at most 300 characters: our subject line, or the template summary | `"Request for UFO and UAP incident records and retention schedule"` |
 | `text_ref` | string | `texts/<name>.md` on `main`, or `""` | `"texts/gb-police-incident-log.md"` |
 | `letter` | string | `"<id>.letter.md"` (same folder) or `""` | `"ukp-003.letter.md"` |
-| `outcome.pages` | integer or null | pages released and confirmed | `null` |
+| `outcome.pages` | integer or null | pages the holder released, when the count is known | `null` |
 | `outcome.archive_url` | string or null | an allowlisted URL of the published record | `null` |
 | `events[]` | list | each `{"date", "kind", "state"}` | see below |
 

@@ -61,7 +61,7 @@ MESSAGE = "Export 2026-12-20: leak simulation"
 # Every file tools/export.py reads from the records folder (Sources). The run checks that the
 # copy reproduces the export of the original folder, so a new source cannot be missed silently.
 INPUT_GLOBS = (
-    "requests-sent.csv", "due.csv", "replies-*.csv", "needs-local-volunteer.csv",
+    "requests-sent.csv", "due.csv", "replies-*.csv", "needs-local-volunteer.csv", "states.csv",
     "wave-*/file-list.csv", "qa/qa-*.csv", "qa/rescue-*/rescue.csv", "qa/f4*-batch.json",
     "qa/f5*-batch.json", "qa/rewritten-239.json", "qa/ukp-short/*", "inbox/F70-muse-20-12/*.json",
     "wave-3/house/wave-3-house.json", "pack-4/pack4.json", "kew/kew-18.json", "kew/log.csv",

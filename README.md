@@ -14,8 +14,8 @@ Agents should start at [AGENTS.md](AGENTS.md).
 ![Still Alone public-records requests in numbers](../../raw/data/numbers.svg)
 
 The card refreshes daily with the export; the same figures are at the top of
-[STATUS.md](../../blob/data/STATUS.md). Answers and released records are not entered here yet, so
-every stage after Acknowledged reads 0. It does not mean that nobody answered.
+[STATUS.md](../../blob/data/STATUS.md). Answers are entered by hand after someone has read the reply,
+so they come in later than filings. "Records released" counts only requests whose page count is known.
 
 ## In 30 seconds
 

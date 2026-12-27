@@ -391,6 +391,9 @@ class Sources:
             raise SystemExit("E-INPUT replies-*.csv")
         self.replies = [r for f in replies for r in read_csv(f)]
         self.volunteer = read_csv(j("needs-local-volunteer.csv"))
+        # Optional: what each holder answered, one row per request (request_id,state,date,pages,evidence).
+        p = j("states.csv")
+        self.states = {r["request_id"]: r for r in read_csv(p)} if os.path.exists(p) else {}
         # Every protocol value in the records, kept only to keep letters free of them.
         self.protocols = set()
         for r in self.sent:
@@ -1053,19 +1056,32 @@ def build(root, out, register, texts_dir, generated_at, guard=None):
         for d in sorted(acks.get(raw, ())):
             if d >= (date_filed or "0000"):
                 events.append({"date": d, "kind": "acknowledged", "state": "filed"})
+        # Only the state, the date and the page count leave states.csv; "filed" there is an acknowledgement.
+        answer = src.states.get(raw, {"state": "filed", "pages": ""})
+        state = answer["state"]
+        if raw in src.states:
+            event = {"date": parse_date(answer["date"]),
+                     "kind": "acknowledged" if state == "filed" else state, "state": state}
+            if event not in events:
+                events.append(event)
+                events.sort(key=lambda e: e["date"])
         last_changed = max((e["date"] for e in events), default="")
 
         req = {
             "schema_version": S.SCHEMA_VERSION, "id": pid, "jurisdiction": juris, "holder_id": hid,
             "law": resolve_law(country, juris, holder, email, r["batch"], raw, src),
             "language": language, "channel": channel, "filed_by": "fred", "date_filed": date_filed,
-            "legal_deadline": deadline, "state": "filed", "evidence": "none", "last_checked": "",
+            "legal_deadline": deadline, "state": state, "evidence": "none", "last_checked": "",
             "last_changed": last_changed, "summary": summary, "text_ref": text_ref, "letter": letter,
-            "outcome": {"pages": None, "archive_url": None}, "events": events,
+            "outcome": {"pages": int(answer["pages"]) if answer["pages"] else None, "archive_url": None},
+            "events": events,
         }
         requests.append((req, letter_text))
         if unresolved:
             report["unresolved_prefixes"].setdefault(prefix, set()).update(unresolved)
+
+    if set(src.states) - set(seen_ids.values()):
+        raise SystemExit("E-STATES-ID")
 
     # Volunteer queue.
     queue = []
