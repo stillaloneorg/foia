@@ -1,15 +1,15 @@
 # Still Alone public-records requests: status
 
-- Generated at: 2026-12-26T09:30:07Z
-- Last successful export: 2026-12-26T09:30:07Z
+- Generated at: 2026-12-27T09:30:06Z
+- Last successful export: 2026-12-27T09:30:06Z
 
 ## In numbers
 
 | Measure | Value |
 | --- | ---: |
-| Requests filed | 1122 |
+| Requests filed | 1124 |
 | Countries | 78 |
-| Holders | 576 |
+| Holders | 577 |
 | Pages released | 0 |
 | Pages published | 0 |
 
@@ -17,7 +17,7 @@
 
 | Stage | Requests | Share of filed |
 | --- | ---: | ---: |
-| Filed | 1122 | 100% |
+| Filed | 1124 | 100% |
 | Acknowledged | 35 | 3% |
 | Answered | 0 | 0% |
 | Records released | 0 | 0% |
@@ -28,7 +28,7 @@ Answers and released records are not entered here yet, so every stage after Ackn
 
 ## Totals
 
-- Requests: 1122
+- Requests: 1124
 - Outcomes confirmed: 0
 
 Totals count requests filed apart from confirmed outcomes. Only `confirmed` evidence counts as an outcome.
@@ -38,7 +38,7 @@ Totals count requests filed apart from confirmed outcomes. Only `confirmed` evid
 | State | Requests |
 | --- | ---: |
 | draft | 0 |
-| filed | 1122 |
+| filed | 1124 |
 | answered | 0 |
 | refused | 0 |
 | appealed | 0 |
@@ -48,7 +48,7 @@ Totals count requests filed apart from confirmed outcomes. Only `confirmed` evid
 
 | Evidence | Requests |
 | --- | ---: |
-| none | 1122 |
+| none | 1124 |
 | reported | 0 |
 | confirmed | 0 |
 
@@ -130,20 +130,18 @@ Totals count requests filed apart from confirmed outcomes. Only `confirmed` evid
 | tr | 3 |
 | tw | 1 |
 | ua | 5 |
-| us | 364 |
+| us | 365 |
 | uy | 3 |
 | ve | 1 |
 | vn | 1 |
-| xx | 46 |
+| xx | 47 |
 | za | 4 |
 | zm | 1 |
 
-## Changes in the last 7 days (2026-12-20 to 2026-12-26)
+## Changes in the last 7 days (2026-12-21 to 2026-12-27)
 
 | Date | Change | Requests |
 | --- | --- | ---: |
-| 2026-12-20 | acknowledged | 5 |
-| 2026-12-20 | filed | 104 |
 | 2026-12-21 | acknowledged | 16 |
 | 2026-12-21 | filed | 95 |
 | 2026-12-22 | acknowledged | 1 |
@@ -152,8 +150,9 @@ Totals count requests filed apart from confirmed outcomes. Only `confirmed` evid
 | 2026-12-23 | filed | 33 |
 | 2026-12-24 | filed | 202 |
 | 2026-12-25 | filed | 98 |
+| 2026-12-26 | filed | 2 |
 
-## Legal deadlines in the next 14 days (2026-12-26 to 2027-01-09)
+## Legal deadlines in the next 14 days (2026-12-27 to 2027-01-10)
 
 | Deadline | Requests |
 | --- | ---: |
