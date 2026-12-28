@@ -7,11 +7,11 @@ language: "en"
 channel: "email"
 filed_by: "fred"
 date_filed: "2026-12-19"
-legal_deadline: ""
+legal_deadline: "2027-01-19"
 state: "filed"
 evidence: "none"
 last_checked: ""
-last_changed: "2026-12-19"
+last_changed: "2026-12-22"
 summary: "Request for Maryland State Police incident index entries and dispositions for unidentified aerial sightings"
 text_ref: "texts/en-house-style.md"
 letter: "maryland-002.letter.md"
@@ -20,3 +20,4 @@ outcome:
   archive_url: null
 events:
   - {"date": "2026-12-19", "kind": "filed", "state": "filed"}
+  - {"date": "2026-12-22", "kind": "acknowledged", "state": "filed"}

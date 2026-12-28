@@ -1,7 +1,7 @@
 # Still Alone public-records requests: status
 
-- Generated at: 2026-12-27T09:30:06Z
-- Last successful export: 2026-12-27T09:30:06Z
+- Generated at: 2026-12-28T09:30:07Z
+- Last successful export: 2026-12-28T09:30:07Z
 
 ## In numbers
 
@@ -10,7 +10,7 @@
 | Requests filed | 1124 |
 | Countries | 78 |
 | Holders | 577 |
-| Pages released | 0 |
+| Pages released | 2541 |
 | Pages published | 0 |
 
 ## From filed to published
@@ -18,13 +18,11 @@
 | Stage | Requests | Share of filed |
 | --- | ---: | ---: |
 | Filed | 1124 | 100% |
-| Acknowledged | 35 | 3% |
-| Answered | 0 | 0% |
-| Records released | 0 | 0% |
+| Acknowledged | 299 | 27% |
+| Answered | 95 | 8% |
+| Records released | 9 | 1% |
 | Confirmed | 0 | 0% |
 | Published | 0 | 0% |
-
-Answers and released records are not entered here yet, so every stage after Acknowledged reads 0. It does not mean that nobody answered.
 
 ## Totals
 
@@ -38,10 +36,10 @@ Totals count requests filed apart from confirmed outcomes. Only `confirmed` evid
 | State | Requests |
 | --- | ---: |
 | draft | 0 |
-| filed | 1124 |
-| answered | 0 |
-| refused | 0 |
-| appealed | 0 |
+| filed | 1029 |
+| answered | 75 |
+| refused | 12 |
+| appealed | 8 |
 | closed | 0 |
 
 ## By evidence
@@ -138,31 +136,48 @@ Totals count requests filed apart from confirmed outcomes. Only `confirmed` evid
 | za | 4 |
 | zm | 1 |
 
-## Changes in the last 7 days (2026-12-21 to 2026-12-27)
+## Changes in the last 7 days (2026-12-22 to 2026-12-28)
 
 | Date | Change | Requests |
 | --- | --- | ---: |
-| 2026-12-21 | acknowledged | 16 |
-| 2026-12-21 | filed | 95 |
-| 2026-12-22 | acknowledged | 1 |
+| 2026-12-22 | acknowledged | 28 |
+| 2026-12-22 | answered | 19 |
+| 2026-12-22 | appealed | 3 |
 | 2026-12-22 | filed | 49 |
-| 2026-12-23 | acknowledged | 5 |
+| 2026-12-22 | refused | 4 |
+| 2026-12-23 | acknowledged | 18 |
+| 2026-12-23 | answered | 21 |
+| 2026-12-23 | appealed | 5 |
 | 2026-12-23 | filed | 33 |
+| 2026-12-23 | refused | 2 |
+| 2026-12-24 | acknowledged | 6 |
+| 2026-12-24 | answered | 9 |
 | 2026-12-24 | filed | 202 |
+| 2026-12-24 | refused | 3 |
+| 2026-12-25 | acknowledged | 8 |
+| 2026-12-25 | answered | 1 |
 | 2026-12-25 | filed | 98 |
+| 2026-12-26 | answered | 1 |
 | 2026-12-26 | filed | 2 |
+| 2026-12-27 | answered | 1 |
 
-## Legal deadlines in the next 14 days (2026-12-27 to 2027-01-10)
+## Legal deadlines in the next 14 days (2026-12-28 to 2027-01-11)
 
 | Deadline | Requests |
 | --- | ---: |
-| 2026-12-29 | 2 |
-| 2026-12-30 | 1 |
-| 2027-01-04 | 2 |
-| 2027-01-05 | 2 |
-| 2027-01-07 | 5 |
-| 2027-01-08 | 22 |
+| 2026-12-28 | 5 |
+| 2026-12-29 | 9 |
+| 2026-12-30 | 3 |
+| 2027-01-02 | 2 |
+| 2027-01-03 | 6 |
+| 2027-01-04 | 7 |
+| 2027-01-05 | 4 |
+| 2027-01-06 | 17 |
+| 2027-01-07 | 11 |
+| 2027-01-08 | 18 |
 | 2027-01-09 | 1 |
+| 2027-01-10 | 1 |
+| 2027-01-11 | 158 |
 
 ## Volunteer work
 
@@ -188,6 +203,7 @@ an issue opens for a `local-only` row once Fred Estante approves its text.
 | us-ne | local-only | 1 |
 | us-nh | fred-files-first | 2 |
 | us-nj | fred-files-first | 4 |
+| us-nj | local-only | 7 |
 | us-pa | fred-files-first | 1 |
 | us-pa | local-only | 10 |
 | us-tn | local-only | 6 |

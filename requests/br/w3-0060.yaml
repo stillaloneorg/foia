@@ -11,7 +11,7 @@ legal_deadline: ""
 state: "filed"
 evidence: "none"
 last_checked: ""
-last_changed: "2026-12-19"
+last_changed: "2026-12-21"
 summary: "Anexo gráfico ao relatório de 10/09/1970 que representa as fases descritas pelas testemunhas"
 text_ref: "texts/pt-br-lai-short.md"
 letter: ""
@@ -20,3 +20,4 @@ outcome:
   archive_url: null
 events:
   - {"date": "2026-12-19", "kind": "filed", "state": "filed"}
+  - {"date": "2026-12-21", "kind": "acknowledged", "state": "filed"}

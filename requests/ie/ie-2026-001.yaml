@@ -11,7 +11,7 @@ legal_deadline: ""
 state: "filed"
 evidence: "none"
 last_checked: ""
-last_changed: "2026-12-19"
+last_changed: "2026-12-23"
 summary: "Re-use request: decision C0229, Mr X and the Irish Aviation Authority (SI 376/2021)"
 text_ref: "texts/en-house-style.md"
 letter: "ie-2026-001.letter.md"
@@ -20,3 +20,4 @@ outcome:
   archive_url: null
 events:
   - {"date": "2026-12-19", "kind": "filed", "state": "filed"}
+  - {"date": "2026-12-23", "kind": "acknowledged", "state": "filed"}

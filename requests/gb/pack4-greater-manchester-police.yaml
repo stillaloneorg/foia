@@ -8,10 +8,10 @@ channel: "email"
 filed_by: "fred"
 date_filed: "2026-12-19"
 legal_deadline: ""
-state: "filed"
+state: "refused"
 evidence: "none"
 last_checked: ""
-last_changed: "2026-12-19"
+last_changed: "2026-12-21"
 summary: "Permission to transcribe published UFO and UAP responses — Greater Manchester Police"
 text_ref: "texts/en-reuse-permission.md"
 letter: ""
@@ -20,3 +20,4 @@ outcome:
   archive_url: null
 events:
   - {"date": "2026-12-19", "kind": "filed", "state": "filed"}
+  - {"date": "2026-12-21", "kind": "refused", "state": "refused"}

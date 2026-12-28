@@ -11,7 +11,7 @@ legal_deadline: "2027-01-11"
 state: "filed"
 evidence: "none"
 last_checked: ""
-last_changed: "2026-12-19"
+last_changed: "2026-12-22"
 summary: "Convite registrado pela ESG para a palestra atribuída ao Brig. Antônio Guedes Muniz em outubro ou novembro de 1954 …"
 text_ref: "texts/pt-br-lai-short.md"
 letter: ""
@@ -20,3 +20,4 @@ outcome:
   archive_url: null
 events:
   - {"date": "2026-12-19", "kind": "filed", "state": "filed"}
+  - {"date": "2026-12-22", "kind": "acknowledged", "state": "filed"}

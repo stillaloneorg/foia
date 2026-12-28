@@ -8,10 +8,10 @@ channel: "email"
 filed_by: "fred"
 date_filed: "2026-12-19"
 legal_deadline: ""
-state: "filed"
+state: "answered"
 evidence: "none"
 last_checked: ""
-last_changed: "2026-12-19"
+last_changed: "2026-12-22"
 summary: "Request for UFO and UAP call, dispatch and incident records"
 text_ref: "texts/en-house-style.md"
 letter: "uc2-024.letter.md"
@@ -20,3 +20,4 @@ outcome:
   archive_url: null
 events:
   - {"date": "2026-12-19", "kind": "filed", "state": "filed"}
+  - {"date": "2026-12-22", "kind": "answered", "state": "answered"}

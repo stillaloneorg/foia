@@ -8,15 +8,16 @@ channel: "email"
 filed_by: "fred"
 date_filed: "2026-12-19"
 legal_deadline: ""
-state: "filed"
+state: "answered"
 evidence: "none"
 last_checked: ""
-last_changed: "2026-12-19"
+last_changed: "2026-12-23"
 summary: "Request for Nevada publications on Rachel and the Extraterrestrial Highway"
 text_ref: "texts/en-house-style.md"
 letter: "nevada-003.letter.md"
 outcome:
-  pages: null
+  pages: 13
   archive_url: null
 events:
   - {"date": "2026-12-19", "kind": "filed", "state": "filed"}
+  - {"date": "2026-12-23", "kind": "answered", "state": "answered"}
