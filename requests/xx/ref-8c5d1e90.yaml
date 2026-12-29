@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-8c5d1e90"
+jurisdiction: "xx"
+holder_id: "xx-cmar-comando-da-marinha"
+law: "access-law"
+language: "und"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-28"
+legal_deadline: "2027-01-28"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-28"
+summary: "Request for public records on reported UAP or UFO sightings."
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-28", "kind": "filed", "state": "filed"}

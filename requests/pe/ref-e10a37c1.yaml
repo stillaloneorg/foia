@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-e10a37c1"
+jurisdiction: "pe"
+holder_id: "pe-unknown-holder"
+law: "pe-27806"
+language: "es"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-28"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-28"
+summary: "Request for public records on reported UAP or UFO sightings."
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-28", "kind": "filed", "state": "filed"}

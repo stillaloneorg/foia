@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w3-1075"
+jurisdiction: "br-pa"
+holder_id: "br-policia-cientifica-do-para"
+law: "br-lai"
+language: "pt"
+channel: "portal"
+filed_by: "fred"
+date_filed: "2026-12-28"
+legal_deadline: "2027-01-18"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-28"
+summary: "Registro de exame do IML Renato Chaves referente à ocorrência descrita em ARX.0.0.271, com dados pessoais protegidos…"
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-28", "kind": "filed", "state": "filed"}

@@ -8,15 +8,16 @@ channel: "web-form"
 filed_by: "fred"
 date_filed: "2026-12-25"
 legal_deadline: ""
-state: "filed"
+state: "answered"
 evidence: "none"
 last_checked: ""
-last_changed: "2026-12-25"
+last_changed: "2026-12-28"
 summary: "Request for public records on reported UAP or UFO sightings."
 text_ref: ""
 letter: ""
 outcome:
-  pages: null
+  pages: 16
   archive_url: null
 events:
   - {"date": "2026-12-25", "kind": "filed", "state": "filed"}
+  - {"date": "2026-12-28", "kind": "answered", "state": "answered"}

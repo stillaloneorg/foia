@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w3-1017"
+jurisdiction: "br"
+holder_id: "br-policia-rodoviaria-federal"
+law: "br-lai"
+language: "pt"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-28"
+legal_deadline: "2027-01-18"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-28"
+summary: "Lançamento de ocorrências do posto da Polícia Rodoviária Federal referente ao relato de patrulheiros citado em…"
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-28", "kind": "filed", "state": "filed"}

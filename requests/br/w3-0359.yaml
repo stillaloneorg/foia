@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w3-0359"
+jurisdiction: "br-sp"
+holder_id: "br-instituto-de-pesquisas-tecnologicas-do-estado-de-sao-paulo"
+law: "br-lai"
+language: "pt"
+channel: "portal"
+filed_by: "fred"
+date_filed: "2026-12-28"
+legal_deadline: "2027-01-18"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-28"
+summary: "Folha original de saída do espectrômetro Philips PW 2404 usada no ensaio 1 085 817-203, se preservada separadamente …"
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-28", "kind": "filed", "state": "filed"}

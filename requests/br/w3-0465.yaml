@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w3-0465"
+jurisdiction: "br-sp"
+holder_id: "br-policia-civil-do-estado-de-sao-paulo"
+law: "br-lai"
+language: "pt"
+channel: "portal"
+filed_by: "fred"
+date_filed: "2026-12-28"
+legal_deadline: "2027-01-18"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-28"
+summary: "Relatório da Sub-Região Policial de Ourinhos que deu origem à Informação 230-B/73 · 1972-11 a 1973-02"
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-28", "kind": "filed", "state": "filed"}

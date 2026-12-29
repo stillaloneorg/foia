@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-b8299c8c"
+jurisdiction: "xx"
+holder_id: "xx-library-of-congress-law"
+law: "voluntary"
+language: "und"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-28"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-28"
+summary: "Request for public records on reported UAP or UFO sightings."
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-28", "kind": "filed", "state": "filed"}

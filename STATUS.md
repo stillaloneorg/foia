@@ -1,32 +1,32 @@
 # Still Alone public-records requests: status
 
-- Generated at: 2026-12-28T09:30:07Z
-- Last successful export: 2026-12-28T09:30:07Z
+- Generated at: 2026-12-29T09:30:07Z
+- Last successful export: 2026-12-29T09:30:07Z
 
 ## In numbers
 
 | Measure | Value |
 | --- | ---: |
-| Requests filed | 1124 |
-| Countries | 78 |
-| Holders | 577 |
-| Pages released | 2541 |
+| Requests filed | 1505 |
+| Countries | 93 |
+| Holders | 649 |
+| Pages released | 2653 |
 | Pages published | 0 |
 
 ## From filed to published
 
 | Stage | Requests | Share of filed |
 | --- | ---: | ---: |
-| Filed | 1124 | 100% |
-| Acknowledged | 299 | 27% |
-| Answered | 95 | 8% |
-| Records released | 9 | 1% |
+| Filed | 1505 | 100% |
+| Acknowledged | 317 | 21% |
+| Answered | 124 | 8% |
+| Records released | 16 | 1% |
 | Confirmed | 0 | 0% |
 | Published | 0 | 0% |
 
 ## Totals
 
-- Requests: 1124
+- Requests: 1505
 - Outcomes confirmed: 0
 
 Totals count requests filed apart from confirmed outcomes. Only `confirmed` evidence counts as an outcome.
@@ -36,17 +36,17 @@ Totals count requests filed apart from confirmed outcomes. Only `confirmed` evid
 | State | Requests |
 | --- | ---: |
 | draft | 0 |
-| filed | 1029 |
-| answered | 75 |
+| filed | 1381 |
+| answered | 99 |
 | refused | 12 |
-| appealed | 8 |
+| appealed | 13 |
 | closed | 0 |
 
 ## By evidence
 
 | Evidence | Requests |
 | --- | ---: |
-| none | 1124 |
+| none | 1505 |
 | reported | 0 |
 | confirmed | 0 |
 
@@ -58,126 +58,140 @@ Totals count requests filed apart from confirmed outcomes. Only `confirmed` evid
 | am | 1 |
 | ar | 21 |
 | at | 5 |
-| au | 18 |
+| au | 19 |
 | ba | 4 |
-| be | 7 |
+| be | 8 |
 | bg | 8 |
 | bo | 7 |
-| br | 211 |
+| br | 253 |
+| by | 1 |
 | bz | 1 |
-| ca | 31 |
-| ch | 5 |
-| cl | 2 |
-| co | 1 |
-| cr | 1 |
-| cu | 2 |
-| cz | 2 |
-| de | 13 |
-| dk | 8 |
+| ca | 38 |
+| ch | 8 |
+| cl | 3 |
+| co | 5 |
+| cr | 3 |
+| cu | 6 |
+| cy | 6 |
+| cz | 7 |
+| de | 19 |
+| dk | 17 |
+| do | 1 |
 | dz | 1 |
-| ec | 1 |
-| ee | 5 |
-| es | 6 |
-| eu | 3 |
-| fi | 5 |
-| fr | 16 |
-| gb | 112 |
-| ge | 1 |
+| ec | 2 |
+| ee | 10 |
+| eg | 3 |
+| es | 10 |
+| eu | 5 |
+| fi | 10 |
+| fr | 24 |
+| gb | 129 |
+| ge | 3 |
 | gh | 1 |
-| gt | 2 |
+| gr | 5 |
+| gt | 3 |
 | gw | 1 |
 | hk | 6 |
 | hn | 2 |
-| hu | 6 |
-| id | 1 |
-| ie | 6 |
-| il | 2 |
-| in | 7 |
-| int | 13 |
-| is | 5 |
-| it | 9 |
+| hr | 8 |
+| hu | 8 |
+| id | 2 |
+| ie | 12 |
+| il | 3 |
+| in | 11 |
+| int | 15 |
+| is | 6 |
+| it | 14 |
 | je | 1 |
-| jp | 6 |
-| ke | 5 |
-| kz | 1 |
-| lt | 3 |
-| lu | 3 |
-| lv | 6 |
-| md | 2 |
-| mx | 14 |
-| my | 1 |
+| jp | 10 |
+| ke | 7 |
+| kr | 2 |
+| kz | 3 |
+| lk | 4 |
+| lt | 9 |
+| lu | 7 |
+| lv | 9 |
+| md | 4 |
+| mt | 1 |
+| mx | 19 |
+| my | 8 |
 | ng | 1 |
-| nl | 7 |
-| no | 7 |
-| nz | 9 |
-| pe | 2 |
+| ni | 1 |
+| nl | 12 |
+| no | 14 |
+| nz | 11 |
+| pa | 2 |
+| pe | 9 |
 | pg | 1 |
-| ph | 2 |
-| pl | 7 |
-| pt | 5 |
-| py | 1 |
-| ro | 8 |
-| ru | 19 |
+| ph | 5 |
+| pl | 11 |
+| pt | 9 |
+| py | 4 |
+| ro | 13 |
+| rs | 7 |
+| ru | 22 |
 | sa | 3 |
-| se | 9 |
-| sg | 2 |
-| sk | 4 |
+| se | 11 |
+| sg | 3 |
+| si | 6 |
+| sk | 6 |
 | st | 1 |
+| sv | 4 |
 | th | 1 |
 | tn | 1 |
-| tr | 3 |
-| tw | 1 |
-| ua | 5 |
-| us | 365 |
-| uy | 3 |
-| ve | 1 |
+| tr | 6 |
+| tw | 2 |
+| ua | 8 |
+| us | 379 |
+| uy | 9 |
+| ve | 2 |
 | vn | 1 |
-| xx | 47 |
-| za | 4 |
+| xx | 107 |
+| za | 9 |
 | zm | 1 |
+| zw | 2 |
 
-## Changes in the last 7 days (2026-12-22 to 2026-12-28)
+## Changes in the last 7 days (2026-12-23 to 2026-12-29)
 
 | Date | Change | Requests |
 | --- | --- | ---: |
-| 2026-12-22 | acknowledged | 28 |
-| 2026-12-22 | answered | 19 |
-| 2026-12-22 | appealed | 3 |
-| 2026-12-22 | filed | 49 |
-| 2026-12-22 | refused | 4 |
-| 2026-12-23 | acknowledged | 18 |
-| 2026-12-23 | answered | 21 |
+| 2026-12-23 | acknowledged | 17 |
+| 2026-12-23 | answered | 29 |
 | 2026-12-23 | appealed | 5 |
 | 2026-12-23 | filed | 33 |
 | 2026-12-23 | refused | 2 |
-| 2026-12-24 | acknowledged | 6 |
+| 2026-12-24 | acknowledged | 5 |
 | 2026-12-24 | answered | 9 |
 | 2026-12-24 | filed | 202 |
 | 2026-12-24 | refused | 3 |
-| 2026-12-25 | acknowledged | 8 |
+| 2026-12-25 | acknowledged | 7 |
 | 2026-12-25 | answered | 1 |
 | 2026-12-25 | filed | 98 |
 | 2026-12-26 | answered | 1 |
 | 2026-12-26 | filed | 2 |
 | 2026-12-27 | answered | 1 |
+| 2026-12-28 | answered | 17 |
+| 2026-12-28 | appealed | 8 |
+| 2026-12-28 | filed | 381 |
+| 2026-12-28 | refused | 1 |
 
-## Legal deadlines in the next 14 days (2026-12-28 to 2027-01-11)
+## Legal deadlines in the next 14 days (2026-12-29 to 2027-01-12)
 
 | Deadline | Requests |
 | --- | ---: |
-| 2026-12-28 | 5 |
 | 2026-12-29 | 9 |
 | 2026-12-30 | 3 |
 | 2027-01-02 | 2 |
 | 2027-01-03 | 6 |
 | 2027-01-04 | 7 |
-| 2027-01-05 | 4 |
-| 2027-01-06 | 17 |
+| 2027-01-05 | 5 |
+| 2027-01-06 | 16 |
 | 2027-01-07 | 11 |
 | 2027-01-08 | 18 |
 | 2027-01-09 | 1 |
 | 2027-01-10 | 1 |
-| 2027-01-11 | 158 |
+| 2027-01-11 | 145 |
+| 2027-01-12 | 3 |
 
 ## Volunteer work
 

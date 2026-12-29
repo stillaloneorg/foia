@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w3-0116"
+jurisdiction: "br-sp"
+holder_id: "br-secretaria-da-seguranca-publica-do-estado-de-sao-paulo"
+law: "br-lai"
+language: "pt"
+channel: "portal"
+filed_by: "fred"
+date_filed: "2026-12-28"
+legal_deadline: "2027-01-18"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-28"
+summary: "Despacho da aeronave Águia 12 para a ocorrência com drones em Guarulhos · 11/06/2025"
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-28", "kind": "filed", "state": "filed"}

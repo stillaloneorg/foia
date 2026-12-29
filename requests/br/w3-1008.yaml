@@ -8,10 +8,10 @@ channel: "web-form"
 filed_by: "fred"
 date_filed: "2026-12-20"
 legal_deadline: "2027-01-11"
-state: "filed"
+state: "answered"
 evidence: "none"
 last_checked: ""
-last_changed: "2026-12-20"
+last_changed: "2026-12-23"
 summary: "Pedido de folha de trabalho da pesagem da amostra 1 em balança de Jolly (1957)"
 text_ref: "texts/pt-br-lai-house-style.md"
 letter: ""
@@ -20,3 +20,4 @@ outcome:
   archive_url: null
 events:
   - {"date": "2026-12-20", "kind": "filed", "state": "filed"}
+  - {"date": "2026-12-23", "kind": "answered", "state": "answered"}

@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-a7c4b2b6"
+jurisdiction: "jp"
+holder_id: "jp-iino-ufo-museum-japan"
+law: "voluntary"
+language: "ja"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-28"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-28"
+summary: "Request for public records on reported UAP or UFO sightings."
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-28", "kind": "filed", "state": "filed"}
