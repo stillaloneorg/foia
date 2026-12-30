@@ -1,7 +1,7 @@
 # Still Alone public-records requests: status
 
-- Generated at: 2026-12-29T09:30:07Z
-- Last successful export: 2026-12-29T09:30:07Z
+- Generated at: 2026-12-30T09:30:06Z
+- Last successful export: 2026-12-30T09:30:06Z
 
 ## In numbers
 
@@ -151,15 +151,10 @@ Totals count requests filed apart from confirmed outcomes. Only `confirmed` evid
 | zm | 1 |
 | zw | 2 |
 
-## Changes in the last 7 days (2026-12-23 to 2026-12-29)
+## Changes in the last 7 days (2026-12-24 to 2026-12-30)
 
 | Date | Change | Requests |
 | --- | --- | ---: |
-| 2026-12-23 | acknowledged | 17 |
-| 2026-12-23 | answered | 29 |
-| 2026-12-23 | appealed | 5 |
-| 2026-12-23 | filed | 33 |
-| 2026-12-23 | refused | 2 |
 | 2026-12-24 | acknowledged | 5 |
 | 2026-12-24 | answered | 9 |
 | 2026-12-24 | filed | 202 |
@@ -175,11 +170,10 @@ Totals count requests filed apart from confirmed outcomes. Only `confirmed` evid
 | 2026-12-28 | filed | 381 |
 | 2026-12-28 | refused | 1 |
 
-## Legal deadlines in the next 14 days (2026-12-29 to 2027-01-12)
+## Legal deadlines in the next 14 days (2026-12-30 to 2027-01-13)
 
 | Deadline | Requests |
 | --- | ---: |
-| 2026-12-29 | 9 |
 | 2026-12-30 | 3 |
 | 2027-01-02 | 2 |
 | 2027-01-03 | 6 |
@@ -192,6 +186,7 @@ Totals count requests filed apart from confirmed outcomes. Only `confirmed` evid
 | 2027-01-10 | 1 |
 | 2027-01-11 | 145 |
 | 2027-01-12 | 3 |
+| 2027-01-13 | 1 |
 
 ## Volunteer work
 
