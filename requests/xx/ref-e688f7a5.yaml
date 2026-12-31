@@ -1,0 +1,23 @@
+schema_version: 1
+id: "ref-e688f7a5"
+jurisdiction: "xx"
+holder_id: "xx-dgac-direccion-general-de-aeronautica-civil-chile-portaltransparenc"
+law: "access-law"
+language: "und"
+channel: "portal"
+filed_by: "fred"
+date_filed: "2026-12-19"
+legal_deadline: ""
+state: "answered"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-30"
+summary: "Request for public records on reported UAP or UFO sightings."
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-19", "kind": "filed", "state": "filed"}
+  - {"date": "2026-12-30", "kind": "answered", "state": "answered"}

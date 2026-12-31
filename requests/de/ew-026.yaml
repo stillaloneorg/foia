@@ -11,7 +11,7 @@ legal_deadline: "2027-01-19"
 state: "filed"
 evidence: "none"
 last_checked: ""
-last_changed: "2026-12-19"
+last_changed: "2026-12-29"
 summary: "IFG — Übersendungsschreiben und Unterlagen zur Antwort 21/8662"
 text_ref: ""
 letter: "ew-026.letter.md"
@@ -20,3 +20,4 @@ outcome:
   archive_url: null
 events:
   - {"date": "2026-12-19", "kind": "filed", "state": "filed"}
+  - {"date": "2026-12-29", "kind": "acknowledged", "state": "filed"}

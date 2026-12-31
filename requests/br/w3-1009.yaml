@@ -8,10 +8,10 @@ channel: "web-form"
 filed_by: "fred"
 date_filed: "2026-12-21"
 legal_deadline: "2027-01-11"
-state: "appealed"
+state: "answered"
 evidence: "none"
 last_checked: ""
-last_changed: "2026-12-28"
+last_changed: "2026-12-29"
 summary: "Ficha do índice de análises do LPM referente ao boletim 15 001 e à referência 571/57 · 09/1957"
 text_ref: ""
 letter: ""
@@ -20,4 +20,4 @@ outcome:
   archive_url: null
 events:
   - {"date": "2026-12-21", "kind": "filed", "state": "filed"}
-  - {"date": "2026-12-28", "kind": "appealed", "state": "appealed"}
+  - {"date": "2026-12-29", "kind": "answered", "state": "answered"}

@@ -11,7 +11,7 @@ legal_deadline: ""
 state: "filed"
 evidence: "none"
 last_checked: ""
-last_changed: "2026-12-19"
+last_changed: "2026-12-30"
 summary: "Inventarios de la antigua Policía Nacional sobre avisos de Mixco"
 text_ref: "texts/es-access-request.md"
 letter: "es2-023.letter.md"
@@ -20,3 +20,4 @@ outcome:
   archive_url: null
 events:
   - {"date": "2026-12-19", "kind": "filed", "state": "filed"}
+  - {"date": "2026-12-30", "kind": "acknowledged", "state": "filed"}

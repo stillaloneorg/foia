@@ -11,7 +11,7 @@ legal_deadline: "2027-01-20"
 state: "filed"
 evidence: "none"
 last_checked: ""
-last_changed: "2026-12-20"
+last_changed: "2026-12-30"
 summary: "Request for released documents missing from prior NRC UFO/UAP packages"
 text_ref: "texts/en-house-style.md"
 letter: "us-064.letter.md"
@@ -20,3 +20,4 @@ outcome:
   archive_url: null
 events:
   - {"date": "2026-12-20", "kind": "filed", "state": "filed"}
+  - {"date": "2026-12-30", "kind": "acknowledged", "state": "filed"}

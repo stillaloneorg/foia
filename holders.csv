@@ -1,6 +1,7 @@
 holder_id,name,jurisdiction,public_contact,source_url,checked_at,fee_rule
 ae-international-astronomical-center-iac,International Astronomical Center (IAC),ae,info@astronomycenter.net,,,unknown
 ae-sharjah-space-and-astronomy-hub,Sharjah Space and Astronomy Hub,ae,,,,unknown
+al-unknown-holder,Unknown holder,al,info@autoritetidosjeve.gov.al,,,unknown
 am-unknown-holder,Unknown holder,am,,,,unknown
 ar-archivo-general-de-la-nacion,Archivo General de la Nación,ar,infopublica@mininterior.gob.ar,,,unknown
 ar-armada-argentina,Armada Argentina,ar,accesoalainformacion@defensa.gob.ar,,,unknown
@@ -24,13 +25,16 @@ au-department-of-foreign-affairs-and-trade,Department of Foreign Affairs and Tra
 au-department-of-industry-science-and-resources,"Department of Industry, Science and Resources",au,FOI@industry.gov.au,,,unknown
 au-national-archives-of-australia,National Archives of Australia,au,copyright@naa.gov.au,,,fee-possible
 au-unknown-holder,Unknown holder,au,ref@naa.gov.au,,,unknown
+az-unknown-holder,Unknown holder,az,,,,unknown
 ba-unknown-holder,Unknown holder,ba,info@arhivbih.gov.ba,,,unknown
+bb-unknown-holder,Unknown holder,bb,,,,unknown
 be-archives-generales-du-royaume,Archives générales du Royaume,be,archives.generales@arch.be,,,unknown
 be-chambre-des-representants-documentation-et-archives,"Chambre des représentants, Documentation et Archives",be,doc.archives@lachambre.be,,,unknown
 be-musee-royal-de-l-armee-centre-de-documentation,"Musée royal de l’Armée, Centre de documentation",be,cdoc.klm-mra@warheritage.be,,,unknown
 be-unknown-holder,Unknown holder,be,MOD-PUBADMIN_OPENBESTUUR@mil.be,,,unknown
 bg,Комисия по досиетата,bg,info@comdos.bg,,,unknown
 bg-unknown-holder,Unknown holder,bg,infocenter@parliament.bg,,,unknown
+bn-unknown-holder,Unknown holder,bn,info@kkbs.gov.bn,,,unknown
 bo-agencia-boliviana-de-energia-nuclear,Agencia Boliviana de Energía Nuclear,bo,aben.informa@aben.gob.bo,,,unknown
 bo-archivo-y-biblioteca-nacionales-de-bolivia,Archivo y Biblioteca Nacionales de Bolivia,bo,,,,unknown
 bo-gobierno-autonomo-municipal-de-tarija,Gobierno Autónomo Municipal de Tarija,bo,municipio@tarija.bo,,,unknown
@@ -133,14 +137,17 @@ ca-social-sciences-and-humanities-research-council,Social Sciences and Humanitie
 ca-transport-canada,Transport Canada,ca,ATIP-AIPRP@tc.gc.ca,,,unknown
 ca-transportation-safety-board-of-canada,Transportation Safety Board of Canada,ca,atip.aiprp@tsb-bst.gc.ca,,,unknown
 ca-unknown-holder,Unknown holder,ca,ATIP-AIPRP@tc.gc.ca,,,unknown
+cd-unknown-holder,Unknown holder,cd,info@culture.gouv.cd,,,unknown
 ch-bibliothek-am-guisanplatz,Bibliothek am Guisanplatz,ch,bibliothek@gs-vbs.admin.ch,,,fee-possible
 ch-parlamentsdienste-sekretariat-kvf,"Parlamentsdienste, Sekretariat KVF",ch,,,,unknown
 ch-schweizerisches-bundesarchiv,Schweizerisches Bundesarchiv,ch,info@bar.admin.ch,,,unknown
 ch-skyguide,Skyguide,ch,info@skyguide.ch,,,unknown
 ch-unknown-holder,Unknown holder,ch,staatsarchiv@lu.ch,,,unknown
+ci-unknown-holder,Unknown holder,ci,info@interieur.gouv.ci,,,unknown
 cl-archivo-nacional-de-chile-arnad,Archivo Nacional de Chile — ARNAD,cl,archivo.nacional@archivonacional.gob.cl,,,unknown
 cl-servicio-nacional-del-patrimonio-cultural,Servicio Nacional del Patrimonio Cultural,cl,archivo.nacional@archivonacional.gob.cl,,,unknown
 cl-unknown-holder,Unknown holder,cl,,,,unknown
+cn-unknown-holder,Unknown holder,cn,,,,unknown
 co-archivo-general-de-la-nacion-de-colombia,Archivo General de la Nación de Colombia,co,contacto@archivogeneral.gov.co,,,unknown
 co-unknown-holder,Unknown holder,co,atencionalciudadano@aerocivil.gov.co,,,unknown
 cr-archivo-nacional-de-costa-rica,Archivo Nacional de Costa Rica,cr,consultasala@dgan.go.cr,,,unknown
@@ -168,6 +175,7 @@ dk-rigsarkivet,Rigsarkivet,dk,salg@rigsarkivet.dk,,,fee-possible
 dk-unknown-holder,Unknown holder,dk,info@trafikstyrelsen.dk,,,unknown
 do-unknown-holder,Unknown holder,do,info@defensacivil.gob.do,,,unknown
 dz-centre-des-archives-nationales-d-algerie,Centre des Archives nationales d’Algérie,dz,,,,unknown
+dz-unknown-holder,Unknown holder,dz,,,,unknown
 ec-archivo-historico-nacional-del-ecuador,Archivo Histórico Nacional del Ecuador,ec,info@archivohistoriconacionalec.gob.ec,,,unknown
 ec-unknown-holder,Unknown holder,ec,,,,unknown
 ee-estonian-literary-museum-estonian-folklore-archives,"Estonian Literary Museum, Estonian Folklore Archives",ee,era@folklore.ee,,,unknown
@@ -187,6 +195,7 @@ eu-general-secretariat-of-the-council-of-the-european-union,General Secretariat 
 eu-unknown-holder,Unknown holder,eu,archiv@eui.eu,,,unknown
 fi-kansallisarkisto,Kansallisarkisto,fi,kirjaamo@kansallisarkisto.fi,,,unknown
 fi-unknown-holder,Unknown holder,fi,kirjaamo.pe@mil.fi,,,unknown
+fj-unknown-holder,Unknown holder,fj,info@caaf.org.fj,,,unknown
 fr-archives-departementales-d-indre-et-loire,Archives départementales d’Indre-et-Loire,fr,archives@departement-touraine.fr,,,unknown
 fr-archives-diplomatiques,Archives diplomatiques,fr,lecture.archives@diplomatie.gouv.fr,,,unknown
 fr-assemblee-nationale-division-des-archives,"Assemblée nationale, Division des archives",fr,archives@assemblee-nationale.fr,,,unknown
@@ -290,7 +299,7 @@ ie-irish-defence-forces,Irish Defence Forces,ie,foi@defenceforces.ie,,,unknown
 ie-office-of-the-commissioner-for-environmental-information,Office of the Commissioner for Environmental Information,ie,info@ocei.ie,,,unknown
 ie-unknown-holder,Unknown holder,ie,freedominformation@transport.gov.ie,,,unknown
 il-albert-einstein-archives-hebrew-university,"Albert Einstein Archives, Hebrew University",il,aearequests@savion.huji.ac.il,,,unknown
-il-unknown-holder,Unknown holder,il,,,,unknown
+il-unknown-holder,Unknown holder,il,PublicInquiries@archives.gov.il,,,unknown
 in-airports-authority-of-india-directorate-of-atm,"Airports Authority of India, Directorate of ATM",in,,,,unknown
 in-central-industrial-security-force-public-relations-office,"Central Industrial Security Force, Public Relations Office",in,,,,unknown
 in-delhi-police-igi-airport-district,"Delhi Police, IGI Airport District",in,,,,unknown
@@ -322,6 +331,7 @@ it-camera-dei-deputati-archivio-storico,"Camera dei deputati, Archivio storico",
 it-inaf-istituto-di-radioastronomia-bologna,"INAF Istituto di Radioastronomia, Bologna",it,biblio-oas-ira.oas@inaf.it,,,unknown
 it-unknown-holder,Unknown holder,it,archiviostorico@aeronautica.difesa.it,,,unknown
 je-government-of-jersey,Government of Jersey,je,FOI@gov.je,,,unknown
+je-unknown-holder,Unknown holder,je,ask@ports.je,,,unknown
 jp-diplomatic-archives-of-japan,Diplomatic Archives of Japan,jp,gaishi-reserve@mofa.go.jp,,,unknown
 jp-hakui-city-japan,"Hakui City, Japan",jp,,,,unknown
 jp-house-of-councillors,House of Councillors,jp,webmaster@sangiin.go.jp,,,unknown
@@ -336,7 +346,10 @@ ke-kenya-space-agency,Kenya Space Agency,ke,info@ksa.go.ke,,,unknown
 ke-ministry-of-defence-including-kenya-air-force,"Ministry of Defence, including Kenya Air Force",ke,,,,unknown
 ke-parliament-of-kenya-senate-and-national-assembly,Parliament of Kenya: Senate and National Assembly,ke,clerk.senate@parliament.go,,,unknown
 ke-unknown-holder,Unknown holder,ke,librarian@uonbi.ac.ke,,,unknown
+kh-unknown-holder,Unknown holder,kh,admin-info@ssca.gov.kh,,,unknown
 kr-unknown-holder,Unknown holder,kr,archives@mofa.go.kr,,,unknown
+kw-unknown-holder,Unknown holder,kw,,,,unknown
+ky-unknown-holder,Unknown holder,ky,foi.cna@gov.ky,,,unknown
 kz-unknown-holder,Unknown holder,kz,contact@fai.kz,,,unknown
 lk-unknown-holder,Unknown holder,lk,librarian@lib.cmb.ac.lk,,,unknown
 lt-unknown-holder,Unknown holder,lt,info@policija.lt,,,unknown
@@ -347,7 +360,12 @@ lu-unknown-holder,Unknown holder,lu,info@hcpn.public.lu,,,unknown
 lv-nacionalie-brunotie-speki-gaisa-speki,Nacionālie bruņotie spēki / Gaisa spēki,lv,,,,unknown
 lv-unknown-holder,Unknown holder,lv,,,,unknown
 lv-valmiera-integrated-library,Valmiera Integrated Library,lv,biblioteka.info@vb.valmier,,,unknown
+ly-unknown-holder,Unknown holder,ly,info@lcrsss.ly,,,unknown
+ma-unknown-holder,Unknown holder,ma,secretariat@archivesdumaroc.ma,,,unknown
 md-unknown-holder,Unknown holder,md,info@caa.gov.md,,,unknown
+me-unknown-holder,Unknown holder,me,,,,unknown
+mk-unknown-holder,Unknown holder,mk,info@caa.gov.mk,,,unknown
+mm-unknown-holder,Unknown holder,mm,,,,unknown
 mt-unknown-holder,Unknown holder,mt,melitensia.lib@um.edu.mt,,,unknown
 mx-agencia-federal-de-aviacion-civil,Agencia Federal de Aviación Civil,mx,,,,unknown
 mx-archivo-general-de-la-nacion,Archivo General de la Nación,mx,,,,unknown
@@ -360,7 +378,10 @@ mx-seneam,SENEAM,mx,,,,unknown
 mx-unam,UNAM,mx,unidaddetransparencia@unam.mx,,,unknown
 mx-unknown-holder,Unknown holder,mx,utransparencia@asa.gob.mx,,,unknown
 my-unknown-holder,Unknown holder,my,enquiry@mosti.gov.my,,,unknown
+na-unknown-holder,Unknown holder,na,National.Archives@nlas.gov.na,,,unknown
+nc-unknown-holder,Unknown holder,nc,archives@gouv.nc,,,unknown
 ng-national-archives-of-nigeria,National Archives of Nigeria,ng,support@nationalarchives.gov.ng,,,unknown
+ng-unknown-holder,Unknown holder,ng,foiunit@ncaa.gov.ng,,,unknown
 ni-unknown-holder,Unknown holder,ni,info@inac.gob.ni,,,unknown
 nl-eerste-kamer-der-staten-generaal,Eerste Kamer der Staten-Generaal,nl,,,,unknown
 nl-knmi,KNMI,nl,,,,unknown
@@ -388,6 +409,7 @@ pe-archivo-general-de-la-nacion-del-peru,Archivo General de la Nación del Perú
 pe-fuerza-aerea-del-peru-difaa-former-oifaa,"Fuerza Aérea del Perú, DIFAA / former OIFAA",pe,dinia_transparencia@fap.mi,,,unknown
 pe-unknown-holder,Unknown holder,pe,accesoalainformacion@ejercito.mil.pe,,,unknown
 pg-office-of-library-and-archives-papua-new-guinea,"Office of Library and Archives, Papua New Guinea",pg,info@ola.gov.pg,,,unknown
+pg-unknown-holder,Unknown holder,pg,info@police.gov.pg,,,unknown
 ph-national-archives-of-the-philippines,National Archives of the Philippines,ph,reference@nationalarchives.gov.ph,,,unknown
 ph-philippine-space-agency,Philippine Space Agency,ph,foi@philsa.gov.ph,,,unknown
 ph-unknown-holder,Unknown holder,ph,serials-mainlib.updiliman@up.edu.ph,,,unknown
@@ -428,14 +450,17 @@ se-unknown-holder,Unknown holder,se,kontakt@transportstyrelsen.se,,,unknown
 sg-unknown-holder,Unknown holder,sg,ref@nlb.gov.sg,,,unknown
 si-unknown-holder,Unknown holder,si,info@nuk.uni-lj.si,,,unknown
 sk-unknown-holder,Unknown holder,sk,public@minv.slovensko.sk,,,unknown
+sn-unknown-holder,Unknown holder,sn,contact@archivesdusenegal.gouv.sn,,,unknown
 st-unknown-holder,Unknown holder,st,,,,unknown
 sv-unknown-holder,Unknown holder,sv,unidadaccesoinfo@lalibertadeste.gob.sv,,,unknown
-th-unknown-holder,Unknown holder,th,,,,unknown
+th-unknown-holder,Unknown holder,th,contact@nat.go.th,,,unknown
 tn-archives-nationales-de-tunisie,Archives nationales de Tunisie,tn,archives.nationales@archives.nat.tn,,,fee-possible
+tn-unknown-holder,Unknown holder,tn,admin@meteo.tn,,,unknown
 tr-presidency-of-state-archives-ottoman-archives-istanbul,"Presidency of State Archives, Ottoman Archives, İstanbul",tr,,,,fee-possible
 tr-unknown-holder,Unknown holder,tr,,,,unknown
 tw-national-archives-administration,National Archives Administration,tw,service@archives.gov.tw,,,fee-possible
 tw-unknown-holder,Unknown holder,tw,,,,unknown
+tz-unknown-holder,Unknown holder,tz,,,,unknown
 ua-central-state-historical-archive-of-ukraine-kyiv,"Central State Historical Archive of Ukraine, Kyiv (ЦДІАК України)",ua,mail.cdiak@arch.gov.ua,,,unknown
 ua-unknown-holder,Unknown holder,ua,office@mao.kiev.ua,,,unknown
 us-ada-county-sheriff-s-office,Ada County Sheriff's Office,us-id,,,,unknown
@@ -458,6 +483,7 @@ us-borough-of-florham-park-municipal-clerk,"Borough of Florham Park, Municipal C
 us-cal-poly-humboldt-special-collections,Cal Poly Humboldt — Special Collections,us-ca,archives@humboldt.edu,,,unknown
 us-california-state-university-northridge-special-collections-and-arch,"California State University, Northridge — Special Collections and Archives",us-ca,asksca@csun.edu,,,unknown
 us-caltech-archives-and-special-collections,Caltech Archives and Special Collections,us,archives@caltech.edu,,,unknown
+us-cc-rad-colorado-edu,cc rad@colorado.edu,us,copyright@colorado.edu,,,unknown
 us-chesapeake-police-department,Chesapeake Police Department,us-va,,,,unknown
 us-chesapeake-sheriff-s-office,Chesapeake Sheriff’s Office,us-va,,,,unknown
 us-chicago-police-department,Chicago Police Department,us-il,foia@chicagopolice.org,,,unknown
@@ -669,6 +695,8 @@ uy-unknown-holder,Unknown holder,uy,atencionalciudadano@minterior.gub.uy,,,unkno
 ve-archivo-general-de-la-nacion-de-venezuela,Archivo General de la Nación de Venezuela,ve,,,,unknown
 ve-unknown-holder,Unknown holder,ve,orientacionyreferencia@bnv.gob.ve,,,unknown
 vn-tong-cong-ty-quan-ly-bay-viet-nam-cong-ty-quan-ly-bay-mien-nam,Tổng công ty Quản lý bay Việt Nam / Công ty Quản lý bay miền Nam,vn,,,,unknown
+vn-unknown-holder,Unknown holder,vn,,,,unknown
+vu-unknown-holder,Unknown holder,vu,,,,unknown
 xx-aeb-agencia-espacial-brasileira,AEB – Agência Espacial Brasileira,xx,,,,unknown
 xx-aeon-library-tamu-edu,aeon.library.tamu.edu,xx,,,,unknown
 xx-arquivo-nacional,Arquivo Nacional,xx,,,,unknown
@@ -679,6 +707,7 @@ xx-cgu-controladoria-geral-da-uniao,CGU – Controladoria-Geral da União,xx,,,,
 xx-cmar-comando-da-marinha,CMAR – Comando da Marinha,xx,,,,unknown
 xx-comaer-comando-da-aeronautica,COMAER – Comando da Aeronáutica,xx,,,,unknown
 xx-derbyshire-constabulary,Derbyshire Constabulary,xx,,,,unknown
+xx-dgac-direccion-general-de-aeronautica-civil-chile-portaltransparenc,DGAC - Dirección General de Aeronáutica Civil (Chile) portaltransparencia.cl,xx,,,,unknown
 xx-fbi,FBI,xx,,,,unknown
 xx-funai-fundacao-nacional-dos-povos-indigenas,FUNAI – Fundação Nacional dos Povos Indígenas,xx,,,,unknown
 xx-hertfordshire-constabulary,Hertfordshire Constabulary,xx,,,,unknown

@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-1b5dfb9e"
+jurisdiction: "jp"
+holder_id: "jp-unknown-holder"
+law: "access-law"
+language: "ja"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-30"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-30"
+summary: "Request for public records on reported UAP or UFO sightings."
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-30", "kind": "filed", "state": "filed"}
