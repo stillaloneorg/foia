@@ -7,11 +7,11 @@ language: "en"
 channel: "email"
 filed_by: "fred"
 date_filed: "2026-12-22"
-legal_deadline: "2027-01-22"
-state: "filed"
+legal_deadline: "2027-02-28"
+state: "refused"
 evidence: "none"
 last_checked: ""
-last_changed: "2026-12-22"
+last_changed: "2026-12-31"
 summary: "Request for public records on reported UAP or UFO sightings."
 text_ref: ""
 letter: ""
@@ -20,3 +20,4 @@ outcome:
   archive_url: null
 events:
   - {"date": "2026-12-22", "kind": "filed", "state": "filed"}
+  - {"date": "2026-12-31", "kind": "refused", "state": "refused"}

@@ -1,0 +1,22 @@
+schema_version: 1
+id: "am-122"
+jurisdiction: "ru"
+holder_id: "ru-russian-state-military-archive-rgva"
+law: "voluntary"
+language: "ru"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-31"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-31"
+summary: "Archival references to unexplained aerial observations"
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-31", "kind": "filed", "state": "filed"}

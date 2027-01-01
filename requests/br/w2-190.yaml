@@ -11,7 +11,7 @@ legal_deadline: "2027-01-11"
 state: "appealed"
 evidence: "none"
 last_checked: ""
-last_changed: "2026-12-23"
+last_changed: "2026-12-31"
 summary: "Alagoinhas · relato de policial rodoviário em 2015-01-07"
 text_ref: "texts/pt-br-lai-short.md"
 letter: "w2-190.letter.md"
@@ -20,4 +20,4 @@ outcome:
   archive_url: null
 events:
   - {"date": "2026-12-19", "kind": "filed", "state": "filed"}
-  - {"date": "2026-12-23", "kind": "appealed", "state": "appealed"}
+  - {"date": "2026-12-31", "kind": "appealed", "state": "appealed"}

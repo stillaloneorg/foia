@@ -1,0 +1,22 @@
+schema_version: 1
+id: "an-035"
+jurisdiction: "nz"
+holder_id: "nz-dunedin-public-libraries"
+law: "voluntary"
+language: "en"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-31"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-31"
+summary: "Gaps in the New Zealand Defence Force library deposit"
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-31", "kind": "filed", "state": "filed"}

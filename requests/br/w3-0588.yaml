@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w3-0588"
+jurisdiction: "br"
+holder_id: "br-comando-da-marinha"
+law: "br-lai"
+language: "pt"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-31"
+legal_deadline: "2027-01-20"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-31"
+summary: "Via do Ofício 20-122/GCM-MB de 22/07/2011, identificada pelas referências aos anexos A, B e C"
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-31", "kind": "filed", "state": "filed"}

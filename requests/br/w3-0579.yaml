@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w3-0579"
+jurisdiction: "br"
+holder_id: "br-comando-do-exercito"
+law: "br-lai"
+language: "pt"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-31"
+legal_deadline: "2027-01-20"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-31"
+summary: "Ofício do comandante do Batalhão de Guardas que encaminhou o militar para tratamento após a ausência de maio de 1969 …"
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-31", "kind": "filed", "state": "filed"}

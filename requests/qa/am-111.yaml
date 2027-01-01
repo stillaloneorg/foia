@@ -1,0 +1,22 @@
+schema_version: 1
+id: "am-111"
+jurisdiction: "qa"
+holder_id: "qa-qatar-national-library-heritage-library"
+law: "voluntary"
+language: "und"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-31"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-31"
+summary: "Archival references to unexplained aerial observations"
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-31", "kind": "filed", "state": "filed"}

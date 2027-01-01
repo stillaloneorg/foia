@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-e132e02d"
+jurisdiction: "xx"
+holder_id: "xx-infraero-empresa-brasileira-de-infra-estrutura-aeroportuaria"
+law: "access-law"
+language: "und"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-31"
+legal_deadline: "2027-01-20"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-31"
+summary: "Request for public records on reported UAP or UFO sightings."
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-31", "kind": "filed", "state": "filed"}

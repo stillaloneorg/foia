@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w3-0680"
+jurisdiction: "br"
+holder_id: "br-nav-brasil"
+law: "br-lai"
+language: "pt"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-31"
+legal_deadline: "2027-01-20"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-31"
+summary: "Registro radar do APP Londrina referente aos dois alvos a cerca de 2.000 pés de ARX.0.0.932 · 27/12/2025"
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-31", "kind": "filed", "state": "filed"}

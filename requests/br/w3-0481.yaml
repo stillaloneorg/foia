@@ -1,0 +1,22 @@
+schema_version: 1
+id: "w3-0481"
+jurisdiction: "br"
+holder_id: "br-ministerio-da-defesa"
+law: "br-lai"
+language: "pt"
+channel: "web-form"
+filed_by: "fred"
+date_filed: "2026-12-31"
+legal_deadline: "2027-01-20"
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-31"
+summary: "Expediente de 2008 da Casa Civil ao Ministério da Defesa sobre o acervo das três Forças"
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-31", "kind": "filed", "state": "filed"}

@@ -1,0 +1,22 @@
+schema_version: 1
+id: "br-002"
+jurisdiction: "br"
+holder_id: "br-justica-federal-de-santa-catarina"
+law: "br-lai"
+language: "pt"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-31"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-31"
+summary: "Florianópolis • peças das ações sobre Varginha e a Operação Prato"
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-31", "kind": "filed", "state": "filed"}

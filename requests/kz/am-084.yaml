@@ -1,0 +1,22 @@
+schema_version: 1
+id: "am-084"
+jurisdiction: "kz"
+holder_id: "kz-national-archives-of-kazakhstan"
+law: "voluntary"
+language: "und"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-31"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-31"
+summary: "Archival references to unexplained aerial observations"
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-31", "kind": "filed", "state": "filed"}

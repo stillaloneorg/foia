@@ -1,0 +1,22 @@
+schema_version: 1
+id: "am-014"
+jurisdiction: "vn"
+holder_id: "vn-civil-aviation-authority-of-vietnam-office-of-the-authority"
+law: "access-law"
+language: "und"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-31"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-31"
+summary: "Hồ sơ an toàn bay tại Đà Nẵng, Cát Bi và Tân Sơn Nhất"
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-31", "kind": "filed", "state": "filed"}

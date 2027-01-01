@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T09:57:17Z",
+ "generated_at": "2027-01-01T09:30:06Z",
  "requests": [
   {
    "id": "adc-022",
@@ -327,6 +327,30 @@
    "claim_expires": ""
   },
   {
+   "id": "am-014",
+   "path": "requests/vn/am-014.yaml",
+   "jurisdiction": "vn",
+   "holder_id": "vn-civil-aviation-authority-of-vietnam-office-of-the-authority",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "am-020",
+   "path": "requests/am/am-020.yaml",
+   "jurisdiction": "am",
+   "holder_id": "am-national-archives-of-armenia",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "am-038",
    "path": "requests/in/am-038.yaml",
    "jurisdiction": "in",
@@ -363,6 +387,42 @@
    "claim_expires": ""
   },
   {
+   "id": "am-084",
+   "path": "requests/kz/am-084.yaml",
+   "jurisdiction": "kz",
+   "holder_id": "kz-national-archives-of-kazakhstan",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "am-099",
+   "path": "requests/om/am-099.yaml",
+   "jurisdiction": "om",
+   "holder_id": "om-national-records-and-archives-authority",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "am-111",
+   "path": "requests/qa/am-111.yaml",
+   "jurisdiction": "qa",
+   "holder_id": "qa-qatar-national-library-heritage-library",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "am-115",
    "path": "requests/ru/am-115.yaml",
    "jurisdiction": "ru",
@@ -370,6 +430,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-19",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "am-117",
+   "path": "requests/ru/am-117.yaml",
+   "jurisdiction": "ru",
+   "holder_id": "ru-national-archive-of-the-republic-of-karelia",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -411,6 +483,18 @@
    "claim_expires": ""
   },
   {
+   "id": "am-122",
+   "path": "requests/ru/am-122.yaml",
+   "jurisdiction": "ru",
+   "holder_id": "ru-russian-state-military-archive-rgva",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "am-123",
    "path": "requests/ru/am-123.yaml",
    "jurisdiction": "ru",
@@ -447,6 +531,18 @@
    "claim_expires": ""
   },
   {
+   "id": "am-150",
+   "path": "requests/tw/am-150.yaml",
+   "jurisdiction": "tw",
+   "holder_id": "tw-taipei-astronomical-museum",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "am-165",
    "path": "requests/ae/am-165.yaml",
    "jurisdiction": "ae",
@@ -454,6 +550,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-19",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "am-167",
+   "path": "requests/ae/am-167.yaml",
+   "jurisdiction": "ae",
+   "holder_id": "ae-national-library-and-archives",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -502,6 +610,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-19",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "am07",
+   "path": "requests/br/am07.yaml",
+   "jurisdiction": "br",
+   "holder_id": "br-centro-de-documentacao-da-aeronautica-cendoc",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -615,6 +735,42 @@
    "claim_expires": ""
   },
   {
+   "id": "an-011",
+   "path": "requests/us/an-011.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-doe-nnsa",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "an-012",
+   "path": "requests/gb/an-012.yaml",
+   "jurisdiction": "gb",
+   "holder_id": "gb-department-for-transport",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "an-018",
+   "path": "requests/us/an-018.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-us-coast-guard",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "an-028",
    "path": "requests/au/an-028.yaml",
    "jurisdiction": "au",
@@ -658,6 +814,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-19",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "an-035",
+   "path": "requests/nz/an-035.yaml",
+   "jurisdiction": "nz",
+   "holder_id": "nz-dunedin-public-libraries",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -742,6 +910,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-20",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "an-046",
+   "path": "requests/nz/an-046.yaml",
+   "jurisdiction": "nz",
+   "holder_id": "nz-marlborough-district-libraries",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -994,6 +1174,30 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-19",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "bl-001",
+   "path": "requests/br/bl-001.yaml",
+   "jurisdiction": "br",
+   "holder_id": "br-camara-municipal-de-barra-do-garcas",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "br-002",
+   "path": "requests/br/br-002.yaml",
+   "jurisdiction": "br",
+   "holder_id": "br-justica-federal-de-santa-catarina",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -1306,6 +1510,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-19",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "connecticut-001",
+   "path": "requests/us/connecticut-001.yaml",
+   "jurisdiction": "us-ct",
+   "holder_id": "us-despp-connecticut-state-police",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -2355,6 +2571,18 @@
    "claim_expires": ""
   },
   {
+   "id": "hawaii-002",
+   "path": "requests/us/hawaii-002.yaml",
+   "jurisdiction": "us-hi",
+   "holder_id": "us-department-of-law-enforcement-sheriff-division",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "hk-2026-001",
    "path": "requests/hk/hk-2026-001.yaml",
    "jurisdiction": "hk",
@@ -2590,6 +2818,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-19",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "indiana-002",
+   "path": "requests/us/indiana-002.yaml",
+   "jurisdiction": "us-in",
+   "holder_id": "us-indiana-state-library-indiana-collection",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -2979,6 +3219,18 @@
    "claim_expires": ""
   },
   {
+   "id": "minnesota-001",
+   "path": "requests/us/minnesota-001.yaml",
+   "jurisdiction": "us-mn",
+   "holder_id": "us-department-of-public-safety-minnesota-state-patrol",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "mississippi-001",
    "path": "requests/us/mississippi-001.yaml",
    "jurisdiction": "us-ms",
@@ -3010,6 +3262,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-19",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "missouri-003",
+   "path": "requests/us/missouri-003.yaml",
+   "jurisdiction": "us-mo",
+   "holder_id": "us-general-assembly-missouri-legislative-library",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -3315,6 +3579,18 @@
    "claim_expires": ""
   },
   {
+   "id": "north-carolina-004",
+   "path": "requests/us/north-carolina-004.yaml",
+   "jurisdiction": "us-nc",
+   "holder_id": "us-north-carolina-department-of-public-safety-north-carolina-national",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "north-dakota-001",
    "path": "requests/us/north-dakota-001.yaml",
    "jurisdiction": "us-nd",
@@ -3322,6 +3598,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-19",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "north-dakota-002",
+   "path": "requests/us/north-dakota-002.yaml",
+   "jurisdiction": "us-nd",
+   "holder_id": "us-north-dakota-national-guard-adjutant-general-via-public-affairs",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -3387,13 +3675,37 @@
    "claim_expires": ""
   },
   {
+   "id": "ohio-003",
+   "path": "requests/us/ohio-003.yaml",
+   "jurisdiction": "us-oh",
+   "holder_id": "us-ohio-adjutant-general-s-department-ohio-national-guard",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "oklahoma-002",
+   "path": "requests/us/oklahoma-002.yaml",
+   "jurisdiction": "us-ok",
+   "holder_id": "us-oklahoma-department-of-public-safety-open-records-division",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "oregon-002",
    "path": "requests/us/oregon-002.yaml",
    "jurisdiction": "us-or",
    "holder_id": "us-university-of-oregon-special-collections-and-university-archives",
-   "state": "filed",
+   "state": "answered",
    "evidence": "none",
-   "last_changed": "2026-12-19",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -3795,6 +4107,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-01ea1c5a",
+   "path": "requests/xx/ref-01ea1c5a.yaml",
+   "jurisdiction": "xx",
+   "holder_id": "xx-mre-ministerio-das-relacoes-exteriores",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-02148ed3",
    "path": "requests/cy/ref-02148ed3.yaml",
    "jurisdiction": "cy",
@@ -3867,6 +4191,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-02a71eea",
+   "path": "requests/us/ref-02a71eea.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-02b42849",
    "path": "requests/int/ref-02b42849.yaml",
    "jurisdiction": "int",
@@ -3910,6 +4246,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-25",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-02e1ef4a",
+   "path": "requests/us/ref-02e1ef4a.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -4059,6 +4407,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-0581c4bb",
+   "path": "requests/gb/ref-0581c4bb.yaml",
+   "jurisdiction": "gb",
+   "holder_id": "gb-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-059ca2aa",
    "path": "requests/it/ref-059ca2aa.yaml",
    "jurisdiction": "it",
@@ -4203,6 +4563,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-078897f4",
+   "path": "requests/ua/ref-078897f4.yaml",
+   "jurisdiction": "ua",
+   "holder_id": "ua-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-07e6f113",
    "path": "requests/bg/ref-07e6f113.yaml",
    "jurisdiction": "bg",
@@ -4323,6 +4695,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-09aba189",
+   "path": "requests/cl/ref-09aba189.yaml",
+   "jurisdiction": "cl",
+   "holder_id": "cl-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-09fd2534",
    "path": "requests/de/ref-09fd2534.yaml",
    "jurisdiction": "de",
@@ -4359,6 +4743,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-0ab726df",
+   "path": "requests/us/ref-0ab726df.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-0abcc19d",
    "path": "requests/br/ref-0abcc19d.yaml",
    "jurisdiction": "br",
@@ -4366,6 +4762,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-22",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-0af6f7d6",
+   "path": "requests/xx/ref-0af6f7d6.yaml",
+   "jurisdiction": "xx",
+   "holder_id": "xx-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -4438,6 +4846,18 @@
    "state": "answered",
    "evidence": "none",
    "last_changed": "2026-12-23",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-0bd23c5d",
+   "path": "requests/cn/ref-0bd23c5d.yaml",
+   "jurisdiction": "cn",
+   "holder_id": "cn-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -4579,9 +4999,9 @@
    "path": "requests/ca/ref-0de921b1.yaml",
    "jurisdiction": "ca",
    "holder_id": "ca-unknown-holder",
-   "state": "filed",
+   "state": "answered",
    "evidence": "none",
-   "last_changed": "2026-12-30",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -4755,6 +5175,30 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-11014f3e",
+   "path": "requests/xx/ref-11014f3e.yaml",
+   "jurisdiction": "xx",
+   "holder_id": "xx-comaer-comando-da-aeronautica",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-1124aa9d",
+   "path": "requests/us/ref-1124aa9d.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-11655a32",
    "path": "requests/gb/ref-11655a32.yaml",
    "jurisdiction": "gb",
@@ -4851,6 +5295,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-12445863",
+   "path": "requests/gb/ref-12445863.yaml",
+   "jurisdiction": "gb",
+   "holder_id": "gb-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-125dc9b3",
    "path": "requests/us/ref-125dc9b3.yaml",
    "jurisdiction": "us",
@@ -4870,6 +5326,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-28",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-12885e84",
+   "path": "requests/us/ref-12885e84.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-concord-police-department-ma",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -4923,6 +5391,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-12fceb1b",
+   "path": "requests/xx/ref-12fceb1b.yaml",
+   "jurisdiction": "xx",
+   "holder_id": "xx-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-134eb5a6",
    "path": "requests/xx/ref-134eb5a6.yaml",
    "jurisdiction": "xx",
@@ -4942,6 +5422,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-28",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-13c6c0e1",
+   "path": "requests/ru/ref-13c6c0e1.yaml",
+   "jurisdiction": "ru",
+   "holder_id": "ru-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -5055,6 +5547,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-18217178",
+   "path": "requests/ua/ref-18217178.yaml",
+   "jurisdiction": "ua",
+   "holder_id": "ua-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-182619f1",
    "path": "requests/us/ref-182619f1.yaml",
    "jurisdiction": "us",
@@ -5134,6 +5638,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-25",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-1a1a255f",
+   "path": "requests/br/ref-1a1a255f.yaml",
+   "jurisdiction": "br",
+   "holder_id": "br-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -5251,9 +5767,9 @@
    "path": "requests/gb/ref-1c9c72fd.yaml",
    "jurisdiction": "gb",
    "holder_id": "gb-unknown-holder",
-   "state": "filed",
+   "state": "answered",
    "evidence": "none",
-   "last_changed": "2026-12-30",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -5290,6 +5806,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-29",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-1d057d2a",
+   "path": "requests/us/ref-1d057d2a.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -5415,6 +5943,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-1eaa73df",
+   "path": "requests/fr/ref-1eaa73df.yaml",
+   "jurisdiction": "fr",
+   "holder_id": "fr-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-1ec8aa6f",
    "path": "requests/ba/ref-1ec8aa6f.yaml",
    "jurisdiction": "ba",
@@ -5458,6 +5998,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-30",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-1f4030a1",
+   "path": "requests/us/ref-1f4030a1.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-national-archives-and-records-administration",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -5529,7 +6081,7 @@
    "holder_id": "it-unknown-holder",
    "state": "filed",
    "evidence": "none",
-   "last_changed": "2026-12-30",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -5566,6 +6118,18 @@
    "state": "answered",
    "evidence": "none",
    "last_changed": "2026-12-21",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-21692da2",
+   "path": "requests/gb/ref-21692da2.yaml",
+   "jurisdiction": "gb",
+   "holder_id": "gb-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -5691,6 +6255,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-238db1f5",
+   "path": "requests/bg/ref-238db1f5.yaml",
+   "jurisdiction": "bg",
+   "holder_id": "bg-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-23a6b3bf",
    "path": "requests/us/ref-23a6b3bf.yaml",
    "jurisdiction": "us",
@@ -5710,6 +6286,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-28",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-23d48995",
+   "path": "requests/ie/ref-23d48995.yaml",
+   "jurisdiction": "ie",
+   "holder_id": "ie-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -5983,9 +6571,9 @@
    "path": "requests/it/ref-296426e2.yaml",
    "jurisdiction": "it",
    "holder_id": "it-unknown-holder",
-   "state": "filed",
+   "state": "answered",
    "evidence": "none",
-   "last_changed": "2026-12-28",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -6091,9 +6679,9 @@
    "path": "requests/nl/ref-2b3a3c98.yaml",
    "jurisdiction": "nl",
    "holder_id": "nl-unknown-holder",
-   "state": "filed",
+   "state": "answered",
    "evidence": "none",
-   "last_changed": "2026-12-30",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -6123,6 +6711,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-2b80ef0f",
+   "path": "requests/us/ref-2b80ef0f.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-2baa239f",
    "path": "requests/de/ref-2baa239f.yaml",
    "jurisdiction": "de",
@@ -6130,6 +6730,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-30",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-2bdbc82a",
+   "path": "requests/us/ref-2bdbc82a.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -6163,9 +6775,9 @@
    "path": "requests/us/ref-2c06b99a.yaml",
    "jurisdiction": "us",
    "holder_id": "us-national-archives-and-records-administration",
-   "state": "filed",
+   "state": "answered",
    "evidence": "none",
-   "last_changed": "2026-12-30",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -6213,7 +6825,7 @@
    "holder_id": "hr-unknown-holder",
    "state": "filed",
    "evidence": "none",
-   "last_changed": "2026-12-30",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -6483,6 +7095,30 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-35856d9b",
+   "path": "requests/xx/ref-35856d9b.yaml",
+   "jurisdiction": "xx",
+   "holder_id": "xx-gsi-pr-gabinete-de-seguranca-institucional-da-presidencia-da-republ",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-35c294f9",
+   "path": "requests/bb/ref-35c294f9.yaml",
+   "jurisdiction": "bb",
+   "holder_id": "bb-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-361e6aef",
    "path": "requests/pl/ref-361e6aef.yaml",
    "jurisdiction": "pl",
@@ -6526,6 +7162,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-24",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-36853cb7",
+   "path": "requests/fr/ref-36853cb7.yaml",
+   "jurisdiction": "fr",
+   "holder_id": "fr-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -6591,6 +7239,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-371f03ed",
+   "path": "requests/gb/ref-371f03ed.yaml",
+   "jurisdiction": "gb",
+   "holder_id": "gb-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-37444e63",
    "path": "requests/it/ref-37444e63.yaml",
    "jurisdiction": "it",
@@ -6646,6 +7306,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-30",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-380aae8c",
+   "path": "requests/vn/ref-380aae8c.yaml",
+   "jurisdiction": "vn",
+   "holder_id": "vn-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -6922,6 +7594,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-30",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-3be7a78a",
+   "path": "requests/us/ref-3be7a78a.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -7275,6 +7959,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-42c0bbc5",
+   "path": "requests/xx/ref-42c0bbc5.yaml",
+   "jurisdiction": "xx",
+   "holder_id": "xx-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-42c252a2",
    "path": "requests/us/ref-42c252a2.yaml",
    "jurisdiction": "us",
@@ -7423,9 +8119,9 @@
    "path": "requests/pl/ref-4451c580.yaml",
    "jurisdiction": "pl",
    "holder_id": "pl-unknown-holder",
-   "state": "filed",
+   "state": "refused",
    "evidence": "none",
-   "last_changed": "2026-12-28",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -7438,6 +8134,30 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-25",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-44a28f64",
+   "path": "requests/au/ref-44a28f64.yaml",
+   "jurisdiction": "au",
+   "holder_id": "au-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-44b6329d",
+   "path": "requests/mo/ref-44b6329d.yaml",
+   "jurisdiction": "mo",
+   "holder_id": "mo-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -7755,6 +8475,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-4907fece",
+   "path": "requests/no/ref-4907fece.yaml",
+   "jurisdiction": "no",
+   "holder_id": "no-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-49793c2d",
    "path": "requests/nl/ref-49793c2d.yaml",
    "jurisdiction": "nl",
@@ -7899,6 +8631,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-4c4f1cf8",
+   "path": "requests/au/ref-4c4f1cf8.yaml",
+   "jurisdiction": "au",
+   "holder_id": "au-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-4cb91f9c",
    "path": "requests/gb/ref-4cb91f9c.yaml",
    "jurisdiction": "gb",
@@ -7906,6 +8650,42 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-28",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-4d1cad33",
+   "path": "requests/us/ref-4d1cad33.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-4d730921",
+   "path": "requests/xx/ref-4d730921.yaml",
+   "jurisdiction": "xx",
+   "holder_id": "xx-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-4d8b289f",
+   "path": "requests/xx/ref-4d8b289f.yaml",
+   "jurisdiction": "xx",
+   "holder_id": "xx-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -7935,6 +8715,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-4dfb6f02",
+   "path": "requests/us/ref-4dfb6f02.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-4e141455",
    "path": "requests/xx/ref-4e141455.yaml",
    "jurisdiction": "xx",
@@ -7954,6 +8746,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-30",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-4e948b36",
+   "path": "requests/fr/ref-4e948b36.yaml",
+   "jurisdiction": "fr",
+   "holder_id": "fr-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -8139,6 +8943,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-51eabc39",
+   "path": "requests/xx/ref-51eabc39.yaml",
+   "jurisdiction": "xx",
+   "holder_id": "xx-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-521f3c56",
    "path": "requests/us/ref-521f3c56.yaml",
    "jurisdiction": "us",
@@ -8235,6 +9051,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-5496d294",
+   "path": "requests/us/ref-5496d294.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-54a1994c",
    "path": "requests/ar/ref-54a1994c.yaml",
    "jurisdiction": "ar",
@@ -8254,6 +9082,30 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-28",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-54f44cc2",
+   "path": "requests/xx/ref-54f44cc2.yaml",
+   "jurisdiction": "xx",
+   "holder_id": "xx-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-55522089",
+   "path": "requests/xx/ref-55522089.yaml",
+   "jurisdiction": "xx",
+   "holder_id": "xx-funai-fundacao-nacional-dos-povos-indigenas",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -8427,6 +9279,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-5925ae1e",
+   "path": "requests/xx/ref-5925ae1e.yaml",
+   "jurisdiction": "xx",
+   "holder_id": "xx-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-594cc6b1",
    "path": "requests/us/ref-594cc6b1.yaml",
    "jurisdiction": "us",
@@ -8455,9 +9319,9 @@
    "path": "requests/fr/ref-59a68fe0.yaml",
    "jurisdiction": "fr",
    "holder_id": "fr-unknown-holder",
-   "state": "filed",
+   "state": "answered",
    "evidence": "none",
-   "last_changed": "2026-12-30",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -8487,6 +9351,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-5a20e65d",
+   "path": "requests/us/ref-5a20e65d.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-5a5b074b",
    "path": "requests/us/ref-5a5b074b.yaml",
    "jurisdiction": "us",
@@ -8494,6 +9370,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-24",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-5a66465b",
+   "path": "requests/xx/ref-5a66465b.yaml",
+   "jurisdiction": "xx",
+   "holder_id": "xx-mre-ministerio-das-relacoes-exteriores",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -8583,6 +9471,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-5b8f7861",
+   "path": "requests/kz/ref-5b8f7861.yaml",
+   "jurisdiction": "kz",
+   "holder_id": "kz-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-5b906051",
    "path": "requests/xx/ref-5b906051.yaml",
    "jurisdiction": "xx",
@@ -8590,6 +9490,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-23",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-5bada19d",
+   "path": "requests/xx/ref-5bada19d.yaml",
+   "jurisdiction": "xx",
+   "holder_id": "xx-arquivo-nacional",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -8619,6 +9531,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-5c85bdbc",
+   "path": "requests/ar/ref-5c85bdbc.yaml",
+   "jurisdiction": "ar",
+   "holder_id": "ar-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-5ca73260",
    "path": "requests/us/ref-5ca73260.yaml",
    "jurisdiction": "us",
@@ -8626,6 +9550,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-24",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-5cc8a59d",
+   "path": "requests/gb/ref-5cc8a59d.yaml",
+   "jurisdiction": "gb",
+   "holder_id": "gb-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -8686,6 +9622,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-30",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-5dcba975",
+   "path": "requests/us/ref-5dcba975.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-lower-alloways-creek-township-nj",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -8758,6 +9706,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-26",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-5fd0c0ec",
+   "path": "requests/xx/ref-5fd0c0ec.yaml",
+   "jurisdiction": "xx",
+   "holder_id": "xx-md-ministerio-da-defesa",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -8895,6 +9855,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-61c80d11",
+   "path": "requests/us/ref-61c80d11.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-61d86eff",
    "path": "requests/us/ref-61d86eff.yaml",
    "jurisdiction": "us",
@@ -8902,6 +9874,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-30",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-62525633",
+   "path": "requests/xx/ref-62525633.yaml",
+   "jurisdiction": "xx",
+   "holder_id": "xx-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -9051,6 +10035,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-66120e32",
+   "path": "requests/gb/ref-66120e32.yaml",
+   "jurisdiction": "gb",
+   "holder_id": "gb-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-667dba31",
    "path": "requests/br/ref-667dba31.yaml",
    "jurisdiction": "br",
@@ -9099,6 +10095,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-66cbf738",
+   "path": "requests/us/ref-66cbf738.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-66e47f7f",
    "path": "requests/sk/ref-66e47f7f.yaml",
    "jurisdiction": "sk",
@@ -9115,9 +10123,9 @@
    "path": "requests/tz/ref-67149930.yaml",
    "jurisdiction": "tz",
    "holder_id": "tz-unknown-holder",
-   "state": "filed",
+   "state": "answered",
    "evidence": "none",
-   "last_changed": "2026-12-30",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -9171,6 +10179,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-67e6c97d",
+   "path": "requests/xx/ref-67e6c97d.yaml",
+   "jurisdiction": "xx",
+   "holder_id": "xx-comaer-comando-da-aeronautica",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-67fcce54",
    "path": "requests/dk/ref-67fcce54.yaml",
    "jurisdiction": "dk",
@@ -9195,6 +10215,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-6820c486",
+   "path": "requests/nz/ref-6820c486.yaml",
+   "jurisdiction": "nz",
+   "holder_id": "nz-new-zealand-police",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "fred-files-first",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-682ff71d",
    "path": "requests/gt/ref-682ff71d.yaml",
    "jurisdiction": "gt",
@@ -9202,6 +10234,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-28",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-68a50ea0",
+   "path": "requests/xx/ref-68a50ea0.yaml",
+   "jurisdiction": "xx",
+   "holder_id": "xx-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -9259,9 +10303,21 @@
    "path": "requests/ro/ref-68f22cf5.yaml",
    "jurisdiction": "ro",
    "holder_id": "ro-unknown-holder",
+   "state": "answered",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-69530d57",
+   "path": "requests/us/ref-69530d57.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-unknown-holder",
    "state": "filed",
    "evidence": "none",
-   "last_changed": "2026-12-28",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -9363,6 +10419,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-6ba3b6ea",
+   "path": "requests/ru/ref-6ba3b6ea.yaml",
+   "jurisdiction": "ru",
+   "holder_id": "ru-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-6be899e8",
    "path": "requests/xx/ref-6be899e8.yaml",
    "jurisdiction": "xx",
@@ -9423,6 +10491,30 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-6d9e4d70",
+   "path": "requests/us/ref-6d9e4d70.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-6dabdd5d",
+   "path": "requests/ca/ref-6dabdd5d.yaml",
+   "jurisdiction": "ca",
+   "holder_id": "ca-library-and-archives-canada",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-6dce0364",
    "path": "requests/ro/ref-6dce0364.yaml",
    "jurisdiction": "ro",
@@ -9459,6 +10551,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-6e6a3c9a",
+   "path": "requests/nz/ref-6e6a3c9a.yaml",
+   "jurisdiction": "nz",
+   "holder_id": "nz-new-zealand-defence-force",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "fred-files-first",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-6ea4d2b4",
    "path": "requests/br/ref-6ea4d2b4.yaml",
    "jurisdiction": "br",
@@ -9490,6 +10594,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-21",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-6ee77e7d",
+   "path": "requests/us/ref-6ee77e7d.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -9555,6 +10671,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-70189718",
+   "path": "requests/it/ref-70189718.yaml",
+   "jurisdiction": "it",
+   "holder_id": "it-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-703372f1",
    "path": "requests/ie/ref-703372f1.yaml",
    "jurisdiction": "ie",
@@ -9598,6 +10726,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-28",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-70afba77",
+   "path": "requests/us/ref-70afba77.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -9663,6 +10803,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-7334c7d1",
+   "path": "requests/ca/ref-7334c7d1.yaml",
+   "jurisdiction": "ca",
+   "holder_id": "ca-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-733c2d24",
    "path": "requests/rs/ref-733c2d24.yaml",
    "jurisdiction": "rs",
@@ -9682,6 +10834,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-28",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-73d730bd",
+   "path": "requests/kz/ref-73d730bd.yaml",
+   "jurisdiction": "kz",
+   "holder_id": "kz-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -9735,13 +10899,25 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-74a8b1b3",
+   "path": "requests/xx/ref-74a8b1b3.yaml",
+   "jurisdiction": "xx",
+   "holder_id": "xx-hingham-police-department-ma",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-74aee920",
    "path": "requests/it/ref-74aee920.yaml",
    "jurisdiction": "it",
    "holder_id": "it-unknown-holder",
-   "state": "filed",
+   "state": "answered",
    "evidence": "none",
-   "last_changed": "2026-12-30",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -9754,6 +10930,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-30",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-74e3393d",
+   "path": "requests/nl/ref-74e3393d.yaml",
+   "jurisdiction": "nl",
+   "holder_id": "nl-ministerie-van-defensie",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -9867,6 +11055,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-777e697c",
+   "path": "requests/au/ref-777e697c.yaml",
+   "jurisdiction": "au",
+   "holder_id": "au-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-77e99609",
    "path": "requests/uy/ref-77e99609.yaml",
    "jurisdiction": "uy",
@@ -9934,6 +11134,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-30",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-7828f144",
+   "path": "requests/es/ref-7828f144.yaml",
+   "jurisdiction": "es",
+   "holder_id": "es-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -10155,6 +11367,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-7c4f2476",
+   "path": "requests/ma/ref-7c4f2476.yaml",
+   "jurisdiction": "ma",
+   "holder_id": "ma-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-7c4fa605",
    "path": "requests/lt/ref-7c4fa605.yaml",
    "jurisdiction": "lt",
@@ -10186,6 +11410,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-30",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-7d1dc593",
+   "path": "requests/us/ref-7d1dc593.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-nasa-headquarters",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -10269,7 +11505,7 @@
    "holder_id": "ca-unknown-holder",
    "state": "filed",
    "evidence": "none",
-   "last_changed": "2026-12-30",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -10390,6 +11626,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-28",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-7fe1156b",
+   "path": "requests/xx/ref-7fe1156b.yaml",
+   "jurisdiction": "xx",
+   "holder_id": "xx-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -10767,6 +12015,30 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-856ce65c",
+   "path": "requests/au/ref-856ce65c.yaml",
+   "jurisdiction": "au",
+   "holder_id": "au-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-857fac21",
+   "path": "requests/ru/ref-857fac21.yaml",
+   "jurisdiction": "ru",
+   "holder_id": "ru-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-85a55fcc",
    "path": "requests/us/ref-85a55fcc.yaml",
    "jurisdiction": "us",
@@ -10774,6 +12046,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-24",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-85e1846a",
+   "path": "requests/it/ref-85e1846a.yaml",
+   "jurisdiction": "it",
+   "holder_id": "it-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -10822,6 +12106,30 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-30",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-86779357",
+   "path": "requests/xx/ref-86779357.yaml",
+   "jurisdiction": "xx",
+   "holder_id": "xx-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-86bcccdb",
+   "path": "requests/gb/ref-86bcccdb.yaml",
+   "jurisdiction": "gb",
+   "holder_id": "gb-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -10911,6 +12219,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-8838e3d1",
+   "path": "requests/gb/ref-8838e3d1.yaml",
+   "jurisdiction": "gb",
+   "holder_id": "gb-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-8855d8c3",
    "path": "requests/no/ref-8855d8c3.yaml",
    "jurisdiction": "no",
@@ -10918,6 +12238,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-30",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-8865d1c6",
+   "path": "requests/de/ref-8865d1c6.yaml",
+   "jurisdiction": "de",
+   "holder_id": "de-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -10990,6 +12322,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-30",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-8976fc45",
+   "path": "requests/fr/ref-8976fc45.yaml",
+   "jurisdiction": "fr",
+   "holder_id": "fr-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -11287,9 +12631,21 @@
    "path": "requests/it/ref-8f1e148a.yaml",
    "jurisdiction": "it",
    "holder_id": "it-unknown-holder",
+   "state": "answered",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-8f21b467",
+   "path": "requests/br/ref-8f21b467.yaml",
+   "jurisdiction": "br",
+   "holder_id": "br-unknown-holder",
    "state": "filed",
    "evidence": "none",
-   "last_changed": "2026-12-30",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -11398,6 +12754,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-30",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-903fcb9e",
+   "path": "requests/xx/ref-903fcb9e.yaml",
+   "jurisdiction": "xx",
+   "holder_id": "xx-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -11595,6 +12963,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-92d8ece9",
+   "path": "requests/us/ref-92d8ece9.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-931a5ec6",
    "path": "requests/pa/ref-931a5ec6.yaml",
    "jurisdiction": "pa",
@@ -11626,6 +13006,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-30",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-936ae963",
+   "path": "requests/lk/ref-936ae963.yaml",
+   "jurisdiction": "lk",
+   "holder_id": "lk-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -11695,7 +13087,7 @@
    "path": "requests/al/ref-947d5f80.yaml",
    "jurisdiction": "al",
    "holder_id": "al-unknown-holder",
-   "state": "filed",
+   "state": "answered",
    "evidence": "none",
    "last_changed": "2026-12-31",
    "volunteer_issue": null,
@@ -11751,6 +13143,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-95a2a9b8",
+   "path": "requests/it/ref-95a2a9b8.yaml",
+   "jurisdiction": "it",
+   "holder_id": "it-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-9601ffb3",
    "path": "requests/us/ref-9601ffb3.yaml",
    "jurisdiction": "us",
@@ -11794,6 +13198,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-24",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-96a90277",
+   "path": "requests/xx/ref-96a90277.yaml",
+   "jurisdiction": "xx",
+   "holder_id": "xx-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -11895,6 +13311,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-985705c0",
+   "path": "requests/gb/ref-985705c0.yaml",
+   "jurisdiction": "gb",
+   "holder_id": "gb-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-985eab79",
    "path": "requests/be/ref-985eab79.yaml",
    "jurisdiction": "be",
@@ -11902,6 +13330,18 @@
    "state": "answered",
    "evidence": "none",
    "last_changed": "2026-12-29",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-9868bf7f",
+   "path": "requests/us/ref-9868bf7f.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -11950,6 +13390,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-30",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-99c53007",
+   "path": "requests/ru/ref-99c53007.yaml",
+   "jurisdiction": "ru",
+   "holder_id": "ru-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -12015,6 +13467,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-9b2078dd",
+   "path": "requests/de/ref-9b2078dd.yaml",
+   "jurisdiction": "de",
+   "holder_id": "de-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-9b346696",
    "path": "requests/us/ref-9b346696.yaml",
    "jurisdiction": "us",
@@ -12058,6 +13522,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-30",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-9bd3f1dc",
+   "path": "requests/ee/ref-9bd3f1dc.yaml",
+   "jurisdiction": "ee",
+   "holder_id": "ee-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -12243,6 +13719,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-9e32431e",
+   "path": "requests/gb/ref-9e32431e.yaml",
+   "jurisdiction": "gb",
+   "holder_id": "gb-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-9e972ae4",
    "path": "requests/de/ref-9e972ae4.yaml",
    "jurisdiction": "de",
@@ -12274,6 +13762,30 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-28",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-9f13f541",
+   "path": "requests/us/ref-9f13f541.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-9fa8ffef",
+   "path": "requests/xx/ref-9fa8ffef.yaml",
+   "jurisdiction": "xx",
+   "holder_id": "xx-pf-policia-federal",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -12759,6 +14271,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-aadea9c0",
+   "path": "requests/us/ref-aadea9c0.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-aaf1496d",
    "path": "requests/us/ref-aaf1496d.yaml",
    "jurisdiction": "us",
@@ -12811,9 +14335,9 @@
    "path": "requests/it/ref-ac60b56a.yaml",
    "jurisdiction": "it",
    "holder_id": "it-unknown-holder",
-   "state": "filed",
+   "state": "answered",
    "evidence": "none",
-   "last_changed": "2026-12-30",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -12838,6 +14362,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-19",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-acafafeb",
+   "path": "requests/us/ref-acafafeb.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -12933,7 +14469,7 @@
    "holder_id": "fr-ina-france",
    "state": "filed",
    "evidence": "none",
-   "last_changed": "2026-12-28",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -13030,6 +14566,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-25",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-b22d1f5f",
+   "path": "requests/by/ref-b22d1f5f.yaml",
+   "jurisdiction": "by",
+   "holder_id": "by-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -13143,6 +14691,30 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-b53f40c9",
+   "path": "requests/ar/ref-b53f40c9.yaml",
+   "jurisdiction": "ar",
+   "holder_id": "ar-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-b58b1c05",
+   "path": "requests/gb/ref-b58b1c05.yaml",
+   "jurisdiction": "gb",
+   "holder_id": "gb-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-b5e707ea",
    "path": "requests/xx/ref-b5e707ea.yaml",
    "jurisdiction": "xx",
@@ -13150,6 +14722,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-28",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-b645ff24",
+   "path": "requests/ca/ref-b645ff24.yaml",
+   "jurisdiction": "ca",
+   "holder_id": "ca-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -13527,6 +15111,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-bd6f4708",
+   "path": "requests/ca/ref-bd6f4708.yaml",
+   "jurisdiction": "ca",
+   "holder_id": "ca-library-and-archives-canada",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-bd9d461a",
    "path": "requests/hu/ref-bd9d461a.yaml",
    "jurisdiction": "hu",
@@ -13563,6 +15159,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-bdd6c75e",
+   "path": "requests/vc/ref-bdd6c75e.yaml",
+   "jurisdiction": "vc",
+   "holder_id": "vc-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-be35a787",
    "path": "requests/am/ref-be35a787.yaml",
    "jurisdiction": "am",
@@ -13591,9 +15199,9 @@
    "path": "requests/ca/ref-bed2a828.yaml",
    "jurisdiction": "ca",
    "holder_id": "ca-unknown-holder",
-   "state": "filed",
+   "state": "refused",
    "evidence": "none",
-   "last_changed": "2026-12-30",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -13699,6 +15307,18 @@
    "path": "requests/us/ref-c01bdb2b.yaml",
    "jurisdiction": "us",
    "holder_id": "us-unknown-holder",
+   "state": "answered",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-c03bb2c2",
+   "path": "requests/ec/ref-c03bb2c2.yaml",
+   "jurisdiction": "ec",
+   "holder_id": "ec-unknown-holder",
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-31",
@@ -13798,6 +15418,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-30",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-c0e8e0d2",
+   "path": "requests/es/ref-c0e8e0d2.yaml",
+   "jurisdiction": "es",
+   "holder_id": "es-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -13995,6 +15627,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-c4944c4d",
+   "path": "requests/gr/ref-c4944c4d.yaml",
+   "jurisdiction": "gr",
+   "holder_id": "gr-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-c49837a3",
    "path": "requests/co/ref-c49837a3.yaml",
    "jurisdiction": "co",
@@ -14014,6 +15658,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-30",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-c4e29e47",
+   "path": "requests/us/ref-c4e29e47.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -14283,6 +15939,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-c779dc2e",
+   "path": "requests/ar/ref-c779dc2e.yaml",
+   "jurisdiction": "ar",
+   "holder_id": "ar-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-c7b6ffb4",
    "path": "requests/us/ref-c7b6ffb4.yaml",
    "jurisdiction": "us",
@@ -14290,6 +15958,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-22",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-c7bfd35c",
+   "path": "requests/nz/ref-c7bfd35c.yaml",
+   "jurisdiction": "nz",
+   "holder_id": "nz-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -14403,6 +16083,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-ca90c829",
+   "path": "requests/xx/ref-ca90c829.yaml",
+   "jurisdiction": "xx",
+   "holder_id": "xx-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-cac9a927",
    "path": "requests/xx/ref-cac9a927.yaml",
    "jurisdiction": "xx",
@@ -14451,13 +16143,25 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-cbd001d4",
+   "path": "requests/gb/ref-cbd001d4.yaml",
+   "jurisdiction": "gb",
+   "holder_id": "gb-the-national-archives-kew",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-cbf2baaa",
    "path": "requests/xx/ref-cbf2baaa.yaml",
    "jurisdiction": "xx",
    "holder_id": "xx-unknown-holder",
-   "state": "filed",
+   "state": "answered",
    "evidence": "none",
-   "last_changed": "2026-12-28",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -14487,6 +16191,42 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-cc87e1e0",
+   "path": "requests/us/ref-cc87e1e0.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-national-archives-and-records-administration",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-cc89b2a6",
+   "path": "requests/us/ref-cc89b2a6.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-cca8822f",
+   "path": "requests/mp/ref-cca8822f.yaml",
+   "jurisdiction": "mp",
+   "holder_id": "mp-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-ccaad2fc",
    "path": "requests/dk/ref-ccaad2fc.yaml",
    "jurisdiction": "dk",
@@ -14499,6 +16239,30 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-cd22a3de",
+   "path": "requests/et/ref-cd22a3de.yaml",
+   "jurisdiction": "et",
+   "holder_id": "et-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-cd40edff",
+   "path": "requests/us/ref-cd40edff.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-cd9083bf",
    "path": "requests/us/ref-cd9083bf.yaml",
    "jurisdiction": "us",
@@ -14506,6 +16270,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-24",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-cda2c151",
+   "path": "requests/es/ref-cda2c151.yaml",
+   "jurisdiction": "es",
+   "holder_id": "es-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -14530,6 +16306,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-30",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-ce30929f",
+   "path": "requests/ca/ref-ce30929f.yaml",
+   "jurisdiction": "ca",
+   "holder_id": "ca-library-and-archives-canada",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2027-01-01",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -14566,6 +16354,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-28",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-cfa029e0",
+   "path": "requests/xx/ref-cfa029e0.yaml",
+   "jurisdiction": "xx",
+   "holder_id": "xx-comaer-comando-da-aeronautica",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -14655,6 +16455,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-d148c38c",
+   "path": "requests/ug/ref-d148c38c.yaml",
+   "jurisdiction": "ug",
+   "holder_id": "ug-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-d1654b7d",
    "path": "requests/us/ref-d1654b7d.yaml",
    "jurisdiction": "us",
@@ -14710,6 +16522,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-24",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-d289c23f",
+   "path": "requests/us/ref-d289c23f.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -14883,6 +16707,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-d50580fe",
+   "path": "requests/sm/ref-d50580fe.yaml",
+   "jurisdiction": "sm",
+   "holder_id": "sm-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-d512a4b2",
    "path": "requests/de/ref-d512a4b2.yaml",
    "jurisdiction": "de",
@@ -14926,6 +16762,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-23",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-d620291f",
+   "path": "requests/us/ref-d620291f.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -15063,6 +16911,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-d825f8cc",
+   "path": "requests/ru/ref-d825f8cc.yaml",
+   "jurisdiction": "ru",
+   "holder_id": "ru-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-d8522185",
    "path": "requests/de/ref-d8522185.yaml",
    "jurisdiction": "de",
@@ -15082,6 +16942,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-30",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-d87386f2",
+   "path": "requests/ru/ref-d87386f2.yaml",
+   "jurisdiction": "ru",
+   "holder_id": "ru-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -15130,6 +17002,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-28",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-dabe7f36",
+   "path": "requests/mx/ref-dabe7f36.yaml",
+   "jurisdiction": "mx",
+   "holder_id": "mx-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -15223,9 +17107,9 @@
    "path": "requests/us/ref-dbb56ce6.yaml",
    "jurisdiction": "us",
    "holder_id": "us-unknown-holder",
-   "state": "filed",
+   "state": "answered",
    "evidence": "none",
-   "last_changed": "2026-12-30",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -15363,6 +17247,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-de446853",
+   "path": "requests/ru/ref-de446853.yaml",
+   "jurisdiction": "ru",
+   "holder_id": "ru-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-deb86c9c",
    "path": "requests/ar/ref-deb86c9c.yaml",
    "jurisdiction": "ar",
@@ -15495,6 +17391,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-e0b94af3",
+   "path": "requests/by/ref-e0b94af3.yaml",
+   "jurisdiction": "by",
+   "holder_id": "by-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-e10a37c1",
    "path": "requests/pe/ref-e10a37c1.yaml",
    "jurisdiction": "pe",
@@ -15502,6 +17410,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-28",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-e132e02d",
+   "path": "requests/xx/ref-e132e02d.yaml",
+   "jurisdiction": "xx",
+   "holder_id": "xx-infraero-empresa-brasileira-de-infra-estrutura-aeroportuaria",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -15591,6 +17511,30 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-e27e15b4",
+   "path": "requests/us/ref-e27e15b4.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-e27e2b0c",
+   "path": "requests/au/ref-e27e2b0c.yaml",
+   "jurisdiction": "au",
+   "holder_id": "au-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-e2901b18",
    "path": "requests/us/ref-e2901b18.yaml",
    "jurisdiction": "us",
@@ -15598,6 +17542,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-24",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-e2b3b901",
+   "path": "requests/ru/ref-e2b3b901.yaml",
+   "jurisdiction": "ru",
+   "holder_id": "ru-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -15807,6 +17763,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-e6ab3f12",
+   "path": "requests/za/ref-e6ab3f12.yaml",
+   "jurisdiction": "za",
+   "holder_id": "za-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-e6da48d9",
    "path": "requests/si/ref-e6da48d9.yaml",
    "jurisdiction": "si",
@@ -15975,6 +17943,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-eaa6aab4",
+   "path": "requests/us/ref-eaa6aab4.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-eac53b4e",
    "path": "requests/in/ref-eac53b4e.yaml",
    "jurisdiction": "in",
@@ -16006,6 +17986,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-25",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-eb097a17",
+   "path": "requests/us/ref-eb097a17.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -16059,6 +18051,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-eba73174",
+   "path": "requests/xx/ref-eba73174.yaml",
+   "jurisdiction": "xx",
+   "holder_id": "xx-nav-brasil-servicos-de-navegacao-aerea-s-a",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-ebb4a518",
    "path": "requests/us/ref-ebb4a518.yaml",
    "jurisdiction": "us",
@@ -16078,6 +18082,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-30",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-ebdc14bc",
+   "path": "requests/nl/ref-ebdc14bc.yaml",
+   "jurisdiction": "nl",
+   "holder_id": "nl-nationaal-archief",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -16183,9 +18199,9 @@
    "path": "requests/it/ref-edd2af9a.yaml",
    "jurisdiction": "it",
    "holder_id": "it-unknown-holder",
-   "state": "filed",
+   "state": "answered",
    "evidence": "none",
-   "last_changed": "2026-12-30",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -16195,9 +18211,9 @@
    "path": "requests/me/ref-ee3e8308.yaml",
    "jurisdiction": "me",
    "holder_id": "me-unknown-holder",
-   "state": "filed",
+   "state": "answered",
    "evidence": "none",
-   "last_changed": "2026-12-30",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -16246,6 +18262,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-22",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-ef7174a5",
+   "path": "requests/gb/ref-ef7174a5.yaml",
+   "jurisdiction": "gb",
+   "holder_id": "gb-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -16611,6 +18639,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-f51d4fc9",
+   "path": "requests/us/ref-f51d4fc9.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-u-s-army-heritage-and-education-center",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-f5263b84",
    "path": "requests/cd/ref-f5263b84.yaml",
    "jurisdiction": "cd",
@@ -16659,6 +18699,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-f5e15b02",
+   "path": "requests/it/ref-f5e15b02.yaml",
+   "jurisdiction": "it",
+   "holder_id": "it-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-f5e8450b",
    "path": "requests/gb/ref-f5e8450b.yaml",
    "jurisdiction": "gb",
@@ -16666,6 +18718,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-19",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-f5f29340",
+   "path": "requests/ca/ref-f5f29340.yaml",
+   "jurisdiction": "ca",
+   "holder_id": "ca-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -16755,6 +18819,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-f74763f0",
+   "path": "requests/xx/ref-f74763f0.yaml",
+   "jurisdiction": "xx",
+   "holder_id": "xx-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-f774cfb1",
    "path": "requests/ph/ref-f774cfb1.yaml",
    "jurisdiction": "ph",
@@ -16798,6 +18874,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-30",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-f8652c43",
+   "path": "requests/us/ref-f8652c43.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -16855,9 +18943,9 @@
    "path": "requests/us/ref-f9734b27.yaml",
    "jurisdiction": "us",
    "holder_id": "us-dwight-d-eisenhower-library",
-   "state": "filed",
+   "state": "answered",
    "evidence": "none",
-   "last_changed": "2026-12-19",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -16867,9 +18955,9 @@
    "path": "requests/xx/ref-f9b27a1a.yaml",
    "jurisdiction": "xx",
    "holder_id": "xx-unknown-holder",
-   "state": "filed",
+   "state": "answered",
    "evidence": "none",
-   "last_changed": "2026-12-30",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -16906,6 +18994,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-28",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-fa1d37ca",
+   "path": "requests/us/ref-fa1d37ca.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -17007,6 +19107,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-fcf5806f",
+   "path": "requests/us/ref-fcf5806f.yaml",
+   "jurisdiction": "us",
+   "holder_id": "us-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-fd1185fb",
    "path": "requests/ie/ref-fd1185fb.yaml",
    "jurisdiction": "ie",
@@ -17014,6 +19126,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-28",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-fd221f2f",
+   "path": "requests/gb/ref-fd221f2f.yaml",
+   "jurisdiction": "gb",
+   "holder_id": "gb-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -17059,9 +19183,9 @@
    "path": "requests/ca/ref-fdd4fe94.yaml",
    "jurisdiction": "ca",
    "holder_id": "ca-unknown-holder",
-   "state": "filed",
+   "state": "answered",
    "evidence": "none",
-   "last_changed": "2026-12-28",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -17098,6 +19222,18 @@
    "state": "answered",
    "evidence": "none",
    "last_changed": "2026-12-29",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "ref-fe40c02b",
+   "path": "requests/gb/ref-fe40c02b.yaml",
+   "jurisdiction": "gb",
+   "holder_id": "gb-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -17163,6 +19299,18 @@
    "claim_expires": ""
   },
   {
+   "id": "ref-ff1caccd",
+   "path": "requests/xx/ref-ff1caccd.yaml",
+   "jurisdiction": "xx",
+   "holder_id": "xx-unknown-holder",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "ref-ff442a2a",
    "path": "requests/gb/ref-ff442a2a.yaml",
    "jurisdiction": "gb",
@@ -17170,6 +19318,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-30",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "rhode-island-001",
+   "path": "requests/us/rhode-island-001.yaml",
+   "jurisdiction": "us-ri",
+   "holder_id": "us-rhode-island-state-police",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -17254,6 +19414,18 @@
    "state": "answered",
    "evidence": "none",
    "last_changed": "2026-12-23",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "south-dakota-004",
+   "path": "requests/us/south-dakota-004.yaml",
+   "jurisdiction": "us-sd",
+   "holder_id": "us-south-dakota-department-of-the-military-national-guard",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -18019,9 +20191,9 @@
    "path": "requests/gb/ukp-008.yaml",
    "jurisdiction": "gb",
    "holder_id": "gb-derbyshire-constabulary",
-   "state": "filed",
+   "state": "answered",
    "evidence": "none",
-   "last_changed": "2026-12-21",
+   "last_changed": "2026-12-30",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -18091,9 +20263,9 @@
    "path": "requests/gb/ukp-015.yaml",
    "jurisdiction": "gb",
    "holder_id": "gb-hampshire-and-isle-of-wight-constabulary",
-   "state": "filed",
+   "state": "refused",
    "evidence": "none",
-   "last_changed": "2026-12-19",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -18319,9 +20491,9 @@
    "path": "requests/gb/ukp-034-records.yaml",
    "jurisdiction": "gb",
    "holder_id": "gb-unknown-holder",
-   "state": "filed",
+   "state": "refused",
    "evidence": "none",
-   "last_changed": "2026-12-22",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -18843,6 +21015,18 @@
    "claim_expires": ""
   },
   {
+   "id": "vermont-002",
+   "path": "requests/us/vermont-002.yaml",
+   "jurisdiction": "us-vt",
+   "holder_id": "us-vermont-military-department-adjutant-general",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "w1-001",
    "path": "requests/br/w1-001.yaml",
    "jurisdiction": "br",
@@ -18910,6 +21094,18 @@
    "state": "answered",
    "evidence": "none",
    "last_changed": "2026-12-23",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "w1-009",
+   "path": "requests/br/w1-009.yaml",
+   "jurisdiction": "br",
+   "holder_id": "br-ministerio-da-defesa",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -19303,9 +21499,9 @@
    "path": "requests/br/w2-106.yaml",
    "jurisdiction": "br",
    "holder_id": "br-policia-federal",
-   "state": "filed",
+   "state": "appealed",
    "evidence": "none",
-   "last_changed": "2026-12-19",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -19395,6 +21591,18 @@
    "claim_expires": ""
   },
   {
+   "id": "w2-144",
+   "path": "requests/br/w2-144.yaml",
+   "jurisdiction": "br",
+   "holder_id": "br-cc-pr-casa-civil-da-presidencia-da-republica",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "w2-151",
    "path": "requests/br/w2-151.yaml",
    "jurisdiction": "br-pa",
@@ -19459,9 +21667,9 @@
    "path": "requests/br/w2-157.yaml",
    "jurisdiction": "br",
    "holder_id": "br-fundacao-nacional-dos-povos-indigenas",
-   "state": "filed",
+   "state": "answered",
    "evidence": "none",
-   "last_changed": "2026-12-19",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -19591,9 +21799,9 @@
    "path": "requests/br/w2-175.yaml",
    "jurisdiction": "br",
    "holder_id": "br-ministerio-das-comunicacoes",
-   "state": "filed",
+   "state": "answered",
    "evidence": "none",
-   "last_changed": "2026-12-19",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -19701,7 +21909,7 @@
    "holder_id": "br-policia-rodoviaria-federal",
    "state": "appealed",
    "evidence": "none",
-   "last_changed": "2026-12-23",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -20107,9 +22315,9 @@
    "path": "requests/br/w3-0061.yaml",
    "jurisdiction": "br",
    "holder_id": "br-ministerio-da-defesa",
-   "state": "filed",
+   "state": "answered",
    "evidence": "none",
-   "last_changed": "2026-12-20",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -20383,9 +22591,9 @@
    "path": "requests/br/w3-0152.yaml",
    "jurisdiction": "br",
    "holder_id": "br-ministerio-da-defesa",
-   "state": "filed",
+   "state": "answered",
    "evidence": "none",
-   "last_changed": "2026-12-20",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -20395,9 +22603,9 @@
    "path": "requests/br/w3-0154.yaml",
    "jurisdiction": "br",
    "holder_id": "br-agencia-nacional-de-aviacao-civil",
-   "state": "filed",
+   "state": "answered",
    "evidence": "none",
-   "last_changed": "2026-12-20",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -20587,9 +22795,9 @@
    "path": "requests/br/w3-0236.yaml",
    "jurisdiction": "br",
    "holder_id": "br-agencia-nacional-de-aviacao-civil",
-   "state": "filed",
+   "state": "answered",
    "evidence": "none",
-   "last_changed": "2026-12-20",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -20779,9 +22987,9 @@
    "path": "requests/br/w3-0333.yaml",
    "jurisdiction": "br",
    "holder_id": "br-agencia-nacional-de-aviacao-civil",
-   "state": "filed",
+   "state": "answered",
    "evidence": "none",
-   "last_changed": "2026-12-28",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -20806,6 +23014,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-22",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "w3-0349",
+   "path": "requests/br/w3-0349.yaml",
+   "jurisdiction": "br",
+   "holder_id": "br-comando-da-marinha",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -20943,6 +23163,18 @@
    "claim_expires": ""
   },
   {
+   "id": "w3-0449",
+   "path": "requests/br/w3-0449.yaml",
+   "jurisdiction": "br",
+   "holder_id": "br-nav-brasil",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "w3-0453",
    "path": "requests/br/w3-0453.yaml",
    "jurisdiction": "br",
@@ -21039,6 +23271,18 @@
    "claim_expires": ""
   },
   {
+   "id": "w3-0481",
+   "path": "requests/br/w3-0481.yaml",
+   "jurisdiction": "br",
+   "holder_id": "br-ministerio-da-defesa",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "w3-0494",
    "path": "requests/br/w3-0494.yaml",
    "jurisdiction": "br",
@@ -21058,6 +23302,42 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-28",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "w3-0497",
+   "path": "requests/br/w3-0497.yaml",
+   "jurisdiction": "br",
+   "holder_id": "br-agencia-nacional-de-aviacao-civil",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "w3-0500",
+   "path": "requests/br/w3-0500.yaml",
+   "jurisdiction": "br",
+   "holder_id": "br-agencia-nacional-de-aviacao-civil",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "w3-0501",
+   "path": "requests/br/w3-0501.yaml",
+   "jurisdiction": "br",
+   "holder_id": "br-agencia-nacional-de-aviacao-civil",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -21195,6 +23475,18 @@
    "claim_expires": ""
   },
   {
+   "id": "w3-0562",
+   "path": "requests/br/w3-0562.yaml",
+   "jurisdiction": "br",
+   "holder_id": "br-arquivo-nacional",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "w3-0567",
    "path": "requests/br/w3-0567.yaml",
    "jurisdiction": "br",
@@ -21219,6 +23511,18 @@
    "claim_expires": ""
   },
   {
+   "id": "w3-0579",
+   "path": "requests/br/w3-0579.yaml",
+   "jurisdiction": "br",
+   "holder_id": "br-comando-do-exercito",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "w3-0583",
    "path": "requests/br/w3-0583.yaml",
    "jurisdiction": "br",
@@ -21231,6 +23535,30 @@
    "claim_expires": ""
   },
   {
+   "id": "w3-0588",
+   "path": "requests/br/w3-0588.yaml",
+   "jurisdiction": "br",
+   "holder_id": "br-comando-da-marinha",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "w3-0590",
+   "path": "requests/br/w3-0590.yaml",
+   "jurisdiction": "br",
+   "holder_id": "br-comando-da-marinha",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
    "id": "w3-0595",
    "path": "requests/br/w3-0595.yaml",
    "jurisdiction": "br",
@@ -21238,6 +23566,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-21",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "w3-0598",
+   "path": "requests/br/w3-0598.yaml",
+   "jurisdiction": "br",
+   "holder_id": "br-arquivo-nacional",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -21271,9 +23611,9 @@
    "path": "requests/br/w3-0655.yaml",
    "jurisdiction": "br",
    "holder_id": "br-agencia-nacional-de-aviacao-civil",
-   "state": "filed",
+   "state": "answered",
    "evidence": "none",
-   "last_changed": "2026-12-28",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -21286,6 +23626,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-21",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "w3-0680",
+   "path": "requests/br/w3-0680.yaml",
+   "jurisdiction": "br",
+   "holder_id": "br-nav-brasil",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -21322,6 +23674,18 @@
    "state": "answered",
    "evidence": "none",
    "last_changed": "2026-12-30",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "w3-0735",
+   "path": "requests/br/w3-0735.yaml",
+   "jurisdiction": "br",
+   "holder_id": "br-comando-do-exercito",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""
@@ -21394,6 +23758,18 @@
    "state": "filed",
    "evidence": "none",
    "last_changed": "2026-12-28",
+   "volunteer_issue": null,
+   "availability": "none",
+   "claim_expires": ""
+  },
+  {
+   "id": "w3-0832",
+   "path": "requests/br/w3-0832.yaml",
+   "jurisdiction": "br",
+   "holder_id": "br-comando-do-exercito",
+   "state": "filed",
+   "evidence": "none",
+   "last_changed": "2026-12-31",
    "volunteer_issue": null,
    "availability": "none",
    "claim_expires": ""

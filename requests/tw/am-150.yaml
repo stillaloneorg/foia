@@ -1,0 +1,22 @@
+schema_version: 1
+id: "am-150"
+jurisdiction: "tw"
+holder_id: "tw-taipei-astronomical-museum"
+law: "voluntary"
+language: "und"
+channel: "email"
+filed_by: "fred"
+date_filed: "2026-12-31"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2026-12-31"
+summary: "UAP explainer source papers"
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2026-12-31", "kind": "filed", "state": "filed"}

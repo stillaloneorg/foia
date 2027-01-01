@@ -7,11 +7,11 @@ language: "pt"
 channel: "web-form"
 filed_by: "fred"
 date_filed: "2026-12-28"
-legal_deadline: "2027-01-18"
-state: "filed"
+legal_deadline: "2027-01-08"
+state: "answered"
 evidence: "none"
 last_checked: ""
-last_changed: "2026-12-28"
+last_changed: "2026-12-31"
 summary: "Via do Aviso S-001/MIN recebida pelo Departamento de Aviação Civil · 02/1989"
 text_ref: ""
 letter: ""
@@ -20,3 +20,4 @@ outcome:
   archive_url: null
 events:
   - {"date": "2026-12-28", "kind": "filed", "state": "filed"}
+  - {"date": "2026-12-31", "kind": "answered", "state": "answered"}
