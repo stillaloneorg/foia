@@ -5,6 +5,7 @@ ae-sharjah-space-and-astronomy-hub,Sharjah Space and Astronomy Hub,ae,,,,unknown
 al-unknown-holder,Unknown holder,al,info@autoritetidosjeve.gov.al,,,unknown
 am-national-archives-of-armenia,National Archives of Armenia,am,info@armarchive.am,,,unknown
 am-unknown-holder,Unknown holder,am,,,,unknown
+ao-arquivo-nacional-de-angola,Arquivo Nacional de Angola,ao,atendimento.geral@ana.gov.ao,,,unknown
 ar-archivo-general-de-la-nacion,Archivo General de la Nación,ar,infopublica@mininterior.gob.ar,,,unknown
 ar-armada-argentina,Armada Argentina,ar,accesoalainformacion@defensa.gob.ar,,,unknown
 ar-camara-de-diputados-de-la-provincia-de-buenos-aires,Cámara de Diputados de la Provincia de Buenos Aires,ar,contacto@hcdiputados-ba.gov.ar,,,unknown
@@ -27,7 +28,7 @@ au-department-of-foreign-affairs-and-trade,Department of Foreign Affairs and Tra
 au-department-of-industry-science-and-resources,"Department of Industry, Science and Resources",au,FOI@industry.gov.au,,,unknown
 au-national-archives-of-australia,National Archives of Australia,au,copyright@naa.gov.au,,,fee-possible
 au-unknown-holder,Unknown holder,au,ref@naa.gov.au,,,unknown
-az-unknown-holder,Unknown holder,az,,,,unknown
+az-unknown-holder,Unknown holder,az,info@shao.az,,,unknown
 ba-unknown-holder,Unknown holder,ba,info@arhivbih.gov.ba,,,unknown
 bb-unknown-holder,Unknown holder,bb,,,,unknown
 be-archives-generales-du-royaume,Archives générales du Royaume,be,archives.generales@arch.be,,,unknown
@@ -151,6 +152,7 @@ ch-skyguide,Skyguide,ch,info@skyguide.ch,,,unknown
 ch-unknown-holder,Unknown holder,ch,staatsarchiv@lu.ch,,,unknown
 ci-unknown-holder,Unknown holder,ci,info@interieur.gouv.ci,,,unknown
 cl-archivo-nacional-de-chile-arnad,Archivo Nacional de Chile — ARNAD,cl,archivo.nacional@archivonacional.gob.cl,,,unknown
+cl-consejo-para-la-transparencia,Consejo para la Transparencia,cl,,,,unknown
 cl-servicio-nacional-del-patrimonio-cultural,Servicio Nacional del Patrimonio Cultural,cl,archivo.nacional@archivonacional.gob.cl,,,unknown
 cl-unknown-holder,Unknown holder,cl,archivo.central@uchile.cl,,,unknown
 cn-unknown-holder,Unknown holder,cn,,,,unknown
@@ -173,6 +175,7 @@ de-bundesministerium-der-verteidigung-luftwaffe,"Bundesministerium der Verteidig
 de-bundesministerium-des-innern,Bundesministerium des Innern,de,poststelle@bmi.bund.de,,,unknown
 de-deutscher-bundestag-parlamentsarchiv,"Deutscher Bundestag, Parlamentsarchiv",de,parlamentsarchiv@bundestag.de,,,unknown
 de-deutscher-bundestag-wissenschaftliche-dienste,"Deutscher Bundestag, Wissenschaftliche Dienste",de,mail@bundestag.de,,,unknown
+de-deutsches-museum-archiv,Deutsches Museum Archiv,de,archiv@deutsches-museum.de,,,unknown
 de-stadt-und-stiftsarchiv-aschaffenburg,Stadt- und Stiftsarchiv Aschaffenburg,de,stadtarchiv@aschaffenburg.de,,,unknown
 de-unknown-holder,Unknown holder,de,poststelle@bmv.bund.de,,,unknown
 dk-forsvarskommandoen,Forsvarskommandoen,dk,fko@mil.dk,,,unknown
@@ -183,7 +186,7 @@ do-unknown-holder,Unknown holder,do,info@defensacivil.gob.do,,,unknown
 dz-centre-des-archives-nationales-d-algerie,Centre des Archives nationales d’Algérie,dz,,,,unknown
 dz-unknown-holder,Unknown holder,dz,,,,unknown
 ec-archivo-historico-nacional-del-ecuador,Archivo Histórico Nacional del Ecuador,ec,info@archivohistoriconacionalec.gob.ec,,,unknown
-ec-unknown-holder,Unknown holder,ec,arquivo@midena.gob.ec,,,unknown
+ec-unknown-holder,Unknown holder,ec,infodefensa@midena.gob.ec,,,unknown
 ee-estonian-literary-museum-estonian-folklore-archives,"Estonian Literary Museum, Estonian Folklore Archives",ee,era@folklore.ee,,,unknown
 ee-kaitsevagi-ohuvagi,Kaitsevägi / Õhuvägi,ee,,,,unknown
 ee-unknown-holder,Unknown holder,ee,info@transpordiamet.ee,,,unknown
@@ -191,8 +194,11 @@ eg-unknown-holder,Unknown holder,eg,ema.support@ema.gov.eg,,,unknown
 es-agencia-estatal-de-seguridad-aerea-aesa,Agencia Estatal de Seguridad Aérea (AESA),es,,,,unknown
 es-archivo-historico-del-ejercito-del-aire-y-del-espacio,Archivo Histórico del Ejército del Aire y del Espacio,es,,,,unknown
 es-archivo-naval-de-canarias,Archivo Naval de Canarias,es,,,,unknown
+es-biblioteca-central-del-ejercito-del-aire-y-del-espacio-biblioteca-v,Biblioteca Central del Ejército del Aire y del Espacio / Biblioteca Virtual de Defensa,es,,,,unknown
 es-biblioteca-virtual-de-defensa,Biblioteca Virtual de Defensa,es,bibliotecas@oc.mde.es,,,unknown
 es-consejo-de-transparencia-y-buen-gobierno-ctbg,Consejo de Transparencia y Buen Gobierno (CTBG),es,,,,unknown
+es-delegacion-del-gobierno-en-cataluna,Delegación del Gobierno en Cataluña,es,arxiu_historic.barcelona@correo.gob.es,,,unknown
+es-delegacion-del-gobierno-en-extremadura,Delegación del Gobierno en Extremadura,es,archivohistoricoba@gobex.es,,,unknown
 es-unknown-holder,Unknown holder,es,archivo.congreso@congreso.es,,,unknown
 et-unknown-holder,Unknown holder,et,info@ssgi.gov.et,,,unknown
 eu-council-of-the-european-union,Council of the European Union,eu,access@consilium.europa.eu,,,unknown
@@ -282,6 +288,7 @@ gb-west-midlands-police,West Midlands Police,gb,foi@westmidlands.police.uk,,,unk
 gb-west-yorkshire-police,West Yorkshire Police,gb,foi@westyorkshire.police.uk,,,unknown
 gb-wiltshire-police,Wiltshire Police,gb,,,,unknown
 ge-unknown-holder,Unknown holder,ge,info@archives.gov.ge,,,unknown
+gg-unknown-holder,Unknown holder,gg,archives@gov.gg,,,unknown
 gh-public-records-and-archives-administration-department,Public Records and Archives Administration Department,gh,info@praad.gov.gh,,,unknown
 gr-unknown-holder,Unknown holder,gr,archive1@mfa.gr,,,unknown
 gt-archivo-general-de-centro-america,Archivo General de Centro América,gt,,,,unknown
@@ -331,6 +338,7 @@ int-wmo,WMO,int,library@wmo.int,,,unknown
 is-haskoli-islands-felagsvisindastofnun-og-visindavefurinn,Háskóli Íslands / Félagsvísindastofnun og Vísindavefurinn,is,,,,unknown
 is-jo-skjalasafn-islands,Þjóðskjalasafn Íslands,is,upplysingar@skjalasafn.is,,,unknown
 is-unknown-holder,Unknown holder,is,,,,unknown
+it-agenzia-nazionale-per-la-sicurezza-del-volo,Agenzia Nazionale per la Sicurezza del Volo,it,info@ansv.it,,,unknown
 it-archivio-centrale-dello-stato,Archivio Centrale dello Stato,it,acs.salastudio@cultura.gov.it,,,unknown
 it-archivio-di-stato-di-ferrara,Archivio di Stato di Ferrara,it,,,,unknown
 it-archivio-di-stato-di-milano,Archivio di Stato di Milano,it,as-mi@cultura.gov.it,,,unknown
@@ -375,8 +383,7 @@ md-unknown-holder,Unknown holder,md,info@caa.gov.md,,,unknown
 me-unknown-holder,Unknown holder,me,,,,unknown
 mk-unknown-holder,Unknown holder,mk,info@caa.gov.mk,,,unknown
 mm-unknown-holder,Unknown holder,mm,,,,unknown
-mo-unknown-holder,Unknown holder,mo,info.ah@icm.gov.mo,,,unknown
-mp-unknown-holder,Unknown holder,mp,,,,unknown
+mo-unknown-holder,Unknown holder,mo,info.am@icm.gov.mo,,,unknown
 mt-unknown-holder,Unknown holder,mt,melitensia.lib@um.edu.mt,,,unknown
 mx-agencia-federal-de-aviacion-civil,Agencia Federal de Aviación Civil,mx,,,,unknown
 mx-archivo-general-de-la-nacion,Archivo General de la Nación,mx,,,,unknown
@@ -389,6 +396,7 @@ mx-seneam,SENEAM,mx,,,,unknown
 mx-unam,UNAM,mx,unidaddetransparencia@unam.mx,,,unknown
 mx-unknown-holder,Unknown holder,mx,utransparencia@asa.gob.mx,,,unknown
 my-unknown-holder,Unknown holder,my,enquiry@mosti.gov.my,,,unknown
+mz-arquivo-historico-de-mocambique,Arquivo Histórico de Moçambique,mz,,,,unknown
 na-unknown-holder,Unknown holder,na,National.Archives@nlas.gov.na,,,unknown
 nc-unknown-holder,Unknown holder,nc,archives@gouv.nc,,,unknown
 ng-national-archives-of-nigeria,National Archives of Nigeria,ng,support@nationalarchives.gov.ng,,,unknown
@@ -407,6 +415,7 @@ no-forsvaret,Forsvaret,no,postmottak@mil.no,,,unknown
 no-forsvaret-luftforsvaret-og-fft,Forsvaret / Luftforsvaret og FFT,no,postmottak@mil.no,,,unknown
 no-project-hessdalen,Project Hessdalen,no,admin@hessdalen.org,,,unknown
 no-unknown-holder,Unknown holder,no,post@spaceagency.no,,,unknown
+np-unknown-holder,Unknown holder,np,mail@narchives.gov.np,,,unknown
 nz-alexander-turnbull-library-national-library-of-new-zealand,Alexander Turnbull Library / National Library of New Zealand,nz,information@natlib.govt.nz,,,unknown
 nz-civil-aviation-authority-of-new-zealand,Civil Aviation Authority of New Zealand,nz,oia@caa.govt.nz,,,unknown
 nz-department-of-the-prime-minister-and-cabinet-new-zealand,"Department of the Prime Minister and Cabinet, New Zealand",nz,,,,unknown
@@ -432,11 +441,16 @@ ph-unknown-holder,Unknown holder,ph,serials-mainlib.updiliman@up.edu.ph,,,unknow
 pl-ministerstwo-obrony-narodowej,Ministerstwo Obrony Narodowej,pl,bip.wniosek@mon.gov.pl,,,unknown
 pl-ministerstwo-obrony-narodowej-si-y-powietrzne,Ministerstwo Obrony Narodowej / Siły Powietrzne,pl,bip.wniosek@mon.gov.pl,,,unknown
 pl-unknown-holder,Unknown holder,pl,archives@ipn.gov.pl,,,unknown
+pt-arquivo-da-defesa-nacional,Arquivo da Defesa Nacional,pt,,,,unknown
 pt-arquivo-historico-da-forca-aerea,Arquivo Histórico da Força Aérea,pt,ahfa@emfa.gov.pt,,,unknown
+pt-arquivo-nacional-da-torre-do-tombo,Arquivo Nacional da Torre do Tombo,pt,mail@dglab.gov.pt,,,unknown
 pt-comissao-de-acesso-aos-documentos-administrativos,Comissão de Acesso aos Documentos Administrativos,pt,,,,unknown
+pt-marinha-portuguesa,Marinha Portuguesa,pt,arquivo.historico@marinha.pt,,,unknown
+pt-museu-de-santa-maria,Museu de Santa Maria,pt,museu.sma.info@azores.gov.pt,,,unknown
 pt-secretaria-geral-do-ministerio-da-administracao-interna,Secretaria-Geral do Ministério da Administração Interna,pt,,,,unknown
 pt-unknown-holder,Unknown holder,pt,auc-geral@auc.uc.pt,,,unknown
 py-archivo-nacional-de-asuncion,Archivo Nacional de Asunción,py,,,,unknown
+py-direccion-nacional-de-aeronautica-civil,Dirección Nacional de Aeronáutica Civil,py,,,,unknown
 py-unknown-holder,Unknown holder,py,info@aep.gov.py,,,unknown
 qa-qatar-national-library-heritage-library,"Qatar National Library, Heritage Library",qa,heritagelibrary@qnl.qa,,,unknown
 ro-ministerul-apararii-nationale-fortele-aeriene-romane,Ministerul Apărării Naționale / Forțele Aeriene Române,ro,publicinfo@mapn.ro,,,unknown
@@ -474,6 +488,7 @@ sn-unknown-holder,Unknown holder,sn,contact@archivesdusenegal.gouv.sn,,,unknown
 st-unknown-holder,Unknown holder,st,,,,unknown
 sv-unknown-holder,Unknown holder,sv,unidadaccesoinfo@lalibertadeste.gob.sv,,,unknown
 th-unknown-holder,Unknown holder,th,contact@nat.go.th,,,unknown
+tl-arquivo-nacional-de-timor-leste,Arquivo Nacional de Timor-Leste,tl,arquivotimor@yahoo.com.au,,,unknown
 tn-archives-nationales-de-tunisie,Archives nationales de Tunisie,tn,archives.nationales@archives.nat.tn,,,fee-possible
 tn-unknown-holder,Unknown holder,tn,admin@meteo.tn,,,unknown
 tr-presidency-of-state-archives-ottoman-archives-istanbul,"Presidency of State Archives, Ottoman Archives, İstanbul",tr,,,,fee-possible
@@ -731,6 +746,7 @@ us-wyoming-state-historic-preservation-office-cultural-resources-divis,Wyoming S
 uy-archivo-general-de-la-nacion-de-uruguay,Archivo General de la Nación de Uruguay,uy,saladelectura@agn.gub.uy,,,unknown
 uy-fuerza-aerea-uruguaya-cridovni,"Fuerza Aérea Uruguaya, CRIDOVNI",uy,,,,unknown
 uy-unknown-holder,Unknown holder,uy,atencionalciudadano@minterior.gub.uy,,,unknown
+uz-unknown-holder,Unknown holder,uz,info@astrin.uz,,,unknown
 vc-unknown-holder,Unknown holder,vc,office.natsec@mail.gov.vc,,,unknown
 ve-archivo-general-de-la-nacion-de-venezuela,Archivo General de la Nación de Venezuela,ve,,,,unknown
 ve-unknown-holder,Unknown holder,ve,orientacionyreferencia@bnv.gob.ve,,,unknown

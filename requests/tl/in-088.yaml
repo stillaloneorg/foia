@@ -1,0 +1,22 @@
+schema_version: 1
+id: "in-088"
+jurisdiction: "tl"
+holder_id: "tl-arquivo-nacional-de-timor-leste"
+law: "voluntary"
+language: "pt"
+channel: "email"
+filed_by: "fred"
+date_filed: "2027-01-01"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2027-01-01"
+summary: "Índices históricos da administração de Díli"
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2027-01-01", "kind": "filed", "state": "filed"}

@@ -1,17 +1,17 @@
 schema_version: 1
-id: "ref-c03bb2c2"
-jurisdiction: "ec"
-holder_id: "ec-unknown-holder"
-law: "access-law"
-language: "es"
+id: "ref-aa3b065e"
+jurisdiction: "gb"
+holder_id: "gb-unknown-holder"
+law: "voluntary"
+language: "en"
 channel: "email"
 filed_by: "fred"
-date_filed: "2026-12-31"
+date_filed: "2027-01-01"
 legal_deadline: ""
 state: "filed"
 evidence: "none"
 last_checked: ""
-last_changed: "2026-12-31"
+last_changed: "2027-01-01"
 summary: "Request for public records on reported UAP or UFO sightings."
 text_ref: ""
 letter: ""
@@ -19,4 +19,4 @@ outcome:
   pages: null
   archive_url: null
 events:
-  - {"date": "2026-12-31", "kind": "filed", "state": "filed"}
+  - {"date": "2027-01-01", "kind": "filed", "state": "filed"}

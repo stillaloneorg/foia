@@ -1,0 +1,22 @@
+schema_version: 1
+id: "es-052"
+jurisdiction: "es"
+holder_id: "es-delegacion-del-gobierno-en-cataluna"
+law: "es-19-2013"
+language: "es"
+channel: "email"
+filed_by: "fred"
+date_filed: "2027-01-01"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2027-01-01"
+summary: "Gobierno Civil de Barcelona · escrito 2584 sobre Castellbisbal"
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2027-01-01", "kind": "filed", "state": "filed"}

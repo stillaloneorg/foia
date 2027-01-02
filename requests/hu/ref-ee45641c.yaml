@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ref-ee45641c"
+jurisdiction: "hu"
+holder_id: "hu-unknown-holder"
+law: "access-law"
+language: "hu"
+channel: "email"
+filed_by: "fred"
+date_filed: "2027-01-01"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2027-01-01"
+summary: "Request for public records on reported UAP or UFO sightings."
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2027-01-01", "kind": "filed", "state": "filed"}

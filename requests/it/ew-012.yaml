@@ -1,0 +1,22 @@
+schema_version: 1
+id: "ew-012"
+jurisdiction: "it"
+holder_id: "it-agenzia-nazionale-per-la-sicurezza-del-volo"
+law: "access-law"
+language: "it"
+channel: "email"
+filed_by: "fred"
+date_filed: "2027-01-01"
+legal_deadline: ""
+state: "filed"
+evidence: "none"
+last_checked: ""
+last_changed: "2027-01-01"
+summary: "Accesso civico — classificazione di oggetti non identificati"
+text_ref: ""
+letter: ""
+outcome:
+  pages: null
+  archive_url: null
+events:
+  - {"date": "2027-01-01", "kind": "filed", "state": "filed"}
